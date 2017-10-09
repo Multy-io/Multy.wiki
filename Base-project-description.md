@@ -1,0 +1,1 @@
+# Multy: all crypto currencies - wallet is one
