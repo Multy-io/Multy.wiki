@@ -166,7 +166,7 @@ Multy: all currencies - wallet is one
 * ** ОФ-13 ** - Сброс всех данных приложения по смс с определенным кодом. Нужно, когда пользователь утерял свой телефон и беспокоиться, что данные могут быть взломаны.
 
 ## Схема проекта ##
-![Scheme.png](https://bitbucket.org/repo/7ERGBRM/images/352063765-Scheme.png)
+![Scheme.png](https://github.com/Appscrunch/Multy/blob/master/Scheme.png)
 
 ## Бизнес-предположения и зависимости ##
 
