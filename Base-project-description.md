@@ -1,6 +1,6 @@
 # [Multy](http://multy.io): mobile open source multi blockchain wallet
 
-[@vadimicus](https://golos.io/@vadimicus), [@enmk](https://golos.io/@enmk), Глеб Плотников, [@alex78pro](https://golos.io/@alex78pro), [@iharpaliashchuk](https://golos.io/@iharpaliashchuk), [@babai](https://golos.io/@babai), [@hipster](https://golos.io/@hipster)
+[@vadimicus](https://golos.io/@vadimicus), [@enmk](https://golos.io/@enmk), [@platva1](https://golos.io/@platva1), [@alex78pro](https://golos.io/@alex78pro), [@iharpaliashchuk](https://golos.io/@iharpaliashchuk), [@babai](https://golos.io/@babai), [@hipster](https://golos.io/@hipster)
 
 v 0.0.2
 
@@ -50,7 +50,7 @@ Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX
 | [@vadimicus](https://golos.io/@vadimicus)     |  9% | Team lead, bizdev, Android / Python, networking, pitching |
 | [@enmk](https://golos.io/@enmk)               |  2% | Product, C, C++, Python |
 | [@alex78pro](https://golos.io/@alex78pro)     |  2% | iOS, Objective C, Swift
-| Глеб Плотников                                |  1% | Web/mobile design, UI/UX
+| [@platva1](https://golos.io/@platva1)         |  1% | Web/mobile design, UI/UX
 | [@iharpaliashchuk](https://golos.io/@iharpaliashchuk) |  1% | Android, Java |
 | [@babai](https://golos.io/@babai)             |0.2% | Scrum master, networking, team support
 | Пул опционов                                  |4.8% | New team incentivization
