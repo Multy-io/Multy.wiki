@@ -1,6 +1,6 @@
 # [Multy](http://multy.io): mobile open source multi blockchain wallet
 
-Вадим Маковский, Василий Немков, Глеб Плотников, Александр Прокопчук, Игорь Полещук, Алексей Баев, [@hipster](https://golos.io/@hipster)
+[@vadimicus](https://golos.io/@vadimicus, [@enmk](https://golos.io/@enmk), Глеб Плотников, [@alex78pro](https://golos.io/@alex78pro), [@iharpaliashchuk](https://golos.io/@iharpaliashchuk), [@babai](https://golos.io/@babai), [@hipster](https://golos.io/@hipster)
 
 v 0.0.2
 
@@ -48,11 +48,11 @@ Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX
 |Entity                                         |Share| Responsibility |
 |-----------------------------------------------|-----|------|
 | [@vadimicus](https://golos.io/@vadimicus)     |  9% | Team lead, bizdev, Android / Python, networking, pitching |
-| Василий Немков                                |  2% | Product, C, C++, Python |
-| Александр Прокопчук                           |  2% | iOS, Objective C, Swift
+| [@enmk](https://golos.io/@enmk)               |  2% | Product, C, C++, Python |
+| [@alex78pro](https://golos.io/@alex78pro)     |  2% | iOS, Objective C, Swift
 | Глеб Плотников                                |  1% | Web/mobile design, UI/UX
-| Игорь Полещук                                 |  1% | Android, Java |
-| Алексей Баев                                  |0.2% | Scrum master, networking, team support
+| [@iharpaliashchuk](https://golos.io/@iharpaliashchuk) |  1% | Android, Java |
+| [@babai](https://golos.io/@babai)             |0.2% | Scrum master, networking, team support
 | Пул опционов                                  |4.8% | New team incentivization
 | [cyber•Fund](https://golos.io/@cyberfund)     | 10% | Investor, user, advisor, infrastructure partner
 | Пользователи                                  | 70% | Pre-ICO investors, ICO investors, users|
