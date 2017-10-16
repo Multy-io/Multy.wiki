@@ -13,12 +13,9 @@ v 0.0.2
 ## Консенсус
 Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ](https://oxt.me/address/3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ) которым управляют следующие лица:
 
--
--
--
-
-[плиз добавьте себя]
-
+- [@vadimicus](https://golos.io/@vadimicus)
+- [@babai](https://golos.io/@babai)
+- [@enmk](https://github.com/enmk)
 - [@hipster](https://golos.io/@hipster/)
 - [@marina](https://golos.io/@marina/)
 
