@@ -15,7 +15,7 @@ Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX
 
 - [@vadimicus](https://golos.io/@vadimicus)
 - [@babai](https://golos.io/@babai)
-- [@enmk](https://github.com/@enmk)
+- [@enmk](https://golos.io/@enmk)
 - [@hipster](https://golos.io/@hipster/)
 - [@marina](https://golos.io/@marina/)
 
@@ -45,18 +45,18 @@ Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX
 В рамках данного соглашения не создается учетных токенов. Все доли зафиксированы на момент подписания и могут быть изменены только инкрементом версии данного соглашения.
 При этом все упомянутые лица получают право на обладание токенами, которые будут выпущены в будущем:
 
-|Entity           | Share | Responsibility |
-|-----------------|----|------|
-| Маковский Вадим     | 9% | Team lead, bizdev, Android / Python, networking, pitching |
-| Василий Немков | 2% | Product, C, C++, Python |
-| Александр Прокопчук | 2% | iOS, Objective C, Swift
-| Глеб Плотников | 1% | Web/mobile design, UI/UX
-| Игорь Полещук | 1% | Android, Java |
-| Алексей Баев | 0.2% | Scrum master, networking, team support
-| Роман Габрусенок | 0% | Node.js, Python, C, C++, javascript |
-| Пул опционов | 4.8% | New team incentivization
-| cyber•Fund | 10% | Investor, user, advisor, infrastructure partner
-| Пользователи | 70% | Pre-ICO investors, ICO investors, users, revenue generators |
+|Entity                                         |Share| Responsibility |
+|-----------------------------------------------|-----|------|
+| [@vadimicus](https://golos.io/@vadimicus)     |  9% | Team lead, bizdev, Android / Python, networking, pitching |
+| Василий Немков                                |  2% | Product, C, C++, Python |
+| Александр Прокопчук                           |  2% | iOS, Objective C, Swift
+| Глеб Плотников                                |  1% | Web/mobile design, UI/UX
+| Игорь Полещук                                 |  1% | Android, Java |
+| Алексей Баев                                  |0.2% | Scrum master, networking, team support
+| Роман Габрусенок                              |  0% | Node.js, Python, C, C++, javascript |
+| Пул опционов                                  |4.8% | New team incentivization
+| [cyber•Fund](https://golos.io/@cyberfund)     | 10% | Investor, user, advisor, infrastructure partner
+| Пользователи                                  | 70% | Pre-ICO investors, ICO investors, users|
 
 @cyberfund приобретает право на соответсующию долю в случае перечисления 40 биткоинов на счет Multy в течение 72 часов после подписания данного соглашения.
 
