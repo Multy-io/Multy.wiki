@@ -103,11 +103,12 @@ Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX
 ## Роадмап
 Ключевые вехи на момент соглашения:
 - Ноябрь 2017: Android и iOS α-версия с BTC и ETH
-- Декабрь 2017: Android и iOS β-версия c BTC, BCH, LTC, DASH, ETH, ETC, BTS, STEEM, GOLOS.
-- Январь 2018: Support for ERC-20
-- Февраль 2018: OSX, Win, Linux α-версия.
-- Март 2018: OSX, Win, Linux β-версия
-- Апрель 2017: Product release
+- Декабрь 2017: Android и iOS β-версия c BTC, BCH, LTC, DASH, ETH, ETC
+- Январь 2018: Поддержка ERC-20
+- Февраль 2018: OSX, Win, Linux α-версия
+- Март 2018: Поддержка BTS, STEEM, GOLOS
+- Апрель 2018: OSX, Win, Linux β-версия
+- Май 2017: Product release
 
 Команда поддерживает роадмап продукта в актуальном состоянии при помощи [стандартного функционала GitHub](https://github.com/Appscrunch/Multy).
 
