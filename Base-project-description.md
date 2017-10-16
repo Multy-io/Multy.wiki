@@ -11,11 +11,11 @@ v 0.0.2
 Удобный гетерогенный блокчейн кошелек с открытым исходным кодом позволит каждому человеку и даже бабушкам безопасно хранить, анализировать, передавать и обменивать любые ценности с использованием любого устройства. Этим соглашением мы создадим механизм при помощи которого будут приниматься ключевые решения по развитию приложения Multy.
 
 ## Консенсус
-Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ](https://oxt.me/address/3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ) которым управляют следующие лица:
+Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ](https://blockchair.com/bitcoin/address/3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ) которым управляют следующие лица:
 
 - [@vadimicus](https://golos.io/@vadimicus)
 - [@babai](https://golos.io/@babai)
-- [@enmk](https://github.com/enmk)
+- [@enmk](https://github.com/@enmk)
 - [@hipster](https://golos.io/@hipster/)
 - [@marina](https://golos.io/@marina/)
 
