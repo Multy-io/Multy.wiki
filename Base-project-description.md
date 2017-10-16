@@ -53,7 +53,6 @@ Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX
 | Глеб Плотников                                |  1% | Web/mobile design, UI/UX
 | Игорь Полещук                                 |  1% | Android, Java |
 | Алексей Баев                                  |0.2% | Scrum master, networking, team support
-| Роман Габрусенок                              |  0% | Node.js, Python, C, C++, javascript |
 | Пул опционов                                  |4.8% | New team incentivization
 | [cyber•Fund](https://golos.io/@cyberfund)     | 10% | Investor, user, advisor, infrastructure partner
 | Пользователи                                  | 70% | Pre-ICO investors, ICO investors, users|
