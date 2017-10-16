@@ -38,7 +38,7 @@ Multy это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX
 
 ## Коммуникации
 - Работа над кодом осуществляется в организациях [Appscrunch](https://github.com/Appscrunch) и [Multy-io](https://github.com/Multy-io) на GitHub
-- Команда ведет блоги с апдейтами на [Стиме](https://steemit.com/@multyapp) и [Голосе](https://golos.io/@multy)
+- Команда ведет блоги с апдейтами на [Стиме](https://steemit.com/@multyio) и [Голосе](https://golos.io/@multy)
 - Команда для коммуникаций использует [Telegram](https://t.me/multyio)
 
 ## Дистрибьюция
