@@ -1,6 +1,6 @@
 # [Multy](http://multy.io): mobile open source multi blockchain wallet
 
-[@vadimicus](https://golos.io/@vadimicus, [@enmk](https://golos.io/@enmk), Глеб Плотников, [@alex78pro](https://golos.io/@alex78pro), [@iharpaliashchuk](https://golos.io/@iharpaliashchuk), [@babai](https://golos.io/@babai), [@hipster](https://golos.io/@hipster)
+[@vadimicus](https://golos.io/@vadimicus), [@enmk](https://golos.io/@enmk), Глеб Плотников, [@alex78pro](https://golos.io/@alex78pro), [@iharpaliashchuk](https://golos.io/@iharpaliashchuk), [@babai](https://golos.io/@babai), [@hipster](https://golos.io/@hipster)
 
 v 0.0.2
 
