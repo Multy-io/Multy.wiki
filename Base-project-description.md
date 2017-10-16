@@ -1,6 +1,6 @@
 # [Multy](http://multy.io): mobile open source multi blockchain wallet
 
-[@vadimicus](https://golos.io/@vadimicus), [@enmk](https://golos.io/@enmk), [@platva1](https://golos.io/@platva1), [@alex78pro](https://golos.io/@alex78pro), [@iharpaliashchuk](https://golos.io/@iharpaliashchuk), [@lexxbabai](https://golos.io/@lexxbabai), [@hipster](https://golos.io/@hipster)
+[@vadimicus](https://golos.io/@vadimicus), [@enmk](https://golos.io/@enmk), [@platva1](https://golos.io/@platva1), [@alex78pro](https://golos.io/@alex78pro), [@iharpaliashchuk](https://golos.io/@iharpaliashchuk), [@babai](https://golos.io/@babai), [@hipster](https://golos.io/@hipster)
 
 v 0.0.2
 
@@ -14,7 +14,7 @@ v 0.0.2
 Multy - это 3к5 мультисиг биткоин адрес [3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ](https://blockchair.com/bitcoin/address/3EJD9tJX3QfCF5pX9ZWCgbEmU4SYeG12LZ), которым управляют следующие лица:
 
 - [@vadimicus](https://golos.io/@vadimicus);
-- [@lexxbabai](https://golos.io/@lexxbabai);
+- [@babai](https://golos.io/@babai);
 - [@enmk](https://golos.io/@enmk);
 - [@hipster](https://golos.io/@hipster/);
 - [@marina](https://golos.io/@marina/).
