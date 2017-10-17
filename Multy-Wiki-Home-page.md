@@ -1,8 +1,8 @@
-# Multy 
+
 Welcome to the Multy wiki!
 
 ## Mobile apps content ##
-* [Functions description by screen]()
+* [Functions description by screen](https://github.com/Appscrunch/Multy/wiki/Mobile-app-functionality)
 
 
 ### Links ###
