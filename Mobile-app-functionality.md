@@ -110,7 +110,7 @@
 * logout alert with warning!
 * erase seedPhrase, all kind of keys, addresses and other private data of the user
 ```
-** 13.About us screen**:
+**13.About us screen**:
 ```
 * view project and team description
 ```
