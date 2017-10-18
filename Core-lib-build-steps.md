@@ -21,4 +21,6 @@ https://github.com/ElementsProject/libwally-core.git
 PYTHON_NOVERSIONCHECK=1 SDKVERSION=10.1 PREFIX=/Users/vadIMIcus/__tmp/Multy/third-party/libwally-core/framework ./autoframework libwallycore libwallycore.a  --with-asm=auto --disable-shared --enable-static
 
 cmake ../Multy -DLIBWALLY_BIN=/Users/vadIMIcus/__tmp/Multy/third-party/libwally-core/framework/Frameworks/libwallycore.framework/libwallycore  -GXcode -DCMAKE_TOOLCHAIN_FILE=../ios-cmake/ios.toolchain.cmake -DIOS_PLATFORM=OS -DIOS_DEPLOYMENT_TARGET=10.0 -DCMAKE_OSX_ARCHITECTURES=arm64
+
+turn bitcode support in generated project OFF
 ```
