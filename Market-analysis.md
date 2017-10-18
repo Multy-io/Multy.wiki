@@ -1,1 +1,1 @@
-AppsCrunch
+Базовая [Crypto Wallets](https://docs.google.com/spreadsheets/d/1snKuBkbDyN6HUeDoOIKZ1hy5KdBmi8SwNiPnDKgM6kg/edit?usp=sharing) (рейтинги, оценки, негативные отзывы, категории, дата релиза) о мульти- и монокриптовалютных кошельках.
