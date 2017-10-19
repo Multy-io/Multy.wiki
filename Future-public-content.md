@@ -42,7 +42,7 @@
 
 * [@hipster](https://golos.io/@hipster), cofounder [@cyberfund](https://cyber.fund/), fund manager [@Satoshi Pie](https://satoshi.fund/), криптоэнтузиаст.
 * [@Phil Filippak](https://www.facebook.com/xenohunter), фронтенд-разработчик в Waves Platform, сооснователь ICO-платформы Lapti.
-* [@litvintech](https://golos.io/@litvintech), CTO [@cyberfund](https://cyber.fund/), cofounder [golos platform] (https://golos.io/), блокчейн-евангелист.
+* [@litvintech](https://golos.io/@litvintech), CTO [@cyberfund](https://cyber.fund/), cofounder [@Golos platform](https://golos.io/), блокчейн-евангелист.
 
 
 
