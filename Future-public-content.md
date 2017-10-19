@@ -27,18 +27,18 @@
 К нему мы пришли с проведенным исследованием по конкурентам, и как следствие - четким убеждением того, что мульти крипто валютный открытый кошелек - действительно соответствует всем нашим критериям.
 
 48 часов фановой разработки пролетели очень быстро. В результате мы сделали:
- * приложение на Android
- * приложение на IOS
- * красивый UI
- * backend 
- * отправку Bitcoin, Golos
- * чек баланса Bitcoin, Golos, Ethereum
+ * приложение на Android;
+ * приложение на IOS;
+ * красивый UI;
+ * back-end ;
+ * отправку Bitcoin, Golos;
+ * чек баланса Bitcoin, Golos, Ethereum;
  * груду костылей, чтобы все это хоть как-то работало =)
 
 В финальной презентации Вадим отправил токены GOLOSа на глазах у возбужденной толпы =) 
 ![Vadim](https://github.com/Appscrunch/Multy/blob/master/DSC04717-1024x683.jpg)
 
-Итог хакатона для нас был очень приятным. Мы забрали номинацию от Golos.io - 10 000 GOLOS, главный приз от от Waves Platform - 1000 waves и поддержку в валидации идеи от:
+Итог хакатона для нас был очень приятным. Мы забрали номинацию от Golos.io - 10 000 GOLOS, главный приз от Waves Platform - 1000 waves и поддержку в валидации идеи от:
 
 * [@hipster](https://golos.io/@hipster), cofounder [@cyberfund](https://cyber.fund/), fund manager [@Satoshi Pie](https://satoshi.fund/), криптоэнтузиаст.
 * [@Phil Filippak](https://www.facebook.com/xenohunter), фронтенд-разработчик в Waves Platform, сооснователь ICO-платформы Lapti.
