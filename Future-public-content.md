@@ -35,7 +35,7 @@
  * чек баланса Bitcoin, Golos, Ethereum
  * груду костылей, чтобы все это хоть как-то работало =)
 
-В итоговой презентации Вадим отправил токены GOLOSа на глазах у возбужденной толпы =) 
+В финальной презентации Вадим отправил токены GOLOSа на глазах у возбужденной толпы =) 
 ![Vadim](https://github.com/Appscrunch/Multy/blob/master/DSC04717-1024x683.jpg)
 
 Итог хакатона для нас был очень приятным. Мы забрали номинацию от Golos.io - 10 000 GOLOS, главный приз от от Waves Platform - 1000 waves и поддержку в валидации идеи от:
@@ -46,7 +46,7 @@
 
 
 
-
+```
 А дальше - активный нетворкинг, слова поддержки, напутствия. "Помимо заведомо выигрышной идеи, у ребят хорошее позиционирование и сильный лидер", - говорит [@Phil Filippak](https://www.facebook.com/xenohunter), фронтенд-разработчик в Waves Platform, сооснователь ICO-платформы Lapti.
 
 Итак, барабанная дробь...
@@ -63,5 +63,5 @@
 Billion tokens, the wallet is one.
 
 Multy.io - the one for the people.
-
+```
 ![Team](https://github.com/Appscrunch/Multy/blob/master/apps-crunch.jpg)
