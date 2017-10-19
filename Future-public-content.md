@@ -45,7 +45,7 @@
 * [@litvintech](https://golos.io/@litvintech), CTO [@cyberfund](https://cyber.fund/), cofounder [@Golos platform](https://golos.io/), блокчейн-евангелист;
 
 Ну а после хакатона мы отдохнули, соединили весь фидбэк, оценили свои силы и решили, что кошельку - быть.
-
+![Team](https://github.com/Appscrunch/Multy/blob/master/apps-crunch.jpg)
 ## Multy это - .. ##
 
 Итак, друзья, **Multy** будет:
@@ -63,4 +63,4 @@
 
 
 
-![Team](https://github.com/Appscrunch/Multy/blob/master/apps-crunch.jpg)
+
