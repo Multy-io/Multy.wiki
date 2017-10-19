@@ -40,8 +40,8 @@
 
 Итог хакатона для нас был очень приятным. Мы забрали номинацию от Golos.io - 10 000 GOLOS, главный приз от от Waves Platform - 1000 waves и поддержку в валидации идеи от:
 
+* [@hipster](https://golos.io/@hipster), cofounder [@cyberfund](https://cyber.fund/), fund manager [@Satoshi Pie](https://satoshi.fund/), криптоэнтузиаст.
 * [@Phil Filippak](https://www.facebook.com/xenohunter), фронтенд-разработчик в Waves Platform, сооснователь ICO-платформы Lapti.
-* [@hipster](https://golos.io/@hipster), cofounder [@cyberfund](https://cyber.fund/), криптоэнтузиаст.
 * [@litvintech](https://golos.io/@litvintech), CTO [@cyberfund](https://cyber.fund/), cofounder [golos platform] (https://golos.io/), блокчейн-евангелист.
 
 
