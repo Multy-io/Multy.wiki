@@ -3,7 +3,7 @@
 Let us introduce ourselves - AppsCrunch. We are a team of ambitious, creative mobile developers who are ready to contribute to the development of the blockchain world. How?
 
 
-## Our Sad History:( ##
+## Our Sad Story :'( ##
 Our team gathered at the very beginning of 2017 and started a long journey in search of its own future product. We filtered a very large number of ideas, but they would't correspond to the criteria:
 
 * usefulness - the product should provide very clear benefits to users;
