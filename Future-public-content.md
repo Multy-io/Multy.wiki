@@ -11,14 +11,15 @@
 Маленький шаг большого пути - пройден!
 
 
-# richy Multy #
 
-Пару дней назад к нам прилетели 40 BTC от [cyber.Fund](https://cyber.Fund) =)
+# Multy — pre-seed round closed #
 
-Так как более-менее приличную виллу на них купить нельзя =), денежки пойдут на разработку кошелька. 
+Several days ago we received 40 BTC from cyber • Fund!
 
-Теперь мы можем полностью сфокусироваться на развитии продукта без оглядки на финансовые проблемы, и это здорово.
+Since we can't buy a luxury villa on them, the money will be invested in the development of our product.
 
-А еще здорово то, что мы заполучили отличного партнера в лице **cyber•Fund**. 
+In fact, it's very cool that now we can focus on the product only without having to consider financial problems.
 
-Маленький шаг большого пути - пройден.
+And one more cool thing is the fact that now we have got an excellent partner — cyber • Fund.
+
+Our small beginning of a big thing!
