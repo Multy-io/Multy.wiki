@@ -84,7 +84,8 @@ Multy. Billion tokens - the wallet is one.
 
 # Будем ближе! #
 * [linkedin](https://www.linkedin.com/company/11323829/)
-* twitter - пока заблочили
+* [twitter](https://twitter.com/Multy_io?lang=ru)
 * [telegram](https://t.me/multyio)
 * [facebook](https://www.facebook.com/multy.io/)
 * [github](https://github.com/Appscrunch/Multy)
+* [reddit](https://www.reddit.com/user/Multy-Wallet/)
