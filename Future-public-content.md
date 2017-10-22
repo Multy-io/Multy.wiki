@@ -31,18 +31,17 @@ Our small beginning of a big thing!
 
 # Multy we are #
 Наша команда. Пост №1.
-Вадим Маковский - business development, pitching, android/ios development, team lead, networking
--мечтает о мире, где мог бы кодить 24/7
--не окончил вуз, потому что разработка = сердечко
--участник и разработчик нескольких стартапов: 
--выпускников акселератора
--выпускник блокчейн школы
--победитель блокчейн и дата хакатона
--
+*Вадим Маковский* - business development, pitching, android/ios development, team lead, networking.
+*мечтает о мире, где мог бы кодить 24/7;
+*не окончил вуз, потому что разработка = ♥;
+*участник и разработчик нескольких стартапов; 
+*выпускников акселератора TechMinsk;
+*выпускник Imaguru BLockchain School
+*победитель блокчейн и дата хакатона
 
 -Let`s Multy together, - говорит Вадим
 -Let`s blockchain this world, - отвечает команда
 
 Поехали!
 
-Ссылка на профиль фб, инст, линкедин
+[facebook](https://www.facebook.com/MakVad), [instagram](https://www.instagram.com/vadimicus/), [linkedin](https://www.linkedin.com/in/vadimicus/)
