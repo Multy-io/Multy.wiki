@@ -23,3 +23,25 @@ In fact, it's very cool that now we can focus on the product only without having
 And one more cool thing is the fact that now we have got an excellent partner — cyber • Fund.
 
 Our small beginning of a big thing!
+
+
+#Why blockchain, why Multy#
+Итак, зачем мы вообще во все это ввязались?
+(Статистика по крипте+фичи)
+
+#Multy we are#
+Наша команда. Пост №1.
+*Вадим Маковский* - business development, pitching, android/ios development, team lead, networking
+*мечтает о мире, где мог бы кодить 24/7
+*не окончил вуз, потому что разработка = сердечко
+*участник и разработчик нескольких стартапов: 
+*выпускников акселератора
+*выпускник блокчейн школы
+*победитель блокчейн и дата хакатона
+-
+
+-Let`s Multy together, - говорит Вадим.
+-Let`s blockchain this world, - отвечает команда.
+
+Поехали!
+Ссылка на профиль фб, инст, линкед
