@@ -31,16 +31,16 @@ Our small beginning of a big thing!
 
 # Multy we are #
 Наша команда. Пост №1.
-*Вадим Маковский* - business development, pitching, android/ios development, team lead, networking.
+**Вадим Маковский** - business development, pitching, android/ios development, team lead, networking:
 *мечтает о мире, где мог бы кодить 24/7;
 *не окончил вуз, потому что разработка = ♥;
 *участник и разработчик нескольких стартапов; 
 *выпускников акселератора TechMinsk;
 *выпускник Imaguru BLockchain School
-*победитель блокчейн и дата хакатона
+*победитель хакатона по блокчейн-технологиям и Big Data.
 
--Let`s Multy together, - говорит Вадим
--Let`s blockchain this world, - отвечает команда
+-Let's Multy together! - говорит Вадим.
+-Let's blockchain this world! - отвечает команда.
 
 Поехали!
 
