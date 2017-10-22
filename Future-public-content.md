@@ -30,8 +30,10 @@ Our small beginning of a big thing!
 (Статистика по крипте+фичи)
 
 # Multy we are #
-Наша команда. Пост №1.
+**Наша команда. Пост №1**
+
 **Вадим Маковский** - business development, pitching, android/ios development, team lead, networking:
+
 *мечтает о мире, где мог бы кодить 24/7;
 *не окончил вуз, потому что разработка = ♥;
 *участник и разработчик нескольких стартапов; 
