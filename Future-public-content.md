@@ -25,23 +25,24 @@ And one more cool thing is the fact that now we have got an excellent partner �
 Our small beginning of a big thing!
 
 
-#Why blockchain, why Multy#
+# Why blockchain, why Multy #
 Итак, зачем мы вообще во все это ввязались?
 (Статистика по крипте+фичи)
 
-#Multy we are#
+# Multy we are #
 Наша команда. Пост №1.
-*Вадим Маковский* - business development, pitching, android/ios development, team lead, networking
-*мечтает о мире, где мог бы кодить 24/7
-*не окончил вуз, потому что разработка = сердечко
-*участник и разработчик нескольких стартапов: 
-*выпускников акселератора
-*выпускник блокчейн школы
-*победитель блокчейн и дата хакатона
+Вадим Маковский - business development, pitching, android/ios development, team lead, networking
+-мечтает о мире, где мог бы кодить 24/7
+-не окончил вуз, потому что разработка = сердечко
+-участник и разработчик нескольких стартапов: 
+-выпускников акселератора
+-выпускник блокчейн школы
+-победитель блокчейн и дата хакатона
 -
 
--Let`s Multy together, - говорит Вадим.
--Let`s blockchain this world, - отвечает команда.
+-Let`s Multy together, - говорит Вадим
+-Let`s blockchain this world, - отвечает команда
 
 Поехали!
-Ссылка на профиль фб, инст, линкед
+
+Ссылка на профиль фб, инст, линкедин
