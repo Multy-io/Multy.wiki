@@ -4,8 +4,8 @@
 
 [Realm encryption](https://realm.io/docs/java/latest/#encryption)
 
-[Featured to listen every week - android dev podcast](http://androiddev.apptractor.ru/)</br>
+[Featured to listen every week - android dev podcast](http://androiddev.apptractor.ru/)
 Some cool people in android describes new features.
 
-[Featured to follow](http://androidweekly.net/)</br>
+[Featured to follow](http://androidweekly.net/)
 Weekly android news, articles, how to's and libraries.
