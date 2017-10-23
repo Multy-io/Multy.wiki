@@ -8,6 +8,7 @@
 * [linkedin](https://www.linkedin.com/company/11323829/)
 * [e-mail](appscrunch.multi@gmail.com)
 * [reddit](https://www.reddit.com/user/Multy-Wallet/)
+* [bitcointalk](https://bitcointalk.org/index.php?topic=2306893.new#new)
 
 **[Список СМИ для публикаций](https://docs.google.com/spreadsheets/d/1lS8-hh5n24aWiSZAnewXCs2TxXdPvAiSuQoGupq3yws/edit#gid=605392838)**
 
