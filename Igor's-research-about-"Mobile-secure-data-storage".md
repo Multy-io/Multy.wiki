@@ -60,3 +60,5 @@ String m_bluetoothAdd = m_BluetoothAdapter.getAddress();
 ```
 
 But we can use any option from list if we restrict using devices without sim-card, bluetooth, rooted devices, etc. 
+
+https://stackoverflow.com/questions/32780052/android-unique-and-constant-device-id
