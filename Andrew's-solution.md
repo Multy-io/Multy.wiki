@@ -13,7 +13,7 @@ https://developer.android.com/training/articles/user-data-ids.html
 https://developers.google.com/instance-id/
 ```
 @vadimicus - InstanceID is the best solution
-
+```
 
 * Using Android KeyStore is probably the most secure way to store the Realm’s encryption key. Here is a recommended way to use it.
 Using Android’s KeyStore, generate an asymmetric RSA key, that will be stored/retrieved securely by Android. On version >= M the system requires user PIN (or finger print) to unlock the KeyStore, so even on rooted devices you have an extra layer of security.
