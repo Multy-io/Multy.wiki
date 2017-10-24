@@ -5,3 +5,4 @@ iOS App for iPhone(may bee for iPad)
  - Greatest feature: world map with places where you can pay by bitcoin and bitcoins ATM
  - When you expand the app you need to enter a pin or touchID
  - The exchange rate(in this app BTC to RUB)
+ - [Support](https://support.blockchain.com/hc/ru)
