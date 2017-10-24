@@ -1,7 +1,10 @@
 f1():<br />
 I get good thoughts from reading the next links
 
-https://android-developers.googleblog.com/2011/03/identifying-app-installations.html<br />
+https://android-developers.googleblog.com/2011/03/identifying-app-installations.html<br /> 
+@vadimicus "It's very bad and not secure solution. This staff is out of base secure concept"
+_____________
+
 https://developer.android.com/training/articles/user-data-ids.html<br />
 https://stackoverflow.com/questions/8184492/best-way-to-secure-android-app-sensitive-data<br />
 https://stackoverflow.com/questions/39698069/how-to-save-secret-key-securely-in-android<br />
