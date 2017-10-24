@@ -1,4 +1,8 @@
-f1():<br />
+## f1(): ##
+
+@vadimicus - best solution for **f1()** is [InstanceID](https://developers.google.com/instance-id/)
+
+
 I get good thoughts from reading the next links
 
 https://android-developers.googleblog.com/2011/03/identifying-app-installations.html<br /> 
