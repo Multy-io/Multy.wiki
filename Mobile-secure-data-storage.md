@@ -47,8 +47,8 @@ MK = SHA256( f1() + f2() + f3() );
 
 Решения:
 
-* android
-* ios
+* [android](https://developers.google.com/instance-id/guides/android-implementation)
+* [ios](https://developers.google.com/instance-id/guides/ios-implementation#get_an_instance_id)
 
 ### f2() - привязка **MK** к релизному сертификату приложения ###
 
