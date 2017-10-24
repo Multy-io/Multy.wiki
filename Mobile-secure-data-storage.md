@@ -65,6 +65,31 @@ f2() = SHA256(signCertificate);
 
 Решения:
 * android
+```
+PackageInfo info;
+try {
+
+    info = getPackageManager().getPackageInfo(
+        "io.multy.android", PackageManager.GET_SIGNATURES);
+
+    for (Signature signature : info.signatures) {
+        MessageDigest md;
+        md = MessageDigest.getInstance("SHA");
+        md.update(signature.toByteArray());
+        String hashFromAppSig = new String(Base64.encode(md.digest(), 0));
+        Log.e("Hash key", hashFromAppSig);
+    }
+
+} catch (NameNotFoundException e1) {
+    Log.e("name not found", e1.toString());
+} catch (NoSuchAlgorithmException e) {
+    Log.e("no such an algorithm", e.toString());
+} catch (Exception e) {
+    Log.e("exception", e.toString());
+}
+```
+
+
 * ios
 
 
