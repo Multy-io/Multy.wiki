@@ -1,17 +1,17 @@
-f1():
+f1():<br />
 I get good thoughts from reading the next links
 
-https://developer.android.com/training/articles/user-data-ids.html
-https://android-developers.googleblog.com/2011/03/identifying-app-installations.html
-https://stackoverflow.com/questions/8184492/best-way-to-secure-android-app-sensitive-data
-https://stackoverflow.com/questions/39698069/how-to-save-secret-key-securely-in-android
+https://developer.android.com/training/articles/user-data-ids.html<br />
+https://android-developers.googleblog.com/2011/03/identifying-app-installations.html<br />
+https://stackoverflow.com/questions/8184492/best-way-to-secure-android-app-sensitive-data<br />
+https://stackoverflow.com/questions/39698069/how-to-save-secret-key-securely-in-android<br />
 
 We can observe different approaches to achieve this result. In my opinion to detect every device installation we can simply generate UUID and store it localy or save to server(?). We also need some id to detect user when he install app on different devices and already has wallet.
 
-f2():
+f2():<br />
 I found and tested the next code to encrypt sha1 fingerprint.
 
-https://stackoverflow.com/questions/15727912/sha-1-fingerprint-of-keystore-certificate
+https://stackoverflow.com/questions/15727912/sha-1-fingerprint-of-keystore-certificate<br />
 
 ```
 PackageInfo info;
