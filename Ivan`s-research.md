@@ -1,0 +1,1 @@
+[Variant of adding OpenSource license in iOS application](https://github.com/cvknage/iOS-AcknowledgementGenerator)
