@@ -25,7 +25,7 @@ BIP 32 описывает идею детерминированный кошел
 
 Как видите, мы делаем все, чтобы облегчить и обезопасить ваши отношения с криптомиром :)
 
-![](https://github.com/Appscrunch/Multy/blob/master/Bitcoin-security.jpg)
+![](https://github.com/Appscrunch/Multy/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.PNG)
 
 
 # Why Multy. Killer feature 2. Безопасность ваших активов #
@@ -39,6 +39,8 @@ BIP 32 описывает идею детерминированный кошел
 * открытый исходный код: вы знаете, с кем и с чем имеете дело, ведь так надежнее.
 
 Убедили?
+
+![](https://github.com/Appscrunch/Multy/blob/master/KF%202.PNG)
 
 
 # Multy we are #
@@ -64,6 +66,8 @@ BIP 32 описывает идею детерминированный кошел
 Команда AppsCrunch решаeт очень важную проблему, создавая мультивалютный кошелёк с открытым исходным кодом. Помимо заведомо выигрышной идеи, у них хорошее позиционирование и сильный лидер. Удачи ребятам!
 
 **Филипп Филиппак**, разработчик Waves и ментор Imaguru Blockchain Hackathon.
+
+![](https://github.com/Appscrunch/Multy/blob/master/DSC05001-1024x683.jpg)
 
 # Будем ближе! #
 * [linkedin](https://www.linkedin.com/company/11323829/)
