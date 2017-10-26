@@ -1,3 +1,12 @@
+Multy. Killer feature 1. Ine single pass for all your crytocyrrencies!
+
+" What for are you working on another multicrypto wallet?"
+Nice question, isn't it?
+
+We decidede to start a short cycle dedicated to our killer features, that will be an elegant answer to the question above.
+
+
+
 # Hello world Multy!
 
 Let us introduce ourselves - AppsCrunch. We are a team of ambitious, creative mobile developers who are ready to contribute to the development of the blockchain world. How?
