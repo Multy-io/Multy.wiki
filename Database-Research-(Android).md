@@ -9,6 +9,9 @@
 
 * encryption<br /> 
   https://www.strv.com/blog/encrypted-realm-android-keystore
+* encryption type
+
+AES-256 encryption
 
 * Supports RxJava
 
