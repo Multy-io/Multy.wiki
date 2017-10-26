@@ -1,9 +1,30 @@
-Multy. Killer feature 1. Ine single pass for all your crytocyrrencies!
+Multy. Killer feature 1. One single password to all your cryptocurrencies!
 
 " What for are you working on another multicrypto wallet?"
 Nice question, isn't it?
 
-We decidede to start a short cycle dedicated to our killer features, that will be an elegant answer to the question above.
+We decided to start a short cycle of articles dedicated to our killer features, it will be an elegant answer to the question above.
+
+## Problem ##
+
+The main shortcoming of most existing cryptocurrency wallets is the following: all addresses within it are randomly generated, each address has a corresponding key (several keys sometimes). In order to guarantee that the operation is completed you need to back it up. What is more, you have to store somehow not only the key file, but also complex passwords to it. Well, quite a problem. 
+
+## Our solution ##
+
+Bitcoin Improvements Proposals [32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki), [39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki), [44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki) have been created to guarantee anonimity and security of cryptotransactions. These BIPs compose a technology known as "Hierarchical Deterministic Wallet". Multy's development will be based on this technology.
+
+BIP 32 describes the idea of deterministic wallets: a system doesn't suppose any unespected things to happen in its development path. BIP 39 generates a so called seed-phrase - several randomly organised words which are a single key to all of your adresses at one time. BIP 44 determines the hierarchy of the adresses and their interconnections in a tree-form.
+
+The main purpose of the technology is as follows: if you know a seed-phrase you can get acceess to all of the wallets. It means that you don't have to try to remember those 100500 keys. And it concearns all altcoins, not only Bitcion.
+
+## Advantages of the technology ##
+* high-level anonimity: uniting seed-phrase/Master Key with hash-functions means creating interconnected adresses, their connections are known and shown only to you;
+* if you lose control over you HD wallet it still lets you regain access to all of your adresses using only one seed-phrase;
+* it's much easier to remember one phrase instead of numerous keys to each adress;
+* all your adresses are backed up all together - it keeps your assets safe and unchanged;
+* single seed-phrase may be used to numerous cryptocurrencies
+
+![](https://github.com/Appscrunch/Multy/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.PNG)
 
 
 
