@@ -21,6 +21,8 @@ APNs can issue a new device token for a variety of reasons:
 
 * Other system-defined events
 
+**Note**
+Even user forbids APNS, we can user token, but never send notification. So we do not violate user permissions.
 
 ### f2() ###
 
