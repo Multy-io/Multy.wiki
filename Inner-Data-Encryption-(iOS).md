@@ -26,11 +26,6 @@ Even user forbids APNS, we can use token, but never send notification. So we do 
 
 ### f2() ###
 
-**ASIdentifierManager in AdSupport Framework**
-
-[Ad Support Documetation](https://developer.apple.com/documentation/adsupport/asidentifiermanager)
-
-Unlike the **identifierForVendor** property of the UIDevice, the same value is returned to all vendors. This identifier may change—for example, if the user erases the device—so you should not cache it.
 
 ### f3() ###
 
