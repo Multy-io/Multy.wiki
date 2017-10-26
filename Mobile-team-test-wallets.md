@@ -9,3 +9,6 @@ https://freewallet.org/id/95063ba0/btc/
 
 Алексей Баев app (CoinCap - Bitcoin Wallet)
 12VmomFNAYsnuk4RgoF3mbZc5u1Nn5RbQi
+
+Алексей Лях (jaxx)
+1WXrLPkLSPzfDNkjzp7aT3v4Mm5pUYkHn
