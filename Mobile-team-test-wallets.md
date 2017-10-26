@@ -6,3 +6,6 @@ https://freewallet.org/id/95063ba0/btc/
 
 Апет Иван app (Blockchain - Bitcoin Wallet)
 1DpodRX4GhcKxZ8ake9LTnhbKBnQovKNex
+
+Алексей Баев app (CoinCap - Bitcoin Wallet)
+12VmomFNAYsnuk4RgoF3mbZc5u1Nn5RbQi
