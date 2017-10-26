@@ -23,7 +23,8 @@
   http://www.geero.net/2017/05/how-to-encrypt-a-google-firebase-realtime-database/<br /> 
   https://stackoverflow.com/questions/38304258/how-to-encrypt-user-data-in-firebase
 
-3. greenDAO http://greenrobot.org/greendao/
+3. greenDAO<br /> 
+  http://greenrobot.org/greendao/
 
 * greenDao is open-source<br /> 
   https://github.com/greenrobot/greenDAO
