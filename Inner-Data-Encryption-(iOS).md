@@ -56,10 +56,3 @@ Analyze [security](http://resources.infosecinstitute.com/ios-application-securit
 
 
 [Manual](https://medium.com/ios-os-x-development/securing-user-data-with-keychain-for-ios-e720e0f9a8e2) for iOS
-
-----------------------------------------------------------------------------------------------------------------
-
-Ivan's research about encryptyon [SQLite Encr](https://habrahabr.ru/post/222487/)
-
-
-[Why realm(rus article)](https://code.tutsplus.com/ru/tutorials/getting-started-with-realm-database-for-ios--cms-29018)
