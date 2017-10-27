@@ -12,3 +12,6 @@ https://freewallet.org/id/95063ba0/btc/
 
 Алексей Лях (jaxx)
 1WXrLPkLSPzfDNkjzp7aT3v4Mm5pUYkHn
+
+Евгений Anschutz1 (bitcoin): 
+1zZwp8v86fxoFwYBnQWjtwMTQKHwAB82L
