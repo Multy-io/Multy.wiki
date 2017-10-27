@@ -12,7 +12,9 @@
 * выпускник первой в Беларуси Imaguru Blockchain School;
 * победитель Imaguru Blockchain Hackathon и Datathon.
 
--Let's Multy together!
+Motto: «Это как занятие спортом: если ты действительно хочешь, мало что сможет тебя остановить!» 
+
+Так что, **let's Multy together**, guys!
 
 [facebook](https://www.facebook.com/MakVad), [instagram](https://www.instagram.com/vadimicus/), [linkedin](https://www.linkedin.com/in/vadimicus/)
 
