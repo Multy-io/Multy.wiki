@@ -60,3 +60,6 @@ Analyze [security](http://resources.infosecinstitute.com/ios-application-securit
 ----------------------------------------------------------------------------------------------------------------
 
 Ivan's research about encryptyon [SQLite Encr](https://habrahabr.ru/post/222487/)
+
+
+[Why realm(rus article)](https://code.tutsplus.com/ru/tutorials/getting-started-with-realm-database-for-ios--cms-29018)
