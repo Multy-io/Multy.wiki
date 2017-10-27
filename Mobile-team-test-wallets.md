@@ -13,3 +13,6 @@ https://freewallet.org/id/95063ba0/btc/
 
 Евгений Anschutz1 (bitcoin): 
 1zZwp8v86fxoFwYBnQWjtwMTQKHwAB82L
+
+Александр Прокопчук (BitPay/Copay)
+19d5PUmKVSbuRUKubM9u89kx9u544pr6kP
