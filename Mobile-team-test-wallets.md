@@ -1,5 +1,3 @@
-Алексей Scrum (bitcoin): 12VmomFNAYsnuk4RgoF3mbZc5u1Nn5RbQi
-
 Андрей Мороз Freewallet MultiWallet classic
 https://freewallet.org/id/95063ba0/btc/
 1GMuU66EpXGRp8v5V62xFr7uSNtDAqTxRb
