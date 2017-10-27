@@ -8,13 +8,13 @@ We decided to start a short cycle of articles dedicated to our **Killer features
 
 ## Problem ##
 
-The main shortcoming of most existing cryptocurrency wallets is the following: all addresses within it are randomly generated, each address has a corresponding key (several keys sometimes). In order to guarantee that the operation is completed you need to back it up. What is more, you have to store somehow and somewhere not only the key file, but also complex passwords to it. Well, quite a problem. 
+The main shortcoming of most existing cryptocurrency wallets is the following: all addresses within thwm are randomly generated, each address has a corresponding key (several keys sometimes). In order to guarantee that an operation is completed you need to back it up. What is more, you have to store somehow and somewhere not only the key file, but also complex passwords to it. Well, quite a problem. 
 
 ## Our solution ##
 
 Bitcoin Improvements Proposals [32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki), [39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki), [44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki) have been created to guarantee anonimity and security of cryptotransactions. These BIPs compose a technology known as "Hierarchical Deterministic Wallet". Multy's development will be based on this technology.
 
-BIP 32 describes an idea of deterministic wallets: a system doesn't suppose any unespected adn undetermined things to happen within it. BIP 39 generates a so called seed-phrase - several randomly organised words which are a single key to all your adresses at one time. BIP 44 determines the hierarchy of the adresses and their interconnections in a tree-form.
+BIP 32 describes an idea of deterministic wallets: a system doesn't suppose any unespected and undetermined things to happen within it. BIP 39 generates a so called seed-phrase - several randomly organised words which are a single key to all your adresses at one time. BIP 44 determines the hierarchy of the adresses and their interconnections in a tree-form.
 
 The main purpose of the technology is as follows: if you know a seed-phrase you can get acceess to all of the wallets. It means that you don't have to try to remember those 100500 keys. And it concearns all altcoins, not only Bitcion.
 
@@ -33,9 +33,8 @@ The main purpose of the technology is as follows: if you know a seed-phrase you 
 
 Let us introduce ourselves - AppsCrunch. We are a team of ambitious, creative mobile developers who are ready to contribute to the development of the blockchain world. How?
 
-
-## Our Sad Story :'( ##
-Our team gathered at the very beginning of 2017 and started a long journey in search of its own future product. We filtered a very large number of ideas, but they would't correspond to the criteria:
+## Our Tearful Story :'( ##
+The team gathered at the very beginning of 2017 and started a long journey in search of its own future product. We filtered a very large number of ideas, but they would't correspond to the criteria:
 
 * usefulness - the product should provide very clear benefits to users;
 
@@ -51,22 +50,23 @@ Our team gathered at the very beginning of 2017 and started a long journey in se
 
 Months of endless searches had passed until [@vadimicus](https://golos.io/@vadimicus) decided to participate in Imaguru Blockchain School. Well, question with the product vector was finally solved =)
 
-July 2017 - meeting [@litvintech](https://golos.io/@litvintech) and having short talk about mobile applications vs blockchain. Valera points the key phrase in this whole story: "Why not make a mobile wallet?"
+July 2017 - meeting [@litvintech](https://golos.io/@litvintech) and having a short talk about mobile applications vs blockchain. Valera points out the key phrase in this whole story: "Why not make a mobile wallet?"
 
 ## Imaguru Blockchain Hackathon ##
 The first ever in Belarus Imaguru Blockchain Hackathon took place in September, 2017. Why not?
-We came there with a completed research on competitors, as a consequence - we were absolutely convenienced that the multicrcrypto open wallet would fit our criteria.
+
+We came there with a comprehensive analysis of potential competitors and were absolutely convenienced that a multicrcrypto open source wallet would fit our criteria.
 
 48 hours of fan coding led us to the following results:  
- * application on Android;
- * application on iOS;
+ * an application for Android;
+ * an application for iOS;
  * beautiful UI;
  * back-end;
  * sending Bitcoin, Golos;
- * checking balance Bitcoin, Golos, Ethereum;
- * a pile of crutches, so that it all worked somehow =)
+ * checking Bitcoin, Golos, Ethereum balance;
+ * and some crappy code to make it all work somehow =)
 
-In the final presentation Vadim sent GOLOS tokens in front of the excited crowd =)
+At the final presentation Vadim sent GOLOS tokens in front of the excited crowd =)
 ![Vadim](https://github.com/Appscrunch/Multy/blob/master/DSC04717-1024x683.jpg)
 
 The result of the hackathon was a real pleasure for us. We received a prize from Golos.io - 10 000 GOLOS, the main prize from the Waves Platform - 1000 waves and support in the validation of the idea from:
@@ -86,9 +86,9 @@ So, friends, **Multy** will be:
 * secure - all private keys and the seed-phrases will be stored on the device in an encrypted form and **never** will get lost;
 * convenient - only native code, only best UI / UX.
 
-We have chosen these principles as our philisophy, and we will carry them through the whole project.
+We have chosen these principles as our philisophy and will adhere to them all the long way of Multy's developmet.
 
 ## Your opinion ? ##
 
-We make Multy.io for the community, that is why the opinion of each person does matter for us.
-Therefore, any wishes / ideas may(and even have to) be written in the comments.
+We are developing Multy.io for the community, that is why the opinion of each person does matter for us.
+Therefore, any wishes / ideas may(and even have) to be written in the comments.
