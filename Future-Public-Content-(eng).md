@@ -1,19 +1,20 @@
 Multy. Killer feature 1. One single password to all your cryptocurrencies!
 
 " What for are you working on another multicrypto wallet?"
+
 Nice question, isn't it?
 
 We decided to start a short cycle of articles dedicated to our killer features, it will be an elegant answer to the question above.
 
 ## Problem ##
 
-The main shortcoming of most existing cryptocurrency wallets is the following: all addresses within it are randomly generated, each address has a corresponding key (several keys sometimes). In order to guarantee that the operation is completed you need to back it up. What is more, you have to store somehow not only the key file, but also complex passwords to it. Well, quite a problem. 
+The main shortcoming of most existing cryptocurrency wallets is the following: all addresses within it are randomly generated, each address has a corresponding key (several keys sometimes). In order to guarantee that the operation is completed you need to back it up. What is more, you have to store somehow and somewhere not only the key file, but also complex passwords to it. Well, quite a problem. 
 
 ## Our solution ##
 
 Bitcoin Improvements Proposals [32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki), [39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki), [44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki) have been created to guarantee anonimity and security of cryptotransactions. These BIPs compose a technology known as "Hierarchical Deterministic Wallet". Multy's development will be based on this technology.
 
-BIP 32 describes the idea of deterministic wallets: a system doesn't suppose any unespected things to happen in its development path. BIP 39 generates a so called seed-phrase - several randomly organised words which are a single key to all of your adresses at one time. BIP 44 determines the hierarchy of the adresses and their interconnections in a tree-form.
+BIP 32 describes an idea of deterministic wallets: a system doesn't suppose any unespected adn undetermined things to happen within it. BIP 39 generates a so called seed-phrase - several randomly organised words which are a single key to all your adresses at one time. BIP 44 determines the hierarchy of the adresses and their interconnections in a tree-form.
 
 The main purpose of the technology is as follows: if you know a seed-phrase you can get acceess to all of the wallets. It means that you don't have to try to remember those 100500 keys. And it concearns all altcoins, not only Bitcion.
 
