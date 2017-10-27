@@ -1,10 +1,10 @@
-Multy. Killer feature 1. One single password to all your cryptocurrencies!
+## Multy. Killer feature 1. One single password to all your cryptocurrencies! ##
 
 " What for are you working on another multicrypto wallet?"
 
 Nice question, isn't it?
 
-We decided to start a short cycle of articles dedicated to our killer features, it will be an elegant answer to the question above.
+We decided to start a short cycle of articles dedicated to our **Killer features**, it will be an elegant answer to the question above.
 
 ## Problem ##
 
