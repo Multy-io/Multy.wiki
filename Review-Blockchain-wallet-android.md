@@ -1,7 +1,7 @@
-https://play.google.com/store/apps/details?id=piuk.blockchain.android
+https://play.google.com/store/apps/details?id=piuk.blockchain.android<br/>
 https://github.com/blockchain
 
-+
+pluses
 - open source project;
 - fingerprint/PIN;
 - checking overlay apps which can still PIN or password by tapping;
@@ -13,6 +13,6 @@ https://github.com/blockchain
 - intuitive interface;
 - map with places which takes bitcoin.
 
--
+minuses
 - no push;
 - fingerprint sometimes isn't caught.
