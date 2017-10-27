@@ -1,3 +1,21 @@
+# Multy we are #
+**Наша команда. Пост №1**
+Друзья, давайте знакомиться! Одна из причин писать кошелек с открытым кодом - повысить ваше доверие к продукту, один из подпунктов в доверии - знание команд. Поэтому, начинаем еще одну рубрику и постепенно представляем наш #Multydreamteam :)
+
+**Вадим Маковский** - наш CEO, лидер, мотиватор, мастер в питчинге, нетворкинге, эксперт в блокчейн-технлогиях и мобильной разработке:
+
+* мечтает о мире, где мог бы кодить 24/7;
+* IT-предприниматель с 10-летним стажем;
+* участник и разработчик нескольких успешных стартапов; 
+* выпускник международной школы предпринимательства TechMinsk;
+* выпускник первой в Беларуси Imaguru Blockchain School;
+* победитель Imaguru Blockchain Hackathon и Datathon.
+
+-Let's Multy together!
+
+[facebook](https://www.facebook.com/MakVad), [instagram](https://www.instagram.com/vadimicus/), [linkedin](https://www.linkedin.com/in/vadimicus/)
+
+
 # Why Multy. Killer feature 2. Безопасность ваших активов #
 Сколько вы уже слышали историй о кражах валюты с кошельков: нечестные разработчики, захват/потеря телефона, забытый пароль? Перед тем, как установить приложение-кошелек, вы в любом случае читаете отзывы и выискиваете информацию о подобных неприятных историях. А вот у нас их не будет :)
 
@@ -13,24 +31,6 @@
 ![](https://github.com/Appscrunch/Multy/blob/master/KF%202.PNG)
 
 
-# Multy we are #
-**Наша команда. Пост №1**
-
-**Вадим Маковский** - business development, pitching, android/ios development, team lead, networking:
-
-* мечтает о мире, где мог бы кодить 24/7;
-* не окончил вуз, потому что разработка = <span class="emoji-outer emoji-sizer"><span class="emoji-inner" style="background: url(chrome-extension://immhpnclomdloikkpcefncmfgjbkojmh/emoji-data/sheet_apple_64.png);background-position:2.0833333333333335% 70.83333333333334%;background-size:4900%" data-codepoints="2665"></span></span>;
-* участник и разработчик нескольких стартапов; 
-* выпускников акселератора TechMinsk;
-* выпускник Imaguru BLockchain School
-* победитель хакатона по блокчейн-технологиям и Big Data.
-
--Let's Multy together! - говорит Вадим.
--Let's blockchain this world! - отвечает команда.
-
-Поехали!
-
-[facebook](https://www.facebook.com/MakVad), [instagram](https://www.instagram.com/vadimicus/), [linkedin](https://www.linkedin.com/in/vadimicus/)
 
 # Waves Recommeds #
 Команда AppsCrunch решаeт очень важную проблему, создавая мультивалютный кошелёк с открытым исходным кодом. Помимо заведомо выигрышной идеи, у них хорошее позиционирование и сильный лидер. Удачи ребятам!
