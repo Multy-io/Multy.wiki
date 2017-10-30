@@ -1,3 +1,28 @@
+# Multy we are #
+**Our Team #1**
+
+Well, guys, it's tome to get acquainted!
+One of the reasons we decided to create an open source wallet was to increase your loyalty tp our product. One of the key moments of product-loyalty is about the team that stands behind it. That is why we decided to start a new series of articles aimed to introduce our #Multydreamteam :)
+
+![Vadim Makovsky](https://github.com/Appscrunch/Multy/blob/master/Vadim-3.jpg)
+
+**Vadim Makovsky** - our CEO, leader, motivator, pitching and networking master, expert in blockchain-technologies and mobile development:
+
+* dreams of a world where he could code 24/7;
+* 10-years experienced IT-entrepreneur;
+* developer and cofounder of several successfull startups;
+* graduate of international startup accelerator TechMinsk;
+* graduate of the first ever in Belarus - Imaguru Blockchain Academy;
+* winner of Imaguru Blockchain Hackathon и Datathon.
+
+Motto: «It's like doing sports: if you really want it - nothing will ever stop you from getting it!»
+
+Sooo, **let's Multy together**, guys!
+
+[facebook](https://www.facebook.com/MakVad), [instagram](https://www.instagram.com/vadimicus/), [linkedin](https://www.linkedin.com/in/vadimicus/)
+
+
+
 ## Multy. Killer feature 1. One single password to all your cryptocurrencies! ##
 
 " What for are you working on another multicrypto wallet?"
