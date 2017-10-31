@@ -8,17 +8,20 @@
 |SQLChipher|[own, must read](https://www.zetetic.net/contributions/)|???|????|[Base link](https://github.com/sqlcipher/android-database-sqlcipher)|
 
 
-|Database name|20000 items inserting|100000 items inserting|getting from 100000|getting from 100000|
-|-------------|---------------------|----------------------|-------------------|-------------------|
-|Realm|2 min 43 sec 331 ms|17 min 50 sec 987 ms|38 ms(34800 item)|45 ms(34800 item)|
-|Realm|2 min 52 sec 689 ms|17 min 17 sec 968 ms|10 ms(78800 item)|22 ms(78800 item)|
-|Realm|--|17 min 07 sec 790 ms|10 ms(93828 item)|15 ms(93828 item)|
-|GreedDao|2 min 41 sec 258 ms|13 min 25 sec 822 ms|63 ms(34800 item)|49 ms(34800 item)|
-|GreedDao|--|13 min 21 sec 481 ms|43 ms(78800)|45 ms(78800)|
-|GreedDao|--|--|52 ms(93828)|44 ms(93828)|
-|SQLiteCipher|--|13 min 23 sec 822 ms|54 ms(34800 item)|48 ms(34800 item)|
-|SQLiteCipher|--|13 min 16 sec 104 ms|55 ms(78800 item)|46 ms(78800 item)|
-|SQLiteCipher|--|14 min 09 sec 068 ms|44 ms(93828 item)|55 ms(93828 item)|
+|Database name|100000 items inserting|getting from 100000|getting from 100000|
+|-------------|----------------------|-------------------|-------------------|
+|Realm|17 min 50 sec 987 ms|38 ms(34800 item)|45 ms(34800 item)|
+|Realm|17 min 17 sec 968 ms|10 ms(78800 item)|22 ms(78800 item)|
+|Realm|17 min 07 sec 790 ms|10 ms(93828 item)|15 ms(93828 item)|
+|Realm total|17 min 25 sec 921 ms|20 ms|28 ms|
+|GreedDao|13 min 25 sec 822 ms|63 ms(34800 item)|49 ms(34800 item)|
+|GreedDao|13 min 21 sec 481 ms|43 ms(78800)|45 ms(78800)|
+|GreedDao|--|52 ms(93828)|44 ms(93828)|
+|GreedDao total|13 min 23 sec 651 ms|53 ms|46 ms(93828)|
+|SQLiteCipher|13 min 23 sec 822 ms|54 ms(34800 item)|48 ms(34800 item)|
+|SQLiteCipher|13 min 16 sec 104 ms|55 ms(78800 item)|46 ms(78800 item)|
+|SQLiteCipher|14 min 09 sec 068 ms|44 ms(93828 item)|55 ms(93828 item)|
+|SQLiteCipher total|13 min 36 sec 331 ms|51 ms|50 ms|
 
 
 
