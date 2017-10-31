@@ -13,12 +13,12 @@
 |Realm|2 min 43 sec 331 ms|17 min 50 sec 987 ms|38 ms(34800 item)|--|
 |Realm|2 min 52 sec 689 ms|17 min 17 sec 968 ms|10 ms(78800 item)|--|
 |Realm|--|--|10 ms(93828 item)|--|
-|GreedDao|2 min 41 sec 258 ms|13 min 25 sec 822 ms|8 ms(34800 item)|--|
-|GreedDao|--|13 min 21 sec 481 ms|29 ms(78800)|--|
-|GreedDao|--|--|52 ms(93828)|--|
-|SQLiteCipher|--|13 min 23 sec 822 ms|48 ms(45634 item)|--|
-|SQLiteCipher|--|13 min 16 sec 104 ms|46 ms(23588 item)|--|
-|SQLiteCipher|--|14 min 09 sec 068 ms|44 ms(98345 item)|--|
+|GreedDao|2 min 41 sec 258 ms|13 min 25 sec 822 ms|8 ms(34800 item)|8 ms(34800 item)|
+|GreedDao|--|13 min 21 sec 481 ms|29 ms(78800)|57 ms(78800)|
+|GreedDao|--|--|52 ms(93828)|42 ms(93828)|
+|SQLiteCipher|--|13 min 23 sec 822 ms|54 ms(34800 item)|48 ms(34800 item)|
+|SQLiteCipher|--|13 min 16 sec 104 ms|55 ms(78800 item)|46 ms(78800 item)|
+|SQLiteCipher|--|14 min 09 sec 068 ms|44 ms(93828 item)|55 ms(93828 item)|
 
 
 
