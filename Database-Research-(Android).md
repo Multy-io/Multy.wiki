@@ -14,7 +14,7 @@
 |Realm|2 min 52 sec 689 ms|17 min 17 sec 968 ms|--|10 ms(78800 item)|
 |Realm|--|--|--|10 ms(93828 item)|
 |GreedDao|2 min 41 sec 258 ms|13 min 25 sec 822 ms|19 ms(34800 item)|8 ms(34800 item)|
-|GreedDao|--|--|--|29 ms(78800)|
+|GreedDao|--|13 min 21 sec 481 ms|--|29 ms(78800)|
 |GreedDao|--|--|--|52 ms(93828)|
 |SQLiteCipher|--|13 min 23 sec 822 ms|--|48 ms(456347 item)|
 |SQLiteCipher|--|13 min 16 sec 104 ms|--|46 ms(235882 item)|
