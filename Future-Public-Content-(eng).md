@@ -52,7 +52,14 @@ The main purpose of the technology is as follows: if you know a seed-phrase you 
 
 ![](https://github.com/Appscrunch/Multy/blob/master/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.PNG)
 
+# Multy — pre-seed раунд закрыт
+Last week we received 40 BTC from cyber•Fund!
+Well, one can't buy a luxury villa on them, so the money will be invested in the wallet's development, of course :)
+In fact, it's really great that now we don't have to warry about financial problems and may fully commit to the project.
+What is even greater is the fact that we received an amazing partner - cyber•Fund.
+Our small beginning of a big thing!
 
+![](http://www.coinfox.ru/images/cyberfund.jpg)
 
 # Hello world Multy!
 
