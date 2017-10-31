@@ -8,14 +8,17 @@ One of the reasons we decided to create an open source wallet was to increase yo
 
 **Vadim Makovsky** - our CEO, leader, motivator, pitching and networking master, expert in blockchain-technologies and mobile development:
 
-* dreams of a world where he could code 24/7;
+* Android-developer and a bit of Rython;
+* Dream of building a hole town one day;
 * 10-years experienced IT-entrepreneur;
-* developer and cofounder of several successfull startups;
-* graduate of international startup accelerator TechMinsk;
-* graduate of the first ever in Belarus - Imaguru Blockchain Academy;
-* winner of Imaguru Blockchain Hackathon и Datathon.
+* Took part in creation, management and development of more than 15 mobeile apps;
+* Graduate of international startup accelerator TechMinsk;
+* Graduate of the first ever in Belarus - Imaguru Blockchain Academy;
+* Winner of Imaguru Blockchain Hackathon и Datathon and several more hackathons;
+* Bought Lexus on his owm money;
+* Married, has a wonderful-wonderful son..
 
-Motto: «It's like doing sports: if you really want it - nothing will ever stop you from getting it!»
+It's like doing sports: if you really want it - nothing will ever stop you from getting it! © 
 
 Sooo, **let's Multy together**, guys!
 
