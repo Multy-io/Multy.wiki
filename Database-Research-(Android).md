@@ -9,15 +9,16 @@
 
 
 |Database name|20000 items inserting|100000 items inserting|getting from 36800|getting from 100000|
-|-------------|---------------------|----------------------|-------|------------|
+|-------------|---------------------|----------------------|------------------|-------------------|
 |Realm|2 min 43 sec 331 ms|17 min 50 sec 987 ms|13 ms|38 ms(34800 item)|
 |Realm|2 min 52 sec 689 ms|--|--|10 ms(78800 item)|
 |Realm|--|--|--|10 ms(93828 item)|
 |GreedDao|2 min 41 sec 258 ms|13 min 25 sec 822 ms|19 ms(34800 item)|8 ms(34800 item)|
 |GreedDao|--|--|--|29 ms(78800)|
 |GreedDao|--|--|--|52 ms(93828)|
-|SQLiteCipher|--|13 min 23 sec 822 ms|--|--|
-|SQLiteCipher|--|13 min 16 sec 104 ms|--|--|
+|SQLiteCipher|--|13 min 23 sec 822 ms|--|48 ms(456347 item)|
+|SQLiteCipher|--|13 min 16 sec 104 ms|--|46 ms(235882 item)|
+|SQLiteCipher|--|14 min 09 sec 068 ms|--|44 ms(983459 item)|
 
 
 
