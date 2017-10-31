@@ -17,7 +17,7 @@
 |GreedDao|13 min 25 sec 822 ms|63 ms(34800 item)|49 ms(34800 item)|
 |GreedDao|13 min 21 sec 481 ms|43 ms(78800)|45 ms(78800)|
 |GreedDao|--|52 ms(93828)|44 ms(93828)|
-|GreedDao total|13 min 23 sec 651 ms|53 ms|46 ms(93828)|
+|GreedDao total|13 min 23 sec 651 ms|53 ms|46 ms|
 |SQLiteCipher|13 min 23 sec 822 ms|54 ms(34800 item)|48 ms(34800 item)|
 |SQLiteCipher|13 min 16 sec 104 ms|55 ms(78800 item)|46 ms(78800 item)|
 |SQLiteCipher|14 min 09 sec 068 ms|44 ms(93828 item)|55 ms(93828 item)|
