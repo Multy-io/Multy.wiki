@@ -4,6 +4,18 @@
 
 ### f1() ###
 
+[Instance ID via GGLInstanceID](https://developers.google.com/instance-id/guides/ios-implementation#get_an_instance_id)
+
+### f2() ###
+
+**Identifier for Vendor (IDFV)**
+
+[Here](https://developer.apple.com/documentation/uikit/uidevice/1620059-identifierforvendor) is Apple Documentation about **identifierForVendor**.
+
+The value of this property is the same for apps that come from the same vendor running on the same device. A different value is returned for apps on the same device that come from different vendors, and for apps on different devices regardless of vendor.
+
+### f3() ###
+
 **Device token for appplication**
 
 Here is the recipe for device token
@@ -23,17 +35,6 @@ APNs can issue a new device token for a variety of reasons:
 
 **Note**
 Even user forbids APNS, we can use token, but never send notification. So we do not violate user permissions.
-
-### f2() ###
-
-
-### f3() ###
-
-**Identifier for Vendor (IDFV)**
-
-[Here](https://developer.apple.com/documentation/uikit/uidevice/1620059-identifierforvendor) is Apple Documentation about **identifierForVendor**.
-
-The value of this property is the same for apps that come from the same vendor running on the same device. A different value is returned for apps on the same device that come from different vendors, and for apps on different devices regardless of vendor.
 
 ### Keychain Storing ###
 
