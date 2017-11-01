@@ -26,51 +26,45 @@ You can disclose vulnerabilities by emailing appscrunch.multi@gmail.com. We will
 
 In your disclosure, please include a description and potential impact, steps to reproduce the issue and a name and link for attribution (if desired).
 
-Thank you!
+Thanks for your help!
 
 
 # Hack Multy Challenge #
 Security is out highest priority, so hack us please!
 Hack our Master Key generation system and get 1 BTC as reward.
  
-## **Условия** ## 
+## **Terms** ## 
 
-* отправить security report на appscrunch.multi@gmail.com
-* не злоупотреблять найденной уязвимостью (хищение/удаление/изменение данных)
-* публично не шарите найденный баг или уязвимость, пока мы его не исправим
-* при обнаружении одного бага несколькими участниками приз достаётся первому, кто его закоммитит
+* submit a security report at appscrunch.multi@gmail.com
+* do not take advantage of the problem you have discovered (downloading more data than necessary to demonstrate the vulnerability or deleting or modifying other people's data)
+* do not announce the issue until it has been resolved
+* please provide sufficient information to reproduce the problem for we could resolve it as quickly as possible (usually, the IP address or the URL of the affected system and a description of the vulnerability is sufficient)
 
-## **Какие ищем уязвимости** ##
+## **Vulnerabilities we are looking for** ##
 
-* критические уязвимости в блокчейн-протоколе
-* генерация секьюрного ключа
-* отображение баланса в фиате/крипте
-* обмен и пересылка средств
-* gps/nfc/camera 
-* аутентификация, вход
-* перехват трансакций, история трансакций
-* удаление адресов
-* восстановление персональных данных после удаления кошелька с девайса
-* админка
-* и т.д.
+* critical vulnerabilities in blockchain
+* seed-phrase generation
+* transaction history
+* addresses, wallets stability
+* restoration of personal data 
+* system security issues
+* encryption 
+* and much more
 
-## **Приоритетность** ##
+## **Reward Guidelines** ##
 
-* **Р1 - Критическая (0.08 BTC)**: уязвимости, которые могут привести к потере средств, доступа к кошельку, личной информации (Vertical Authentication bypass, SSRF, XXE, SQL Injection, User authentication bypass)
-* **Р2 - Высокая (0.16 BTC)**: серверная стабильность платформы (ateral authentication bypass, Stored XSS, CSRF)
-* **Р3 - Средняя (0.04 BTC)**: уязвимости, затрагивающие нескольких пользователей, их взамодейтсвие необязательно (Reflective XSS, Direct object reference, URL Redirect, CSRF)
-* **Р4 - Низкая (0.02 BTC)**: баги активностей отдельных пользователей (Common flaws, Debug information, Mixed Content)
-* **Р5 - Очень низкая**: предложение/замечания по дизайну, капчи, DDoS атаки
+* **Р1 - Critical (0.08 BTC)**: Vulnerabilities that cause a privilege escalation on the platform from unprivileged to admin, allows remote code execution, financial theft, etc
+* **Р2 - High (0.16 BTC)**: Vulnerabilities that affect the security of the platform including the processes it supports. 
+* **Р3 - Medium (0.04 BTC)**: Vulnerabilities that affect multiple users, and require little or no user interaction to trigger.
+* **Р4 - Low (0.02 BTC)**: Issues that affect singular users and require interaction or significant prerequisites (MitM) to trigger. 
+* **Р5 - Low-low**: Non-exploitable weaknesses and “won’t fix” vulnerabilities. Examples: Best practices, mitigations, issues that are by design or acceptable business risk to the customer such as use of CAPTCHAS.
 
-Источник: https://pages.bugcrowd.com/hubfs/PDFs/Bugcrowd-Vulnerability-Rating-Taxonomy.pdf)
+Bugs' classification source: https://pages.bugcrowd.com/hubfs/PDFs/Bugcrowd-Vulnerability-Rating-Taxonomy.pdf)
 
-### Главный приз - **5 BTC** за хак шифра. ###
+### The main prize - **1 BTC** for our Master Key Hack ###
 
 ## **Что исследуем?** ##
-Android/IOS версии Multy.io
+Android/IOS versions of Multy.io
 
 
 ***Are you ready?***
-
-
-
