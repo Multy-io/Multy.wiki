@@ -1,6 +1,10 @@
 We conducted a study for two most popular DataBases with encryption: [Realm](https://realm.io/docs/swift/latest/) and
 [SQLite + SQLCipher](https://github.com/stephencelis/SQLite.swift).
 
+*If your project requires encryption or speed, then Realm is an obvious choice. If your project has a complex data model that changes frequently, then Core Data might be a better choice.
+[Proof of concept](https://cocoacasts.com/core-data-or-realm/)
+
+
 In our study we make 100 0000 of inserts for both db.
 
 # REALM
