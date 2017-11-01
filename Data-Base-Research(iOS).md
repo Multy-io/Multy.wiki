@@ -60,6 +60,12 @@ Object id = 75000 -----    0.003761292 seconds
 ### iPhone 6s
 100.734026542 seconds ≈ 1.8 minute   --- All objects one by one
 
+Object id = 25000 -----    0.022970333 seconds
+
+Object id = 50000 -----    0.000941875 seconds
+
+Object id = 75000 -----    0.000759333 seconds
+
 ------------------------------------------------------------------------------------------------------------
 
 This db was very not user friendly for developer and get many time for install.
