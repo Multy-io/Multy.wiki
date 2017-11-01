@@ -10,7 +10,8 @@ In our study we make 100 0000 of inserts for both db.
 |iPhone-6|1595.26757625 seconds ≈ 26.5 minutes|63.889594291 seconds ≈ 1.02 minute|0.024680166 seconds|0.000911209 seconds|0.00061875 seconds|
 |iPhone-5s|1712.079746083 seconds ≈ 28.5 minutes|66.468130708 seconds ≈ 1.04 minute|0.023555917 seconds|0.0009235 seconds|0.000887458 seconds|
 
- Also Realm is the most popular db and has nice support of dev comunity.
+
+Also Realm is the most popular db and has nice support of dev comunity.
 -----------------------------------------------------------------------------------------------------------------
 
 # SQLite + SQLCipher
