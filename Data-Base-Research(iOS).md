@@ -3,44 +3,62 @@ We conducted a study for two most popular DataBases with encryption: [Realm](htt
 
 In our study we make 100 0000 of inserts for both db.
 
-### _**Results of Realm for writing:**_
-iPhone 6
+## **Results of Realm for writing:**
+### iPhone 6
 1595.26757625 seconds ≈ 26.5 minutes
 
-iPhone 5s
+### iPhone 5s
 1712.079746083 seconds ≈ 28.5 minutes
 
 
-### _**Realm reading(100K objects):**_
-iPhone 6
-63.889594291 seconds ≈ 1.02 minute
+## **Realm reading:**
+### iPhone 6
+63.889594291 seconds ≈ 1.02 minute   --- All objects one by one
 
-iPhone 5s
-66.468130708 seconds ≈ 1.04 minute
+Object id = 25000 -----    0.024680166 seconds
+
+Object id = 50000 -----    0.000911209 seconds
+
+Object id = 75000 -----    0.00061875  seconds
+
+### iPhone 5s
+66.468130708 seconds ≈ 1.04 minute   --- All objects one by one
+
+Object id = 25000 -----    0.023555917 seconds
+
+Object id = 50000 -----    0.0009235 seconds
+
+Object id = 75000 -----    0.000887458  seconds
 
 ----------------------------------------------------------------------------------------------------
  Also Realm is the most popular db and has nice support of dev comunity.
 
 ----------------------------------------------------------------------------------------------------
 
-### Results of SQLite + SQLCipher
+## Results of SQLite + SQLCipher
 
-## Writing:
+### ---**Writing:**
 
-iPhone 6
+### iPhone 6
 1627.521456 seconds ≈ 27 minutes
 
-iPhone 6s
+### iPhone 6s
 1504.579757208 seconds ≈ 25 minutes
 
 
-## Reading
+### ---**Reading**
 
-iPhone 6
-120.184145834 seconds ≈ 2 minutes
+### iPhone 6
+120.184145834 seconds ≈ 2 minutes    --- All objects one by one
 
-iPhone 6s
-100.734026542 seconds ≈ 1.8 minute
+Object id = 25000 -----    0.005854 seconds
+
+Object id = 50000 -----    0.00222675 seconds
+
+Object id = 75000 -----    0.003761292 seconds
+
+### iPhone 6s
+100.734026542 seconds ≈ 1.8 minute   --- All objects one by one
 
 ------------------------------------------------------------------------------------------------------------
 
