@@ -1,10 +1,37 @@
 (выделить домен под программу - для пубичного обсуждения и офиширования уязвимостей, получателей средства публикуем: в дев блоге и на сайте с баунти)
 
-# Hack Multy!
+High time to announce our **Bug Bounty** programm.
 
-Друзья, объявляем нашу **Bug Bounty** программу.
+We want our adored Multy.io to be the finest and safest crypto storage for you. So let's use this platform for an easy discussion of your bug's findings.
 
-Безопасность - наш приоритет в разработке кошелька, поэтому **взломайте нас, пожалуйста!**
+### **Responsible disclosure** ###
+
+It includes:
+* giving our team enough time to fix an issue before it is announced
+* making a huge effort to avoid privacy violations, the destruction of data or interruption of service
+
+We will award you a proper recognition for any bug if followed the rules above.
+
+We are offering to publish the names of people who help Multy.io find and fix security bugs.
+
+### **Possible bugs** ###
+* UI/design complaints
+* service vulnerabilities
+* seed-phrase generation
+* transaction speed
+* gps/nfc/camera functionality
+* balance display in fiat and crypto and much more
+
+You can disclose vulnerabilities by emailing appscrunch.multi@gmail.com. We will do our best to respond as quickly as possible.
+
+In your disclosure, please include a description and potential impact, steps to reproduce the issue and a name and link for attribution (if desired).
+
+Thank you!
+
+
+# Hack Multy Challenge #
+Security is out highest priority, so hack us please!
+Hack our Master Key generation system and get 1 BTC as reward.
  
 ## **Условия** ## 
 
@@ -42,5 +69,8 @@
 ## **Что исследуем?** ##
 Android/IOS версии Multy.io
 
+
 ***Are you ready?***
+
+
 
