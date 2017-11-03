@@ -39,4 +39,6 @@ install_name_tool -change /Users/macbook/Projects/build-multy-core/third-party/g
 install_name_tool -change @rpath/libmulty_cored.dylib @executable_path/Frameworks/libmulty_cored.dylib /Users/macbook/Projects/TestLibObjC/TestLibObjC/libmulty_testd.dylib
 
 install_name_tool -change /Users/macbook/Projects/Multy-Core/third-party/libwally-core/out/Static/arm64/lib/libwallycore.0.dylib @executable_path/Frameworks/libwallycore.0.dylib /Users/macbook/Projects/TestLibObjC/TestLibObjC/libmulty_testd.dylib
+
+install_name_tool -id @executable_path/Frameworks/libgtestd.dylib /Users/macbook/Projects/TestLibObjC/TestLibObjC/libgtestd.dylib
 ```
