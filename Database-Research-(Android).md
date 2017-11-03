@@ -1,5 +1,20 @@
 # Secure database research for Android #
 
+It were chosen three the most fastest Databases with encription. We needed to test their performance to choose one for our project. First table shows databases names, they are open source or not, encription algorithm and some links.
+We structured results into second table. Tests were performed a few times with the next object
+
+````
+public class City extends RealmObject {
+
+    private int id;
+    private String address;
+    private String zip;
+
+}
+````
+
+Realm won in our tests.
+
 |Database name|License|Data encryption Method|Profits|Descriptions|
 |-------------|-------|----------------------|-------|------------|
 |Realm|[Apache 2.0](https://realm.io/legal/developer-license-terms/)|AES-256|RxJaxa, Change Listeners|[link1](https://en.wikipedia.org/wiki/Realm_(database)), [link2](https://github.com/realm/realm-java), [how to encrypt](https://www.strv.com/blog/encrypted-realm-android-keystore)|
