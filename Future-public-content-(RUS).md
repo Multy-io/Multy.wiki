@@ -1,3 +1,20 @@
+#Multy we are. Part 2#
+Добрейшего Вам дня, друзья!
+
+Пришло время представить ещё одного очень важного участника нашей #multydreamteam!
+
+Итак - *Василий Немков*, back-end разработчик Multy.io, кроссплатформенный архитектор
+
+![](https://github.com/Appscrunch/Multy/blob/master/Vasya%20golos-2.jpg)
+
+* 12-летний опыт разработки программного софта
+
+[linkedin](https://www.linkedin.com/in/vasily-nemkov/)
+
+
+
+
+
 # We need your opinion #
 
 Несколькими постами ранее мы обещали самый лучший UI для нашего Multy.
