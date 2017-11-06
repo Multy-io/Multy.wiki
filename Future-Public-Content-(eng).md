@@ -1,7 +1,32 @@
+# Multy we are. Part 2 #
+
+Are you ready to meet one more rather important member of our #multydreamteam ?
+
+Пришло время представить ещё одного очень важного участника нашей #multydreamteam!
+
+Итак - **Василий Немков**, back-end разработчик Multy.io, кроссплатформенный архитектор, блокчейн-разработчик.
+
+![](https://github.com/Appscrunch/Multy/blob/master/Vasya%20golos-2.jpg)
+
+* Кодит на C/C++, Python, Linux (и не только) более 15 лет;
+* Занимался разработкой Яндекс браузера;
+* Участник более 6 крупных проектов (графические редакторы, VPN-клиентинг);
+* Во время работы на wargaming.net помог уменьшить расходуемый трафик в 4 раза;
+* Увлекается гештальтпсизологией, проходил тренинг по эннеаргамме;
+* Занимается тайским боксом;
+* Женат, воспитывает милейшую дочь, по просьбе которой каждое утро поет злые песенки из "Бременских музыкантов", а перед сном рассказывает наизусть Айболита.
+
+"Прошлое забыто, будущее закрыто, настоящее даровано..."
+
+[linkedin](https://www.linkedin.com/in/vasily-nemkov/)
+
+[facebook](https://www.facebook.com/vasily.nemkov)
+
+
 # Multy we are #
 **Our Team #1**
 
-Well, guys, it's tome to get acquainted!
+Well, guys, it's time to get acquainted!
 One of the reasons we decided to create an open source wallet was to increase your loyalty tp our product. One of the key moments of product-loyalty is about the team that stands behind it. That is why we decided to start a new series of articles aimed to introduce our #Multydreamteam :)
 
 ![Vadim Makovsky](https://github.com/Appscrunch/Multy/blob/master/Vadim-3.jpg)
