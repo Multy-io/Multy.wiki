@@ -63,8 +63,4 @@ Bugs' classification source: https://pages.bugcrowd.com/hubfs/PDFs/Bugcrowd-Vuln
 
 ### The main prize - **1 BTC** for our Master Key Hack ###
 
-## **Что исследуем?** ##
-Android/IOS versions of Multy.io
-
-
 ***Are you ready?***
