@@ -1,4 +1,4 @@
-# Multy we are. Part 2 #
+# Multy we are. Our Team #2 #
 
 Are you ready to meet one more rather important member of our #multydreamteam ?
 
