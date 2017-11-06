@@ -1,11 +1,3 @@
-# Why Multy. Killer Feature 2. We are different #
-
-"Да таких кошельков просто тысячи!"
-
-А вот и нет. **Мы другие**. Докажем, почему.
-
-(отзывы пользователей других кошельков - наше решение)
-
 # Multy we are. Part 2 #
 
 Добрейшего Вам дня, друзья!
@@ -29,6 +21,17 @@
 [linkedin](https://www.linkedin.com/in/vasily-nemkov/)
 
 [facebook](https://www.facebook.com/vasily.nemkov)
+
+# Why Multy. Killer Feature 2. We are different # (08.11)
+
+"Да таких кошельков просто тысячи!"
+
+А вот и нет. **Мы другие**. Докажем, почему.
+
+(отзывы пользователей других кошельков - наше решение)
+
+
+# Multy Bug Bounty Programm Started! # (10.11)
 
 
 # We need your opinion #
