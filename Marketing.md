@@ -1,3 +1,5 @@
+Оптимальное **[время постинга](https://blog.hubspot.com/marketing/best-times-post-pin-tweet-social-media-infographic)** в англоговорящих социальных сетях
+
 Базовая **[аналитика](https://docs.google.com/spreadsheets/d/1snKuBkbDyN6HUeDoOIKZ1hy5KdBmi8SwNiPnDKgM6kg/edit?usp=sharing)** (рейтинги, оценки, негативные отзывы, категории, дата релиза) о мульти- и монокриптовалютных кошельках.
 
 **[Список СМИ для публикаций](https://docs.google.com/spreadsheets/d/1lS8-hh5n24aWiSZAnewXCs2TxXdPvAiSuQoGupq3yws/edit#gid=605392838)**
