@@ -2,21 +2,19 @@
 
 Are you ready to meet one more rather important member of our #multydreamteam ?
 
-Пришло время представить ещё одного очень важного участника нашей #multydreamteam!
-
-Итак - **Василий Немков**, back-end разработчик Multy.io, кроссплатформенный архитектор, блокчейн-разработчик.
+**Vasily Nemkov**, core developer, cross-platform architechtor, blockchain expert.
 
 ![](https://github.com/Appscrunch/Multy/blob/master/Vasya%20golos-2.jpg)
 
-* Кодит на C/C++, Python, Linux (и не только) более 15 лет;
-* Занимался разработкой Яндекс браузера;
-* Участник более 6 крупных проектов (графические редакторы, VPN-клиентинг);
-* Во время работы на wargaming.net помог уменьшить расходуемый трафик в 4 раза;
-* Увлекается гештальтпсизологией, проходил тренинг по эннеаргамме;
-* Занимается тайским боксом;
-* Женат, воспитывает милейшую дочь, по просьбе которой каждое утро поет злые песенки из "Бременских музыкантов", а перед сном рассказывает наизусть Айболита.
+* Has been coding C/C++, Python for Linux, Windows, Mac (and what not) for more than 15 years;
+* Contributed to more than 6 great projects (a graphic redactor, VoIP-clients and messengers);
+* While working for wargaming.net contributed to 4 times reduction of traffic between nodes;
+* Worked on Yandex Browser development;
+* Interested in psyhcology;
+* Exercises thai boxing; 
+* Married, brings up a cutiest little girl, every morning singing songs from a soviet cartoon "Wash'em Clean"  and every night reading from memory "Doctor Powderpill" for her.
 
-"Прошлое забыто, будущее закрыто, настоящее даровано..."
+"Yesterday is history, tomorrow is a mystery, but today is a gift. That is why it is called the present."
 
 [linkedin](https://www.linkedin.com/in/vasily-nemkov/)
 
