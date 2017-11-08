@@ -50,7 +50,7 @@ We are offering to publish the names of people who help Multy.io find and fix se
 ## **[Reward Guidelines](https://pages.bugcrowd.com/hubfs/PDFs/Bugcrowd-Vulnerability-Rating-Taxonomy.pdf)** ##
 
 * **Р1 - Critical (0.08 BTC)**: Vulnerabilities that cause a privilege escalation on the platform from unprivileged to admin, allows remote code execution, financial theft, etc
-* **Р2 - High (0.16 BTC)**: Vulnerabilities that affect the security of the platform including the processes it supports. 
+* **Р2 - High (0.06 BTC)**: Vulnerabilities that affect the security of the platform including the processes it supports. 
 * **Р3 - Medium (0.04 BTC)**: Vulnerabilities that affect multiple users, and require little or no user interaction to trigger.
 * **Р4 - Low (0.02 BTC)**: Issues that affect singular users and require interaction or significant prerequisites (MitM) to trigger. 
 * **Р5 - Low-low**: Non-exploitable weaknesses and “won’t fix” vulnerabilities. Examples: Best practices, mitigations, issues that are by design or acceptable business risk to the customer such as use of CAPTCHAS.
