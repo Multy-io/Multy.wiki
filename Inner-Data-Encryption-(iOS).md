@@ -7,29 +7,30 @@
 [Instance ID via GGLInstanceID](https://developers.google.com/instance-id/guides/ios-implementation#get_an_instance_id)
 
 CODE:
-
-        let instanceIDConfig = GGLInstanceIDConfig.default()
-        instanceIDConfig?.delegate = self
-        GGLInstanceID.sharedInstance().start(with: instanceIDConfig)
+```
+let instanceIDConfig = GGLInstanceIDConfig.default()
+instanceIDConfig?.delegate = self
+GGLInstanceID.sharedInstance().start(with: instanceIDConfig)
         
-        let iidInstance = GGLInstanceID.sharedInstance()
+let iidInstance = GGLInstanceID.sharedInstance()
         
-        let handler : (String?, Error?) -> Void = { (identity, error) in
-            if let iid = identity {
-                self.instanceIDToken = iid
-                print("instanceIDToken: \(self.instanceIDToken)")
+let handler : (String?, Error?) -> Void = { (identity, error) in
+    if let iid = identity {
+        self.instanceIDToken = iid
+        print("instanceIDToken: \(self.instanceIDToken)")
                 
-                DispatchQueue.main.async {
-                    if !self.devicePushToken.isEmpty {
-                        self.generateMasterKey()
-                    }
-                }
-            } else {
-                print(error)
+        DispatchQueue.main.async {
+            if !self.devicePushToken.isEmpty {
+                self.generateMasterKey()
             }
         }
+    } else {
+        print(error)
+    }
+}
         
-        iidInstance?.getWithHandler(handler)
+iidInstance?.getWithHandler(handler)
+```
 
 ### f2() ###
 
