@@ -6,7 +6,7 @@ Hack our [Master Key generation method](https://github.com/Appscrunch/MultyAndro
  
 Master Key is unique for each device installation and generates itself in a rather secure [way](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage). 
 
-Your **task** is to generate(!) an absolutely equal key on two devices/platforms. Our open source decision can be found here. Remember that our code may not be modified.
+Your **task** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code may not be modified.
 
 ## **Terms** ## 
 
