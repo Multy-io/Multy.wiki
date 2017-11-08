@@ -39,6 +39,15 @@ CODE:
 
 The value of this property is the same for apps that come from the same vendor running on the same device. A different value is returned for apps on the same device that come from different vendors, and for apps on different devices regardless of vendor.
 
+CODE:
+
+func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
+        let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
+        print("push token: \(token)")
+        NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
+                                        object: token)
+}
+
 ### f3() ###
 
 **Device token for appplication**
