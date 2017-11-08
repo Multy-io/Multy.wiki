@@ -6,15 +6,15 @@ Hack our [Master Key generation method](https://github.com/Appscrunch/MultyAndro
  
 Master Key is unique for each device installation and generates itself in a rather secure [way](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage). 
 
-Your **task** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code may not be modified.
+Your **task** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code must not be modified.
 
 ## **Terms** ## 
 
 * Submit a security report at support@multy.io: describe the steps you took to find vulnerabilities and send us the code you used;
 * Do not damp operating memory of the device;
-* Be ready to demonstrate "two equal master keys" generating process on two devices to our team via Skype.
+* Be ready to demonstrate two equal master keys generating process on your devices to our team via Skype.
 
-If following all steps above correctly you manage to prove the hack fact - you will get your prize!
+If you follow all the steps described above and manage to prove the hack fact - the prize is yours!
 
 It's a chance of winning 1 BTC!
 
