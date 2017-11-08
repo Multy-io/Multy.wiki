@@ -90,13 +90,7 @@ PackageInfo info;
 [Cсылка](https://developer.apple.com/documentation/uikit/uidevice/1620059-identifierforvendor) на документацию Apple по **identifierForVendor**.
 
 ```
-func application(_ application: UIApplication, 
-didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
-        let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
-        print("push token: \(token)")
-        NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
-                                        object: token)
-}
+UIDevice.current.identifierForVendor!.uuidString
 ```
 
 ### f3() - привязка **MK** к конкретному устройству ###
@@ -119,8 +113,13 @@ Settings.Secure.getString(context.getContentResolver(), Settings.Secure.ANDROID_
 
 Для iOS берется токен для пуш-уведомлений. 
 ```
-UIDevice.current.identifierForVendor!.uuidString
-
+func application(_ application: UIApplication, 
+didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
+        let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
+        print("push token: \(token)")
+        NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
+                                        object: token)
+}
 ```
 ## Итог ##
 
