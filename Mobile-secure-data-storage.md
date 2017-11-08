@@ -107,6 +107,9 @@ try {
 
 Решения:
 * android
+```
+Settings.Secure.getString(context.getContentResolver(), Settings.Secure.ANDROID_ID)
+```
 * ios
 
 ## Итог ##
