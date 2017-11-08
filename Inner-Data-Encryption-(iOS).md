@@ -83,8 +83,6 @@ Keychain storage use to secure data with UID key. Stored data can be marked "...
 
 
 ```
-#!swift
-
 let kSecAttrAccessibleWhenUnlockedThisDeviceOnly: CFString
 The data in the keychain item can be accessed only while the device is unlocked by the user.
 ```
