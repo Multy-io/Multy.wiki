@@ -4,16 +4,17 @@ Security is our highest priority, so hack us please! We are an open source proje
 
 Hack our Master Key generation method for Android Platform and get **1 BTC** as reward.
  
-Master Key is unique for each device and generates itself in a rather secure [way](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage). Your task is to generate an absolutely equal key on your device/platform. 
+Master Key is unique for each device and generates itself in a rather secure [way](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage). Your task is to generate(!) an absolutely equal key on two devices/platforms. Our open source decision can be found here
 
 ## **Terms** ## 
 
-* Submit a security report at support@multy.io: how did you do that, which steps did you have to take and why
-* Do not take advantage of the base hacked (downloading more data than necessary to demonstrate the vulnerability or deleting or modifying other people's data)
+* Submit a security report at support@multy.io: describe the steps you took to find vulnerabilities and send us code you used
+* Do not damp operating memory of the device
+* Be ready to demonstrate "two equal master keys" generating process on two devices to our team via Skype
 
-If following your steps we manage to build an absolutely equal Master Key and gain access to the Data Base - the prize will be yours.
+If following all steps above correctly you manage to prove the hack fact - you will get your prize!
 
-Let us remind you of a chance of winning 1 BTC!
+It's a chance of winning 1 BTC!
 
 ***Are you ready?***
 
