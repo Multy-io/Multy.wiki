@@ -68,26 +68,18 @@ f2() = SHA256(signCertificate);
 * android
 ```
 PackageInfo info;
-try {
+        try {
+            info = context.getPackageManager().getPackageInfo(
+                    context.getPackageName(), PackageManager.GET_SIGNATURES);
 
-    info = getPackageManager().getPackageInfo(
-        "io.multy.android", PackageManager.GET_SIGNATURES);
-
-    for (Signature signature : info.signatures) {
-        MessageDigest md;
-        md = MessageDigest.getInstance("SHA");
-        md.update(signature.toByteArray());
-        String hashFromAppSig = new String(Base64.encode(md.digest(), 0));
-        Log.e("Hash key", hashFromAppSig);
-    }
-
-} catch (NameNotFoundException e1) {
-    Log.e("name not found", e1.toString());
-} catch (NoSuchAlgorithmException e) {
-    Log.e("no such an algorithm", e.toString());
-} catch (Exception e) {
-    Log.e("exception", e.toString());
-}
+            for (Signature signature : info.signatures) {
+                MessageDigest md = MessageDigest.getInstance(context.getString(R.string.sha));
+                md.update(signature.toByteArray());
+                return md.digest();
+            }
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
 ```
 
 
