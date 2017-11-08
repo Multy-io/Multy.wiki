@@ -6,7 +6,7 @@
 
 [Instance ID via GGLInstanceID](https://developers.google.com/instance-id/guides/ios-implementation#get_an_instance_id)
 
-`CODE:
+CODE:
 
         let instanceIDConfig = GGLInstanceIDConfig.default()
         instanceIDConfig?.delegate = self
@@ -29,7 +29,7 @@
             }
         }
         
-        iidInstance?.getWithHandler(handler)`
+        iidInstance?.getWithHandler(handler)
 
 ### f2() ###
 
