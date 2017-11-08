@@ -63,6 +63,7 @@ APNs can issue a new device token for a variety of reasons:
 * Other system-defined events
 
 CODE:
+```
         func application(_ application: UIApplication, 
         didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
                 let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
@@ -70,7 +71,7 @@ CODE:
                 NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
                                                 object: token)
         }
-        
+```
 
 **Note**
 If user forbids APNS, we can use token, but never send notification. So we do not violate user's permissions.
