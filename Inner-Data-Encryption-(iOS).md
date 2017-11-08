@@ -7,6 +7,7 @@
 [Instance ID via GGLInstanceID](https://developers.google.com/instance-id/guides/ios-implementation#get_an_instance_id)
 
 `CODE:
+
         let instanceIDConfig = GGLInstanceIDConfig.default()
         instanceIDConfig?.delegate = self
         GGLInstanceID.sharedInstance().start(with: instanceIDConfig)
