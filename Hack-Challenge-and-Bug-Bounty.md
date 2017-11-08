@@ -6,12 +6,12 @@ Hack our [Master Key generation method](https://github.com/Appscrunch/MultyAndro
  
 Master Key is unique for each device installation and generates itself in a rather secure [way](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage). 
 
-So your **task** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code must not be modified.
+So your **challenge** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code must not be modified.
 
 ## **Terms** ## 
 
 * Submit a security report at support@multy.io: describe the steps you took to find vulnerabilities and send us the code you used;
-* Do not damp operating memory of the device;
+* Do not dump operating memory of the device;
 * Be ready to demonstrate two equal master keys generating process on your devices to our team via Skype.
 
 If you follow all the steps described above and manage to prove the hack fact - the prize is yours (if you are the first to have coped with the challenge)!
@@ -35,7 +35,7 @@ It includes:
 
 * providing sufficient information to reproduce the problem for we could resolve it as quickly as possible (usually, the IP address or the URL of the affected system and a description of the vulnerability is sufficient)
 * making a huge effort to avoid privacy violations, the destruction of data or interruption of service
-* not announcing the issue until it has been resolved
+* do not disclose vulnerability until it has been resolved
 
 We will award you a proper recognition for any bug if followed the rules above.
 
@@ -54,7 +54,7 @@ We are offering to publish the names of people who help Multy.io find and fix se
 * **Р1 - Critical (0.08 BTC)**: Vulnerabilities that cause a privilege escalation on the platform from unprivileged to admin, allows remote code execution, financial theft, etc
 * **Р2 - High (0.06 BTC)**: Vulnerabilities that affect the security of the platform including the processes it supports. 
 * **Р3 - Medium (0.04 BTC)**: Vulnerabilities that affect multiple users, and require little or no user interaction to trigger.
-* **Р4 - Low (0.02 BTC)**: Issues that affect singular users and require interaction or significant prerequisites (MitM) to trigger. 
+* **Р4 - Low (0.02 BTC)**: Issues that affect singule users and require interaction or significant prerequisites (MitM) to trigger. 
 * **Р5 - Low-low**: Non-exploitable weaknesses and “won’t fix” vulnerabilities. Examples: Best practices, mitigations, issues that are by design or acceptable business risk to the customer such as use of CAPTCHAS.
 
 You can disclose vulnerabilities by emailing support@multy.io
