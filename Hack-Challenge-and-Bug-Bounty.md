@@ -1,12 +1,12 @@
 # Master Key Hack Challenge (for Android Platform) #
 
-Security is our highest priority, so **hack us please**! We are an open source project as far as you remember, all the data and code you can find [here](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator).
+Security is our highest priority, so **hack us please**! 
 
 Hack our [Master Key generation method](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) for Android Platform and get **1 BTC** as reward.
  
 Master Key is unique for each device installation and generates itself in a rather secure [way](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage). 
 
-Your **task** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code must not be modified.
+So your **task** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code must not be modified.
 
 ## **Terms** ## 
 
@@ -19,6 +19,8 @@ If you follow all the steps described above and manage to prove the hack fact - 
 It's a chance of winning 1 BTC!
 
 ***Are you ready?***
+
+![](https://github.com/Appscrunch/Multy/blob/master/Bitcoin-security.jpg)
 
 
 # Bug Bounty #
