@@ -8,9 +8,9 @@ Master Key is unique for each device and generates itself in a rather secure [wa
 
 ## **Terms** ## 
 
-* Submit a security report at support@multy.io: describe the steps you took to find vulnerabilities and send us code you used
-* Do not damp operating memory of the device
-* Be ready to demonstrate "two equal master keys" generating process on two devices to our team via Skype
+* Submit a security report at support@multy.io: describe the steps you took to find vulnerabilities and send us the code you used;
+* Do not damp operating memory of the device;
+* Be ready to demonstrate "two equal master keys" generating process on two devices to our team via Skype.
 
 If following all steps above correctly you manage to prove the hack fact - you will get your prize!
 
