@@ -68,18 +68,18 @@ f2() = SHA256(signCertificate);
 * android
 ```
 PackageInfo info;
-        try {
-            info = context.getPackageManager().getPackageInfo(
-                    context.getPackageName(), PackageManager.GET_SIGNATURES);
+    try {
+        info = context.getPackageManager().getPackageInfo(
+                context.getPackageName(), PackageManager.GET_SIGNATURES);
 
-            for (Signature signature : info.signatures) {
-                MessageDigest md = MessageDigest.getInstance(context.getString(R.string.sha));
-                md.update(signature.toByteArray());
-                return md.digest();
-            }
-        } catch (Exception e) {
-            e.printStackTrace();
+        for (Signature signature : info.signatures) {
+            MessageDigest md = MessageDigest.getInstance(context.getString(R.string.sha));
+            md.update(signature.toByteArray());
+            return md.digest();
         }
+    } catch (Exception e) {
+        e.printStackTrace();
+    }
 ```
 
 
