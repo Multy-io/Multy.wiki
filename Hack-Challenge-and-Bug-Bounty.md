@@ -14,7 +14,7 @@ So your **task** is to generate(!) an absolutely equal key on two devices/platfo
 * Do not damp operating memory of the device;
 * Be ready to demonstrate two equal master keys generating process on your devices to our team via Skype.
 
-If you follow all the steps described above and manage to prove the hack fact - the prize is yours!
+If you follow all the steps described above and manage to prove the hack fact - the prize is yours (if you are the first to have coped with the challenge)!
 
 It's a chance of winning 1 BTC!
 
