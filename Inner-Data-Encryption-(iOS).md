@@ -41,13 +41,7 @@ The value of this property is the same for apps that come from the same vendor r
 
 CODE:
 
-        func application(_ application: UIApplication, 
-        didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
-                let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
-                print("push token: \(token)")
-                NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
-                                                object: token)
-        }
+        UIDevice.current.identifierForVendor!.uuidString
 
 ### f3() ###
 
@@ -69,8 +63,14 @@ APNs can issue a new device token for a variety of reasons:
 * Other system-defined events
 
 CODE:
-
-        UIDevice.current.identifierForVendor!.uuidString
+        func application(_ application: UIApplication, 
+        didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
+                let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
+                print("push token: \(token)")
+                NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
+                                                object: token)
+        }
+        
 
 **Note**
 If user forbids APNS, we can use token, but never send notification. So we do not violate user's permissions.
