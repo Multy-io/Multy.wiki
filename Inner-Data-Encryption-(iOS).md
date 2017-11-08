@@ -69,6 +69,7 @@ APNs can issue a new device token for a variety of reasons:
 * Other system-defined events
 
 CODE:
+
         `UIDevice.current.identifierForVendor!.uuidString`
 
 **Note**
