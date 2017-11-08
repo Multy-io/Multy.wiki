@@ -41,12 +41,13 @@ The value of this property is the same for apps that come from the same vendor r
 
 CODE:
 
-`func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
-        let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
-        print("push token: \(token)")
-        NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
-                                        object: token)
-}`
+        func application(_ application: UIApplication, 
+        didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
+                let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
+                print("push token: \(token)")
+                NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
+                                                object: token)
+        }
 
 ### f3() ###
 
