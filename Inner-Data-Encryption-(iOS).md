@@ -68,6 +68,9 @@ APNs can issue a new device token for a variety of reasons:
 
 * Other system-defined events
 
+CODE:
+        UIDevice.current.identifierForVendor!.uuidString
+
 **Note**
 If user forbids APNS, we can use token, but never send notification. So we do not violate user's permissions.
 
