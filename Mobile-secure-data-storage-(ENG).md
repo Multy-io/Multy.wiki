@@ -3,25 +3,26 @@
 This article describes basic principles and the solution to the secure data storage problem in the local storage of mobile devices (android/ios) with a quick access to them from a single application without the necessity to use CAS.
 
 ## Definitions ##
-* Local storage (LS) is a file located on the mobile device at which you record static application data.
+* Local storage (LS) is a file located on a mobile device at which you record static application data;
 * Master key (MK) is the key with the help of which we encrypt data on the LS.
 
 ## PROBLEM ##
 
-When running a mobile app sometimes there appears certain kind  data requiring higher attention and care like private keys (in bitcoin wallet), or even a whole data base. User has to enter this key only once in on order to provide higher speed and better UI/UX of an app. Consequently developers face certain problems:
+Sometimes when running a mobile app there appears certain kind of data requiring higher attention and care like private keys (in a bitcoin wallet), or even a whole data base. User has to enter this key only once in on order to provide higher speed and better UI/UX of an app. Consequently developers face certain problems:
 
-1. A violator can easily access Local Storage of the application
-2. (1) means that we need to encrypt data before writing it to LS
-3. (2) implies that we need to have a Master Key and to store it somewhere 
-4. It is impossible to store MK in LS (chicken-and-egg problem)
-5. Neither can we use CAS as it will lead to performance suffereage, what is more we even will not be able to get access to MK in case we do not have Internt connection
-6. Using local mobile certification authority adds problems to the process of implementation of the app, worsens its UX, and puts all the confidential data in jeopardy  in case local CA is hacked
-7. MK's hardcode within an aplication is invalid due to the possibility of reverse engineering
-8. You can not make users memorize MK and enter it every time they decide to use an app on the grounds that an ordinary user can't remember a more or less secure key/password
+1. Violators can easily access Local Storage of the application;
+2. (1) means that we need to encrypt data before writing it to LS;
+3. (2) implies that we need to have a Master Key and to store it somewhere; 
+4. It is impossible to store MK in LS (chicken-and-egg problem);
+5. Neither can we use CAS as it will lead to performance suffering, what is more, we will not be able to get access to MK in case we do not have Internet connection;
+6. Using local mobile certification authority adds new problems to the process of implementation of the app, worsens its UX, and puts all the confidential data in jeopardy  in case local CA is hacked;
+7. MK's hardcode within an aplication is invalid due to the potential reverse engineering;
+8. You can not make users memorize MK and enter it every time they want to use an app on the grounds that an ordinary user can't remember a more or less secure key/password.
 
 ## SOLUTION ##
 
-Is there any sense in storing MK somewhere at all? What if a MK will generate itself in the executable code of the application at the moment we need it, be kept in the operating memory of the device for some time and then get deleted. 
+Is there any sense in storing MK somewhere at all? What if MK will generate itself in the executable code of the application at the moment we need it, will be kept in the operating memory of the device for some time and then delete itself.
+ 
 In this case we can split the task into several smaller, but specific problems:
 
 * f1() - binding MK to the installation lifecycle;
@@ -37,11 +38,11 @@ MK = SHA256( f1() + f2() + f3() );
 
 **Why is it necessary?**
 
-Any operations with the installation/removal of the application must end with generation of a completely new MK. In this case we prevent violators from  being able to log MK by modifying the source code. In other words, if the application was uninstalled, new installation will lead to generation of a different MK as a result f1() execution. It means that data encrypted with MK in the previous installation will be safe.
+Any operations with the installation/removal of the application must end with generation of a completely new MK. In this case we prevent violators from  being able to log MK by modifying the source code. In other words, if an application has been uninstalled, new installation will lead to generation of a different MK as a result f1()'s execution. It means that data encrypted with MK during the previous installation will be safe.
 
 Still we should be able to update applications.
 
-Solution is to get an installation ID of the application that will:
+The roght solution is to get an installation ID of the application that will:
 * be generated from the application's code
 * not change when updating application
 * change when deleting and reinstalling an app
@@ -57,9 +58,9 @@ Solutions for:
 
 **Why is it necessary?**
 
-We know that a violator has an access to the source code of the application, and hence they are able to make an app with the desired modifications. But if we include a signature fact of a collected build in MK generation process than restoring MK will be a real challenge withoiut an acess to this certificate.
+We know that violators has an access to the source code of the application, and hence they are able to make an app with the desired modifications. But if we include a signature fact of a collected build in MK generation process then restoring MK without an acess to this certificate will be a real challenge. 
 
-And since the release certificates are kept and protected by the official developers, the task of hacking MK becomes much more complicated. 
+And since the release certificates are kept and protected by the official developers the task of hacking MK becomes much more complicated. 
 
 That is why 
 ```
@@ -99,11 +100,11 @@ UIDevice.current.identifierForVendor!.uuidString
 
 **Why is it necessary?**
 
-If we assume that violators are able to transfer an app to other device or emulator (such cases have not been recorded yet) then we should be able to verify that an application runs on the device on which it has been installed. Such popular device identifiers as EMEI, deviceID and etc are suitable to perform this function.
+If we assume that violators are able to transfer an app to other device or emulator (such cases have not been recorded yet) then we should be able to verify that an application is  running on the device on which it has been installed before. Such popular device identifiers as EMEI, deviceID and etc are suitable instruments to perform this function.
 
 These identifiers can be easely faked so  the result of the execution of this function should be perceived as salt when calculating SHA256().
 
-!!! One should understand that in case user interferes in these data device parameters  the former MK will not be generated. Therefore, decision to use this function or not largely depends on the security context of the application itself.
+!!! One should understand that in case user interferes in these data device parameters  the former MK will never be generated. Therefore, decision whether to use this function or not largely depends on the security context of the application itself.
 
 Solutions for: 
 
@@ -126,4 +127,4 @@ didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
 ```
 
 ## CONCLUSION ##
-This solution is a perfect one to generate a unique MK for datat encryption. But it does not protect us from a dump of RAM at the moment of app's execution. As in this case violator will have access to the desired data no matter whether it is encryted or not.
+This solution is a perfect one to generate a unique MK for data encryption. But it does not protect us from a dump of RAM at the moment of app's execution. In this case violators will have access to the desired data no matter whether it is encryted or not.
