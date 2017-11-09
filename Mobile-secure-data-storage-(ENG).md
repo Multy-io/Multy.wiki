@@ -1,29 +1,29 @@
-# Data Storage on a mobile device with limited access to a specific application. #
+# Data Storage on a mobile device with limited access to a specific application #
 
-This article describes basic principles and the solution to the secure data storage problem in the local storage of mobile devices (android/ios) with a quick access to them from a single application without the necessity to use CAS.
+This article describes some basic principles of data storage and the solution we found to solve its security problem by providing quick access to the local storage of mobile devices (android/ios)from a single application without the necessity to use Central Authentication Service (CAS).
 
 ## Definitions ##
-* Local storage (LS) is a file located on a mobile device at which you record static application data;
-* Master key (MK) is the key with the help of which we encrypt data on the LS.
+* Local storage (LS) is a file located on a mobile device at which static application data is recorded.
+* Master key (MK) is a key we use to encrypt data on the LS.
 
 ## PROBLEM ##
 
-Sometimes when running a mobile app there appears certain kind of data requiring higher attention and care like private keys (in a bitcoin wallet), or even a whole data base. User has to enter this key only once in on order to provide higher speed and better UI/UX of an app. Consequently developers face certain problems:
+Private keys in a cryptowallets or whole data bases are the kind of data requiring higher attention when launching an application. Once entered this private key provides better performance and UI/UX of an application. It causes several problems:
 
-1. Violators can easily access Local Storage of the application;
-2. (1) means that we need to encrypt data before writing it to LS;
-3. (2) implies that we need to have a Master Key and to store it somewhere; 
+1. Violators can easily access Local Storage of an application;
+2. (1) Means that we need to encrypt data before writing it to LS;
+3. (2) Implies that we need a Master Key and some place to store it; 
 4. It is impossible to store MK in LS (chicken-and-egg problem);
-5. Neither can we use CAS as it will lead to performance suffering, what is more, we will not be able to get access to MK in case we do not have Internet connection;
-6. Using local mobile certification authority adds new problems to the process of implementation of the app, worsens its UX, and puts all the confidential data in jeopardy  in case local CA is hacked;
-7. MK's hardcode within an aplication is invalid due to the potential reverse engineering;
-8. You can not make users memorize MK and enter it every time they want to use an app on the grounds that an ordinary user can't remember a more or less secure key/password.
+5. Neither can we use CAS as it will lead to poor app's performance and will not permit us to get access to MK in case we there is no Internet connection;
+6. Using local mobile certification authority adds new problems to the process of app's implementation, worsens UX, and puts all the confidential data in jeopardy (in case local CA is hacked);
+7. MK's hardcode is not invalid either due to the potential reverse engineering;
+8. You can not make users remember MK and enter it every time they want to use an app just because an ordinary user can not remember a more or less secure key/password.
 
 ## SOLUTION ##
 
-Is there any sense in storing MK somewhere at all? What if MK will generate itself in the executable code of the application at the moment we need it, will be kept in the operating memory of the device for some time and then delete itself.
+Is there any sense in storing MK at all? What if MK will generate itself in the executable code of an application at the moment we need it, will be kept in the operating memory of the device for some time and then delete itself.
  
-In this case we can split the task into several smaller, but specific problems:
+We can split the task into several smaller, but specific problems in this case:
 
 * f1() - binding MK to the installation lifecycle;
 * f2() - binding MK to the release application certificate
@@ -38,11 +38,12 @@ MK = SHA256( f1() + f2() + f3() );
 
 **Why is it necessary?**
 
-Any operations with the installation/removal of the application must end with generation of a completely new MK. In this case we prevent violators from  being able to log MK by modifying the source code. In other words, if an application has been uninstalled, new installation will lead to generation of a different MK as a result f1()'s execution. It means that data encrypted with MK during the previous installation will be safe.
+Any operations with the installation/removal of an application must end with generation of a new MK. 
+We prevent violators from  being able to log MK by modifying the source code in this way. In other words, if an application has been uninstalled, new installation will lead to generation of a different MK as a result of f1()'s execution. It means that the data encrypted with the MK during the previous installation will be safe.
 
 Still we should be able to update applications.
 
-The roght solution is to get an installation ID of the application that will:
+The right solution is to get an installation ID of the application that will:
 * be generated from the application's code
 * not change when updating application
 * change when deleting and reinstalling an app
