@@ -81,8 +81,6 @@ PackageInfo info;
         e.printStackTrace();
     }
 ```
-.
-
 * ios
 
 В качестве ключа берется Identifier for Vendor (IDFV)
