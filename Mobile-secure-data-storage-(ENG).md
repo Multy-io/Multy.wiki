@@ -59,11 +59,11 @@ Solutions for:
 
 **Why is it necessary?**
 
-We know that violators has an access to the source code of the application, and hence they are able to make an app with the desired modifications. But if we include a signature fact of a collected build in MK generation process then restoring MK without an acess to this certificate will be a real challenge. 
+We know that violators has an access to the source code of the application. Hence they are able to make an app with the desired modifications. But if we include a signature fact of a collected build in MK generation process then restoring MK without an acess to this certificate will be a real challenge. 
 
-And since the release certificates are kept and protected by the official developers the task of hacking MK becomes much more complicated. 
+And since the release certificates are kept and protected by the official developers hacking MK becomes a much more complicated process. 
 
-That is why 
+It means that:
 ```
 f2() = SHA256(signCertificate);
 ```
@@ -89,7 +89,7 @@ PackageInfo info;
 
 * ios
 
-Identifier for Vendor (IDFV) is used as a key.
+Identifier for Vendor (IDFV) is used as a key here.
 
 [Link](https://developer.apple.com/documentation/uikit/uidevice/1620059-identifierforvendor) to the Apple documentation about **identifierForVendor**.
 
@@ -101,11 +101,11 @@ UIDevice.current.identifierForVendor!.uuidString
 
 **Why is it necessary?**
 
-If we assume that violators are able to transfer an app to other device or emulator (such cases have not been recorded yet) then we should be able to verify that an application is  running on the device on which it has been installed before. Such popular device identifiers as EMEI, deviceID and etc are suitable instruments to perform this function.
+Assuming violators are able to transfer an app to other device or emulator (but such cases have not been recorded yet) means that we should be able to verify that an application is  running on the device on which it has been installed before. Such popular device identifiers as EMEI, deviceID and etc are suitable instruments in this case.
 
-These identifiers can be easely faked so  the result of the execution of this function should be perceived as salt when calculating SHA256().
+But still these identifiers can be easely faked so this solution should be perceived as salt when calculating SHA256().
 
-!!! One should understand that in case user interferes in these data device parameters  the former MK will never be generated. Therefore, decision whether to use this function or not largely depends on the security context of the application itself.
+!!! One should understand that in case of user's interferance in these device data parameters the former MK will never be generated. Therefore, decision whether to use this function or not largely depends on the security context of the application itself.
 
 Solutions for: 
 
@@ -128,4 +128,4 @@ didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
 ```
 
 ## CONCLUSION ##
-This solution is a perfect one to generate a unique MK for data encryption. But it does not protect us from a dump of RAM at the moment of app's execution. In this case violators will have access to the desired data no matter whether it is encryted or not.
+This solution is a perfect one to generate a unique MK for data encryption. But it does not protect us from a dump of RAM at the moment of app's execution. In this case violators will have an access to the desired data no matter whether it is encryted or not.
