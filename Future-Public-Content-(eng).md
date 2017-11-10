@@ -1,11 +1,11 @@
-# Kileler Feature 2 #
+# Killer Feature 2 #
 
 There are about 100 crypto wallets in the mobile markets nowadays. Do you know why this figure keeps increasing? Because no one still haven't created the one universal, safe, and usable wallet.
 
 But we will change this situation :)
 
 Because We are different. Let us explain why.
-Problem 1 - To many registration steps, safe passwords are hard to remember, moreover you have to keep somewhere several passwords - for every wallet; private keys are stored by developers, but how can you trust people you don't know?
+Problem 1 - Too many registration steps, safe passwords are hard to remember, moreover you have to keep somewhere several passwords - for every wallet; private keys are stored by developers, but how can you trust people you don't know?
 
 "Terrible app and lack of transparency doesn't ensure trust between app and user." - 
 
