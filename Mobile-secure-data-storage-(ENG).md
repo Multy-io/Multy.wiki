@@ -1,6 +1,6 @@
 # Data Storage on a mobile device with limited access to a specific application #
 
-This article describes some basic principles of data storage and the solution we found to solve its security problem by providing quick access to the local storage of mobile devices (android/ios)from a single application without the necessity to use Central Authentication Service (CAS).
+This article describes some basic principles of data storage and solution we found to solve this security problem by providing quick access to the local storage of mobile devices (android/ios)from a single application without the necessity to use Central Authentication Service (CAS).
 
 ## Definitions ##
 * Local storage (LS) is a file located on a mobile device at which static application data is recorded.
@@ -8,20 +8,20 @@ This article describes some basic principles of data storage and the solution we
 
 ## PROBLEM ##
 
-Private keys in a cryptowallets or whole data bases are the kind of data requiring higher attention when launching an application. Once entered this private key provides better performance and UI/UX of an application. It causes several problems:
+Private keys in cryptowallets or whole data bases are the kind of data requiring higher attention when launching an application. Instead of entering a key every time we try to read or write any data from data base we want user to enter it only once when starting an appplication. We beleive it a a much better approach to UI/UX. However it causes several problems:
 
-1. Adersary can easily access Local Storage of an application;
-2. (1) Means that we need to encrypt data before writing it to LS;
-3. (2) Implies that we need a Master Key and some place to store it; 
+1. Since adversary can easily access Local Storage of an application;
+2. (1) We need to encrypt data before writing it to LS;
+3. (2) We need a Master Key to encrypt LS and some secure place to store it; 
 4. It is impossible to store MK in LS (chicken-and-egg problem);
-5. Neither can we use CAS as it will lead to poor app's performance and will not permit us to get access to MK in case we there is no Internet connection;
+5. We can't use CAS as it will lead to poor app's performance and will not permit us to get access to MK in case there is no Internet connection;
 6. Using local mobile certification authority adds new problems to the process of app's implementation, worsens UX, and puts all the confidential data in jeopardy (in case local CA is hacked);
-7. MK's hardcode is not invalid either due to the potential reverse engineering;
-8. You can not make users remember MK and enter it every time they want to use an app just because an ordinary user can not remember a more or less secure key/password.
+7. Hardcoding MK is not an option since app can be reverse engineered;
+8. You can not forse users to memorize MK just because an ordinary user can not remember a more or less secure key/password.
 
 ## SOLUTION ##
 
-Is there any sense in storing MK at all? What if MK will generate itself in the executable code of an application at the moment we need it, will be kept in the operating memory of the device for some time and then delete itself.
+Is there any sense in storing MK at all? What if MK will be generated in application just before we need it will be kept in the RAM of the device for some time and then delete itself.
  
 We can split the task into several smaller, but specific problems in this case:
 
