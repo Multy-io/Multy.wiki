@@ -10,7 +10,7 @@ This article describes some basic principles of data storage and the solution we
 
 Private keys in a cryptowallets or whole data bases are the kind of data requiring higher attention when launching an application. Once entered this private key provides better performance and UI/UX of an application. It causes several problems:
 
-1. Violators can easily access Local Storage of an application;
+1. Adersary can easily access Local Storage of an application;
 2. (1) Means that we need to encrypt data before writing it to LS;
 3. (2) Implies that we need a Master Key and some place to store it; 
 4. It is impossible to store MK in LS (chicken-and-egg problem);
@@ -39,7 +39,7 @@ MK = SHA256( f1() + f2() + f3() );
 **Why is it necessary?**
 
 Any operations with the installation/removal of an application must end with generation of a new MK. 
-We prevent violators from  being able to log MK by modifying the source code in this way. In other words, if an application has been uninstalled, new installation will lead to generation of a different MK as a result of f1()'s execution. It means that the data encrypted with the MK during the previous installation will be safe.
+We prevent adversaries from  being able to log MK by modifying the source code in this way. In other words, if an application has been uninstalled, new installation will lead to generation of a different MK as a result of f1()'s execution. It means that the data encrypted with the MK during the previous installation will be safe.
 
 Still we should be able to update applications.
 
@@ -59,7 +59,7 @@ Solutions for:
 
 **Why is it necessary?**
 
-We know that violators has an access to the source code of the application. Hence they are able to make an app with the desired modifications. But if we include a signature fact of a collected build in MK generation process then restoring MK without an acess to this certificate will be a real challenge. 
+We know that adversaries has an access to the source code of the application. Hence they are able to make an app with the desired modifications. But if we include a signature fact of a collected build in MK generation process then restoring MK without an acess to this certificate will be a real challenge. 
 
 And since the release certificates are kept and protected by the official developers hacking MK becomes a much more complicated process. 
 
@@ -101,7 +101,7 @@ UIDevice.current.identifierForVendor!.uuidString
 
 **Why is it necessary?**
 
-Assuming violators are able to transfer an app to other device or emulator (but such cases have not been recorded yet) means that we should be able to verify that an application is  running on the device on which it has been installed before. Such popular device identifiers as EMEI, deviceID and etc are suitable instruments in this case.
+Assuming adversaries are able to transfer an app to other device or emulator (but such cases have not been recorded yet) means that we should be able to verify that an application is  running on the device on which it has been installed before. Such popular device identifiers as EMEI, deviceID and etc are suitable instruments in this case.
 
 But still these identifiers can be easely faked so this solution should be perceived as salt when calculating SHA256().
 
@@ -128,4 +128,4 @@ didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
 ```
 
 ## CONCLUSION ##
-This solution is a perfect one to generate a unique MK for data encryption. But it does not protect us from a dump of RAM at the moment of app's execution. In this case violators will have an access to the desired data no matter whether it is encryted or not.
+This solution is a perfect one to generate a unique MK for data encryption. But it does not protect us from a dump of RAM at the moment of app's execution. In this case adversaries will have an access to the desired data no matter whether it is encryted or not.
