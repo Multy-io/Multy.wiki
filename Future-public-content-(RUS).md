@@ -1,4 +1,4 @@
-# Why Blockchain? #
+# Why Blockchain? Why crypto? #
 
 "Блокчейн из-за и ради хайпа? У криптовалюты нет будущего".
 
