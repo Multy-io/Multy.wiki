@@ -22,8 +22,7 @@
 
 Multy. Billion tokens - the wallet is one.
 
-
--  
+  
 
 # HACK US FOR 1 BTC #
 
