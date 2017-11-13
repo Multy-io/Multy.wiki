@@ -1,0 +1,1 @@
+[UML Scheme of class diagram Multy](https://realtimeboard.com/app/board/o9J_k0U8GbM=/)
