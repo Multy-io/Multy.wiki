@@ -4,7 +4,7 @@
 
 **Александр Прокопчук** - IOS Lead Developer.
 
-https://github.com/Appscrunch/Multy/blob/master/SASHA%20golos-1.jpg
+![](https://github.com/Appscrunch/Multy/blob/master/SASHA%20golos-1.jpg)
 
 * Кодит на Swift/Objective-C/C, работал с пакетами Mathematica/Matlab;
 * Участвовал в разработке 10 мобильных iOS проектов;
