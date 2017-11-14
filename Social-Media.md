@@ -4,7 +4,7 @@ English:
 * [bitcointalk](https://bitcointalk.org/index.php?topic=2306893.new#new)
 * [cryptocurrencytalk](https://cryptocurrencytalk.com/topic/89305-pre-ann-multyio-multi-crypto-wallet-open-source/)
 * [facebook](https://www.facebook.com/Multyio-1940936809506472/)
-* [twitter](https://twitter.com/Multy_wallet)
+* [twitter](https://twitter.com/Multyio)
 * [telegram](https://t.me/joinchat/GqjiGEJ21ckPqLnOwucrzA)
 
 Русскоязычные:
