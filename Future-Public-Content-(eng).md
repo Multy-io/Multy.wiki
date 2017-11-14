@@ -1,3 +1,26 @@
+# Multy We Are #3 # 
+Greetings!
+Having started a wonderful tradition we are not going to forget about it. Another smart and talented member of our #multydreamteam !
+
+**Alexander** - Lead IOS Developer
+
+![](https://github.com/Appscrunch/Multy/blob/master/SASHA%20golos-1.jpg)
+
+* Codes in Swift/Objective-C/C, used to work with Mathematica/Matlab;
+* Contributed to the development of 10 mobile IOS applications;
+* Has a Ph.D. in physical mathematics (with a degree in mathematical logic, algebra and number theory);
+* Practised in data analysis (R, Python);
+* Likes reading science fiction and popular science literature (in the recent times pays much attention to Apple technical papers)
+* Is interested in rope jumping and walking in the forests;
+* Dreams of mountain climbing.
+
+"You can do whatever you want."
+
+[linkedin](https://www.linkedin.com/in/alexandr-prokopchuk-b8170049/)
+[facebook](https://www.facebook.com/al.pro.714)
+
+
+
 # Killer Feature 2 #
 
 There are about 100 crypto wallets in the mobile markets nowadays. Do you know why this figure keeps increasing? Because no one still haven't created the one universal, safe, and usable wallet.
