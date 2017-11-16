@@ -46,36 +46,11 @@ CODE:
 
 ### f3() ###
 
-**Device token for appplication**
+**Local password/Fingerprint protection**
 
-Here is the recipe for device token
+For the protection improvement one can add application's password/fingerprint protection.
 
-[Apple doc for APNS](https://developer.apple.com/library/content/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/APNSOverview.html#//apple_ref/doc/uid/TP40008194-CH8-SW1)
-
-The main part.
-APNs can issue a new device token for a variety of reasons:
-
-* User installs your app on a new device
-
-* User restores device from a backup
-
-* User reinstalls the operating system
-
-* Other system-defined events
-
-CODE:
-```
-        func application(_ application: UIApplication, 
-        didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {
-                let token = deviceToken.map { String(format: "%02.2hhx", $0) }.joined()
-                print("push token: \(token)")
-                NotificationCenter.default.post(name: NSNotification.Name(rawValue: "deviceTokenNotification"),
-                                                object: token)
-        }
-```
-
-**Note**
-If user forbids APNS, we can use token, but never send notification. So we do not violate user's permissions.
+For now we return empty string.
 
 ### Keychain Storing ###
 
