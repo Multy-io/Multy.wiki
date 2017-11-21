@@ -24,11 +24,11 @@ It means that our key:
 
 # Conclusion
 
-Any hypothetical adversarie will not have any opportunity to take an advantage of user's data even if he manages to get acces to his device or files from the data base.
+Any hypothetical adversarie will not have any opportunity to take an advantage of user's data even if he manages to get access to his device or data base files.
 
-Technical implementation issues can be found in our [devblog](http://www.multy.tech/mobile-secure-data-storage-2/)!
+Technical implementation story can be found in our [devblog](http://www.multy.tech/mobile-secure-data-storage-2/)!
 
-Lert's keep in touch, friends!
+Let's keep in touch, friends!
 
 [telegram](https://t.me/multyio)
 [twitter](https://twitter.com/Multy_io) 
