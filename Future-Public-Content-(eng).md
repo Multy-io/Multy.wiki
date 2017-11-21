@@ -8,18 +8,18 @@ We had carried out a great market investigation before we started Multy's develo
 
 We developed a self-generated key to encrypt data in the local storage - a file on a mobile device which records static application data. Our idea is simple and elegant: **each key is unique to each device, each key is generated right at the moment it is needed, it belongs to the user, not developers. It is impossible to generate an absolutely equal keys on two devices.**
 
-What is our key all about?
+Our key is bined to
 
-**1) Key is binded with the installation life-cycle**
+**1) Installation life-cycle**
 It means that our key:
 - does not change with application's updates;
 - changes when an app is deleted and reinstalled;
 - does not let user manipulations change/delete it.
 
-**2) Key is binded with the secret user password**
+**2) Secret user password**
 - We give our users an opportunity to increase assets' safety with the help of an additional secret password.
 
-**3) Key is binded with a concrete device:**
+**3) A concrete device:**
 - Even if someone managed to steal your data he won't be able to use it on a different device. One can use data only on the device at which an application has been installed, i.e. the device on which a key has been generated for installation session.
 
 # Conclusion
