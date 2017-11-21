@@ -1,34 +1,34 @@
 # Problem
 
-We have carried out a great market investigation before starting mobile development. We noticed a certain tendency: there are many complaints about dishonest developers, scam,  loss of access to your wallet if you lose access to the device. Conclusion: there is a serious problem with assets security.
+We had carried out a great market investigation before we started Multy's development. We noticed a certain tendency: there are many complaints about dishonest developers, scam, loss of access to the wallet if device is lost and so on. Conclusion: there is a serious problem with **assets security**.
 
 # Solution
 
 ## Multy. Killer Feature 3. High assets security
 
-We developed a self-generated key to encrypt data in the locak storage - s a file on a mobile device which records static application data. Our idea is simple and elegant: each key is unique to each device, each key is generated right at the moment it is needed, it belong to a user, not developers. It is impossible to generate an absolutely equal key on two devices.
+We developed a self-generated key to encrypt data in the local storage - a file on a mobile device which records static application data. Our idea is simple and elegant: **each key is unique to each device, each key is generated right at the moment it is needed, it belongs to the user, not developers. It is impossible to generate an absolutely equal keys on two devices.**
 
-What is our key about?
+What is our key all about?
 
 **1) Key is binded with the installation life-cycle**
-It means that our key
+It means that our key:
 - does not change with application's updates;
-- change when app is deleted and reinstalled;
+- changes when an app is deleted and reinstalled;
 - does not let user manipulations change/delete it.
 
 **2) Key is binded with the secret user password**
 - We give our users an opportunity to increase assets' safety with the help of an additional secret password.
 
 **3) Key is binded with a concrete device:**
-- Even if someone managed to steal your data he won't be able to use it on a different device. One can use data nly on the device at which an application was installed, i.e. the device on which a key was generated for installation session.
+- Even if someone managed to steal your data he won't be able to use it on a different device. One can use data only on the device at which an application has been installed, i.e. the device on which a key has been generated for installation session.
 
 # Conclusion
 
-Any hypothetical adversarie will not have any opportunity to have an adventage of user's data even if he manages to get accees to your device or files from the data base.
+Any hypothetical adversarie will not have any opportunity to take an advantage of user's data even if he manages to get acces to his device or files from the data base.
 
-Technical implementation of our solution can be found in our [devblog](http://www.multy.tech/mobile-secure-data-storage-2/)!
+Technical implementation issues can be found in our [devblog](http://www.multy.tech/mobile-secure-data-storage-2/)!
 
-Lert's keep in touch!
+Lert's keep in touch, friends!
 
 [telegram](https://t.me/multyio)
 [twitter](https://twitter.com/Multy_io) 
