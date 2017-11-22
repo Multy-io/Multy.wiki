@@ -19,7 +19,7 @@ For now we return empty string.
 
 ### f3() ###
 
-[Here](https://android-developers.googleblog.com/2017/04/changes-to-device-identifiers-in.html) is Documentation about Android_ID.
+[Here](https://developer.android.com/reference/android/provider/Settings.Secure.html#ANDROID_ID) is Documentation about Android_ID.
 
 CODE:
 ```
