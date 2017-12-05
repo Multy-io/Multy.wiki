@@ -9,7 +9,7 @@ Client must set next headers for creating a socketIO connection with server:
 Currently there is one event, which is represented by next JSON-object in `transaction` event:
 ```
 {
-   type: "outcoming", // or "incoming"
+   transactionType: "outcoming", // or "incoming"
    amount: 122,
    txid: "tx_id"
 }
