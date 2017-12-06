@@ -2,7 +2,7 @@
 ## Conection
 Client must set next headers for creating a socketIO connection with server:
 * `userID`: user identificator 
-* `deviceType`: field, which identifies device type: it could be `android` or `mac`
+* `deviceType`: field, which identifies device type: it could be `android` or `ios`
 * `jwtToken`: JWT token for user authentication
 
 ## Events
