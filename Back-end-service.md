@@ -6,7 +6,7 @@ Client must set next headers for creating a socketIO connection with server:
 * `jwtToken`: JWT token for user authentication
 
 ## Events
-Currently there is one event, which is represented by next JSON-object in `transaction` event:
+Currently there is one event, which is represented by next JSON-object in `/newTransaction` event:
 ```
 {
    transactionType: "outcoming", // or "incoming"
