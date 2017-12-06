@@ -1,3 +1,35 @@
+# Multy We Are 4
+
+Each team has a leader. But if this team is a lucky one it will have a soul.
+
+We are glad to introduce Multy's soul - Alexey Baev!
+
+Alexey is an example of transformation from a professional chef into inspired and ambitious IT-specialist.
+
+IT sphere has something in common with kitchen. Here you have to prepare a special dish - in our case it is a multi cryptocurrency wallet Multy. So one should guide/inspire/sometimes force/ but more often hug and support all those members of IT-kitchen.
+
+Our Alexey:
+
+* is a SCRUM-master
+
+* initiates team building activities
+
+* controls a step-by-step development of the product
+
+* coordinates team work, helps to set realistic goals, monitors team's progress and solves all the arising problems
+
+* holds daily-SCRUM meetings and retrospectives of each 2-week sprint
+
+* always seeks to find the answer to the question " How to make something amazing and epic even better?"
+
+* creates friendly and supportive atmosphere in our team
+
+* is a true "master in weird problems"
+
+* dreams of travelling around the world on a motorcycle
+
+* family: firmly and irreversibly married to the lead QA from EPAM.
+
 # Problem
 
 We had carried out a great market investigation and conducted a comprehensive analysis before we started Multy's development. We noticed a number of significant drawbacks in our competitors: complaints about dishonest developers, theft of cryptocurrency, inability to use wallet if one loses access to the device. Conclusion: there is a serious problem with **assets security**.
