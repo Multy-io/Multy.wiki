@@ -1,3 +1,22 @@
+## Heeey!
+Today we would love to introduce you our recent red-headed godsend Andrew Moroz – Lead Android Developer.
+
+Just like many successful people Andrew left his studies at a certain point of his life and began to perfecting his skills in mobile development.
+
+* By the age of 24 his work experience is more than 5 years for now
+* Actively participated in development of more than 25' different projects 
+* Codes in Java, actively learns C # and Unity
+* Can easily dismantle a car and theoretically assemble it back
+* Aesthete and perfectionist
+* When feels that he lacks inspiration practices in jumping from 75 meters
+* Family status: serious and mutually happy relationships with work
+* Attitude towards the project: anxiously jealous
+* Colleagues describe him as a man of moods, sometimes arrogant, the one who may be proud of systemacy, responsibility, initiative
+* Dreams to become a standup comedian
+
+«I will sell my soul to join the project where designer knows what Material design is»
+
+
 # Multy We Are 4
 
 Each team has a leader. But if this team is a lucky one it will have a soul.
