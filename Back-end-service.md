@@ -6,11 +6,12 @@ Client must set next headers for creating a socketIO connection with server:
 * `jwtToken`: JWT token for user authentication
 
 ## Events
-Currently there is one event, which is represented by next JSON-object in `/newTransaction` event:
+Currently there is one event, which is represented by next JSON-object in `/transactionData` event:
 ```
 {
    transactionType: "outcoming", // or "incoming"
    amount: 122,
+   status: "statusType",
    txid: "tx_id"
 }
 ```
@@ -18,6 +19,6 @@ Currently there is one event, which is represented by next JSON-object in `/newT
 # Firebase 
 
 For push notifications Multy uses Firebase Cloud Messaging. 
-It is necessary to set `serverKey` and `topicName` in server config. When transaction for special user was maden, back side is sending push notification to `/topicName/userID`
+It is necessary to set `serverKey` and `topicName` in server config. When transaction for special user was done, back side is sending push notification to `/topicName/userID`. Currently topicName is `transactionData`
 
-Event of transaction is similar to `socketio` event.
+An event of transaction is similar to `socketio` event.
