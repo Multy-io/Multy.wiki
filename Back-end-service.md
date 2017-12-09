@@ -14,3 +14,10 @@ Currently there is one event, which is represented by next JSON-object in `/newT
    txid: "tx_id"
 }
 ```
+
+# Firebase 
+
+For push notifications multy uses Firebase Cloud Messaging. 
+It is nessesary to set `serverKey` and `topicName` in server config. When transaction for special user was maden, back side is sending push notification to `/topicName/userID`
+
+Event of transaction is similar to `socketio` event.
