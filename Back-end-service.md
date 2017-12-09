@@ -19,6 +19,6 @@ Currently there is one event, which is represented by next JSON-object in `/tran
 # Firebase 
 
 For push notifications Multy uses Firebase Cloud Messaging. 
-It is necessary to set `serverKey` and `topicName` in server config. When transaction for special user was done, back side is sending push notification to `/topicName/userID`. Currently topicName is `transactionData`
+It is necessary to set `serverKey` and `topicName` in server config. When transaction for special user was done, back side is sending push notification to `/topicName/userID`. Currently topicName is `transactionData`.
 
 An event of transaction is similar to `socketio` event.
