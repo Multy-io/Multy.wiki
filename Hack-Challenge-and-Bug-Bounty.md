@@ -1,29 +1,33 @@
 # Master Key Hack Challenge (for Android and iOS Platforms) #
 
-Security is our highest priority, we told you about it many times already, so **hack us please**! 
+Security is our highest priority, just as we told you many times, so **hack us please**! 
 
 ## Technology
-We developed a self-generated key to encrypt data in the local storage and to provide a higher security of your wallets. Our **[idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**: each key is unique to each device, each key is generated right at the moment it is needed and belongs to user, not developers. It is impossible to get absolutely equal keys on two devices.
+We developed a self-generated key to encrypt all important data in the local storage and to provide higher level of security for your wallets. Our **[idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**:
+* each key is unique and bound to device, key belongs to user, not developers (that means we don't know your key and never will) key is generated only when it is needed. And we claim that it is impossible to get two equal keys on two devices.
 
-Our key is bined to:
-1) Installation life-cycle. It does not change with application's updates, but changes if app is deleted and reinstalled.
-2) A concrete device: Local Storage can be used only on the device for which it has been created.
-3) Secret user password: We give users an opportunity to increase assets' safety with an additional secret password.
+Our key is bound to:
+1) Installation life-cycle. It does not change with application's updates, but changes if app was deleted and reinstalled later.
+2) User device: Local Storage can be used only on the device for which it has been created.
+3) User secret: We give you an opportunity to further improve assets' security with an additional secret password.
 
-## Hack us
-Hack our Master Key generation method for [Android](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) or [iOS](https://github.com/Appscrunch/MultyIOSSecureMasterKeyGenerator) platforms and get **0.5 BTC** (for one hacked platform) as reward.
- 
-Your **challenge** is to generate(!) an absolutely equal key on two devices/platforms/emulators. Remember that our code must not be modified.
+## So please hack us
+Your **task** is to generate(!) two absolutely equal keys on two devices/platforms without modifying our code.
+Master Key generation method for [Android](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) or [iOS](https://github.com/Appscrunch/MultyIOSSecureMasterKeyGenerator).
+
+## reward
+**0.5 BTC** for iOS or Android hack.
 
 ## **Terms** ## 
 
-* Submit security report at support@multy.io: describe the steps you took to find vulnerabilities in our code and send us the code you used;
+* Submit a report to support@multy.io with detailed description of steps you took to accomplish you the goal, with all the code and additional assets required to reproduce and confirm a hack.
 * Do not dump operating memory of the device;
-* Be ready to demonstrate the process of generation if two equal master keys on your devices to our team via Skype.
+* Do not use rooted devices;
+* Demonstrate the process of generating two equal master keys on your devices via Skype.
 
-If you follow all the steps described above and manage to prove the hack fact - the prize is yours (of course only if you are the first to have coped with the challenge and send your solution to us)!
+The first one to follow all the steps described above and prove the fact of hacking takes the prize.
 
-It's a chance of winning 1 BTC!
+Hacking two platforms in a row gives you a chance of winning 1 BTC total!
 
 ***Are you ready?***
 
