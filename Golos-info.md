@@ -10,3 +10,10 @@ This page is wiki about use GOLOS.IO
 ```
 sudo git clone --recursive https://github.com/GolosChain/golos.git
 ```
+
+## Docker node
+
+mount partition of the golos
+```
+sudo mount --bind /var/lib/docker/volumes/chain_data/_data /media/multy/Samsung_T5/golos/mainnet/
+```
