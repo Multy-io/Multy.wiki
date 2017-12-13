@@ -3,10 +3,13 @@
 Security is our highest priority, just as we told you many times, so **hack us please**! 
 
 ## Technology
-We developed a self-generated key to encrypt all important data in the local storage and to provide higher level of security for your wallets. Our **[idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**:
-* each key is unique and bound to device, key belongs to user, not developers (that means we don't know your key and never will) key is generated only when it is needed. And we claim that it is impossible to get two equal keys on two devices.
+We use a self-generated key to encrypt all important data in the local storage to provide higher level of security for your wallets.  **[Our idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**:
+* each key is unique and bound to device, 
+key belongs to user, not developers (that means we don't know your key and never will)
+key is generated only when it is needed. 
+And we claim that it is impossible to get two equal keys on two devices (prove us wrong!).
 
-Our key is bound to:
+The key is bound to:
 1) Installation life-cycle. It does not change with application's updates, but changes if app was deleted and reinstalled later.
 2) User device: Local Storage can be used only on the device for which it has been created.
 3) User secret: We give you an opportunity to further improve assets' security with an additional secret password.
