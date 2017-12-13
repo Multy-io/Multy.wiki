@@ -1,20 +1,27 @@
-# Master Key Hack Challenge (for Android Platform) #
+# Master Key Hack Challenge (for Android and iOS Platforms) #
 
-Security is our highest priority, so **hack us please**! 
+Security is our highest priority, we told you about it many times already, so **hack us please**! 
 
-Hack our [Master Key generation method](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) for Android Platform and get **1 BTC** as reward.
+## Technology
+We developed a self-generated key to encrypt data in the local storage and to provide a higher security of your wallets. Our **[idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**: each key is unique to each device, each key is generated right at the moment it is needed and belongs to user, not developers. It is impossible to get absolutely equal keys on two devices.
+
+Our key is bined to:
+1) Installation life-cycle. It does not change with application's updates, but changes if app is deleted and reinstalled.
+2) A concrete device: Local Storage can be used only on the device for which it has been created.
+3) Secret user password: We give users an opportunity to increase assets' safety with an additional secret password.
+
+## Hack us
+Hack our Master Key generation method for [Android](https://github.com/Appscrunch/Multy/wiki/Android-Master-Key-Generation) or iOS platforms and get **0.5 BTC** (for one hacked platform) as reward.
  
-Master Key is unique for each device installation and generates itself in a rather secure [way](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage). 
-
-So your **challenge** is to generate(!) an absolutely equal key on two devices/platforms. Remember that our code must not be modified.
+Your **challenge** is to generate(!) an absolutely equal key on two devices/platforms/emulators. Remember that our code must not be modified.
 
 ## **Terms** ## 
 
-* Submit a security report at support@multy.io: describe the steps you took to find vulnerabilities and send us the code you used;
+* Submit security report at support@multy.io: describe the steps you took to find vulnerabilities in our code and send us the code you used;
 * Do not dump operating memory of the device;
-* Be ready to demonstrate two equal master keys generating process on your devices to our team via Skype.
+* Be ready to demonstrate the process of generation if two equal master keys on your devices to our team via Skype.
 
-If you follow all the steps described above and manage to prove the hack fact - the prize is yours (if you are the first to have coped with the challenge)!
+If you follow all the steps described above and manage to prove the hack fact - the prize is yours (of course only if you are the first to have coped with the challenge and send your solution to us)!
 
 It's a chance of winning 1 BTC!
 
