@@ -4,9 +4,10 @@ Security is our highest priority, just as we told you many times, so **hack us p
 
 ## Technology
 We use a self-generated key to encrypt all important data in the local storage to provide higher level of security for your wallets.  **[Our idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**:
-* each key is unique and bound to device, 
-key belongs to user, not developers (that means we don't know your key and never will)
-key is generated only when it is needed. 
+* each key is unique and bound to device; 
+* key belongs to user, not developers (that means we don't know your key and never will);
+* key is generated only when it is needed. 
+
 And we claim that it is impossible to get two equal keys on two devices (prove us wrong!).
 
 The key is bound to:
@@ -16,7 +17,9 @@ The key is bound to:
 
 ## So please hack us
 Your **task** is to generate(!) two absolutely equal keys on two devices/platforms without modifying our code.
-Master Key generation method for [Android](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) or [iOS](https://github.com/Appscrunch/MultyIOSSecureMasterKeyGenerator).
+Master Key generation method for:
+* [Android](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) and 
+* [iOS](https://github.com/Appscrunch/MultyIOSSecureMasterKeyGenerator/blob/master/MaterKeyHack/MasterKeyGenerator.swift).
 
 ## reward
 **0.5 BTC** for iOS or Android hack.
