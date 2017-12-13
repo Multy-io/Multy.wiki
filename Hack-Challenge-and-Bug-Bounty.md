@@ -11,7 +11,7 @@ Our key is bined to:
 3) Secret user password: We give users an opportunity to increase assets' safety with an additional secret password.
 
 ## Hack us
-Hack our Master Key generation method for [Android](https://github.com/Appscrunch/Multy/wiki/Android-Master-Key-Generation) or iOS platforms and get **0.5 BTC** (for one hacked platform) as reward.
+Hack our Master Key generation method for [Android](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) or [iOS](https://github.com/Appscrunch/MultyIOSSecureMasterKeyGenerator) platforms and get **0.5 BTC** (for one hacked platform) as reward.
  
 Your **challenge** is to generate(!) an absolutely equal key on two devices/platforms/emulators. Remember that our code must not be modified.
 
