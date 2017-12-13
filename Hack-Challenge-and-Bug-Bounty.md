@@ -4,9 +4,9 @@ Security is our highest priority, just as we told you many times, so **hack us p
 
 ## Technology
 We use a self-generated key to encrypt all important data in the local storage to provide higher level of security for your wallets.  **[Our idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**:
-* each key is unique and bound to device; 
-* key belongs to user, not developers (that means we don't know your key and never will);
-* key is generated only when it is needed. 
+1) each key is unique and bound to device; 
+2) key belongs to user, not developers (that means we don't know your key and never will);
+3) key is generated only when it is needed. 
 
 And we claim that it is impossible to get two equal keys on two devices (prove us wrong!).
 
