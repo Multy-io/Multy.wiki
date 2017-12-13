@@ -21,8 +21,8 @@ Master Key generation method for:
 * [Android](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator/blob/master/app/src/main/java/io/multy/masterkeygeneration/MasterKeyGenerator.java) and 
 * [iOS](https://github.com/Appscrunch/MultyIOSSecureMasterKeyGenerator/blob/master/MaterKeyHack/MasterKeyGenerator.swift).
 
-## reward
-**0.5 BTC** for iOS or Android hack.
+## Reward
+### 0.5 BTC for iOS or Android hack.
 
 ## **Terms** ## 
 
