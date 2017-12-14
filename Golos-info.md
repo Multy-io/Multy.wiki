@@ -14,6 +14,11 @@ This page is wiki about use GOLOS.IO
 
 ## Building node
 
+For building node must have:
+
+* [gcc5-6](https://gist.github.com/application2000/73fd6f4bf1be6600a2cf9f56315a2d91)
+* [boost 1.58]()
+
 [node setup](https://wiki.golos.io/3-guides/ubuntu_guide.html)
 
 ```
