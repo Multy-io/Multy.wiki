@@ -1,6 +1,8 @@
-# Master Key Hack Challenge (for Android and iOS Platforms) #
+# HACK MULTY
 
-Security is our highest priority, just as we told you many times, so **hack us please**! 
+## Master Key Hack Challenge (for Android and iOS Platforms) #
+
+Security is our highest priority, just as we told you many times, so **hack us please (if you can)** and receive your 1 BTC! 
 
 ## Technology
 We use a self-generated key to encrypt all important data in the local storage to provide higher level of security for your wallets.  **[Our idea is simple and elegant](http://www.multy.tech/mobile-secure-data-storage-2/)**:
