@@ -1,0 +1,1 @@
+1. Hack of custom keyboard - we should track if the keyboard of seed phrase is custom or not!
