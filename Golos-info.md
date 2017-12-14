@@ -21,6 +21,7 @@ For building node must have:
 * path boost !!!!
 * git checkout golos-v0.16.4
 * sudo CC=gcc-6.4 CXX=g++-6.4 cmake -DBOOST_ROOT="$BOOST_ROOT" -DCMAKE_BUILD_TYPE=Release .
+* sudo make golosd -j4
 
 [node setup](https://wiki.golos.io/3-guides/ubuntu_guide.html)
 
