@@ -1,3 +1,6 @@
+## All Flows
+[All flows in one PDF](https://github.com/Appscrunch/Multy/blob/master/Multy%20App%20Flows.pdf)
+
 ## Launch Flow
 
 [PDF](https://github.com/Appscrunch/Multy/blob/master/Multy%20App%20Launch%20Flow.pdf)
