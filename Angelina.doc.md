@@ -1,5 +1,7 @@
 [Инфа про команду + дни рождения](https://docs.google.com/spreadsheets/d/1wnC4Gd0O70myukQkgRkPyFQokEAfn3xXsx-aKMGxQ_I/edit#gid=0)
 
+[Фотографии команды](https://drive.google.com/open?id=0Bx713f2rVMJ9SlhPWDFZWTZwUzg)
+
 
 [Мобильные крипто-кошельки Android/iOS](https://docs.google.com/spreadsheets/d/1snKuBkbDyN6HUeDoOIKZ1hy5KdBmi8SwNiPnDKgM6kg/edit#gid=1524592882)
 
@@ -45,9 +47,9 @@ English:
 
 N.B.:
 * WP доработать и перевести на англ
-* Стараться раз в неделю делать рассылку (ссылки на публикации, информация по обновлениям)
+* Стараться раз в неделю делать рассылку (ссылки на публикации, информация по обновлениям) - по template "Multy 2"
 * Можно снять видео-интервью с командой после выхода альфы
-* Баг баунти ([bugcrowd](https://bugcrowd.com/concur))/баунти/хакчелендж ([hackeone](https://hackerone.com/teams/new))
+* Баг баунти ([bugcrowd](https://bugcrowd.com/concur))/баунти/хакчелендж ([hackerone](https://hackerone.com/teams/new))
 * В девблог: обший флоу приложения, анализ БД, разница в алгоритмах шифрования
 * на support@multy.io есть доступ в гугл адвордс к multy.io и multy.tech
 
