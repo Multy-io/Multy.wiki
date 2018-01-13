@@ -24,18 +24,16 @@
 
 Наши презентации для инвесторов
 * английские: [светлая](https://docs.google.com/presentation/d/1oFgXcP4D9McbIMhnnWtSXn2MiJgIxCd4KO7gXLyEKGg/edit?usp=sharing) и [темная](https://docs.google.com/presentation/d/18tuQn5EJdttFlPxF5IHm-SvA1HoQkkfmNZ56JYlW048/edit?usp=sharing)
-* русские: [свтелая](https://docs.google.com/presentation/d/1q-vMja_iH7LF0ad4fUuoDK-ujEyd43QurvXbTPmBbZw/edit?usp=sharing) и [темная](https://docs.google.com/presentation/d/1GNFZIFdfcALPbEfmxG1ineQym305DCBTlmVZN3ldtmY/edit?usp=sharing)
+* русские: [светлая](https://docs.google.com/presentation/d/1q-vMja_iH7LF0ad4fUuoDK-ujEyd43QurvXbTPmBbZw/edit?usp=sharing) и [темная](https://docs.google.com/presentation/d/1GNFZIFdfcALPbEfmxG1ineQym305DCBTlmVZN3ldtmY/edit?usp=sharing)
 
 Соцсети
 English: 
 
 * [linkedin](https://www.linkedin.com/company/11323829/)
-* [bitcointalk](https://bitcointalk.org/index.php?topic=2306893.new#new) #1
-* [bitcointalk](https://bitcointalk.org/index.php?topic=2449735.msg25085420#msg25085420) #2
-* [cryptocurrencytalk](https://cryptocurrencytalk.com/topic/89305-pre-ann-multyio-multi-crypto-wallet-open-source/)
 * [facebook](https://www.facebook.com/Multyio-1940936809506472/)
 * [twitter](https://twitter.com/Multyio)
 * [telegram](https://t.me/joinchat/GqjiGEJ21ckPqLnOwucrzA)
+* [steemit](https://steemit.com/@multy-io)
 
 Русскоязычные:
 
@@ -43,7 +41,7 @@ English:
 * [twitter](https://twitter.com/Multy_io)
 * [golos](https://golos.io/@multy)
 * [telegram](https://t.me/multyio)
-* [reddit](https://www.reddit.com/user/Multy-Wallet/)
+* [reddit](https://www.reddit.com/user/Multy-Wallet/) - отсюда есть смысл писать не в своей ленте, а в топиках
 
 N.B.:
 * WP доработать и перевести на англ
@@ -51,5 +49,6 @@ N.B.:
 * Можно снять видео-интервью с командой после выхода альфы
 * Баг баунти ([bugcrowd](https://bugcrowd.com/concur))/баунти/хакчелендж ([hackeone](https://hackerone.com/teams/new))
 * В девблог: обший флоу приложения, анализ БД, разница в алгоритмах шифрования
+* на support@multy.io есть доступ в гугл адвордс к multy.io и multy.tech
 
 P.S. #MultySuperHeroes, save this crypto-world!
