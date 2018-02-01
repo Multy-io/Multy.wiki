@@ -43,7 +43,7 @@ BTCD_KEY=./../../../../root/go/bin/rpc.key
 * `mongodb:27017`
 * `NSQAddress`: `nsq:4150`
 * `BTCNodeAddress`: btcd-testnet:18334
-* `Firebase`: ключ API взять из [кабинета firebase](https://console.firebase.google.com/u/1/project/multy-wallet/settings/general/android:io.multy)
+* `Firebase`: ключ API для веб-приложений взять из [кабинета firebase](https://console.firebase.google.com/u/1/project/multy-wallet/settings/general/android:io.multy)
 * `RestAddress`: `0.0.0.0:7778`
 * `SocketioAddr`: `0.0.0.0:7780`
 
