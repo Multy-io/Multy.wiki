@@ -1,0 +1,38 @@
+* Установка [docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
+
+* Установка [docker-compose](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04)
+
+1. Создать на сервере директорию `prod` и скопировать `docker-compose-without-btc.yml` из [Drone-CI](https://github.com/Appscrunch/Multy-CI/tree/master/backend/prod), добавить `nsqd`, `mongo`, `backend` директории. Зайти в `prod`.
+
+2. Добавить файл переменных окружения `.env`:
+
+```
+MONGO_DATA_DIR=./mongo/data
+MONGO_LOG_DIR=./mongo/logs
+
+NSQD_DATA_DIR=./nsqd
+
+BACKEND_LOGS=./backend/logs
+BACKEND_CONF=./multy.config
+BTCD_CERT=./rpc.cert
+
+```
+
+Выполнить команду `source .env`.
+
+3. В эту же директорию скопировать [multy.config-example](https://github.com/Appscrunch/Multy-back/blob/master/cmd/multy.config-example) и переименовать его в `multy.config`.
+
+Изменить в нем следующие поля:
+
+* `mongodb:27017`
+* `NSQAddress`: `nsq:4150`
+* `BTCNodeAddress`: HOST_ADDR:18334
+* `Firebase`: ключ API взять из [кабинета firebase](https://console.firebase.google.com/u/1/project/multy-wallet/settings/general/android:io.multy)
+
+`HOST_ADDR` - заменить на адрес хоста.
+ 
+4. Запустить сервис:
+
+```
+docker-compose -f docker-compose-without-btc.yml up
+```
