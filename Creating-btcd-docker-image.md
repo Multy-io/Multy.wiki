@@ -10,7 +10,7 @@ docker login
 
 4.1. Посмотреть id образа: `docker images`
 
-4.2. Добавить таг на свежесобранный образ: `docker tag  IMAGE_IF_FROM_4.1   multyio/btcd-testnet:1.0.0`
+4.2. Добавить таг на собранный образ: `docker tag  IMAGE_IF_FROM_4.1   multyio/btcd-testnet:1.0.0`
 
 4.3. Запушить: `docker push multyio/btcd-testnet:1.0.0`
 
