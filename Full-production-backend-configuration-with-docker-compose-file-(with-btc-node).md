@@ -2,6 +2,11 @@
 
 * Установка [docker-compose](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04)
 
+* Залогиниться: 
+```
+docker login
+```
+
 1. Создать на сервере директорию `prod` и скопировать `docker-compose-full.yml` из [Drone-CI](https://github.com/Appscrunch/Multy-CI/tree/master/backend/prod), добавить `nsqd`, `mongo`, `backend` директории. Зайти в `prod`.
 
 **Full Folder structure should looks like this:**
