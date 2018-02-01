@@ -61,6 +61,8 @@ http://nsq.io/overview/quick_start.html  - запуск
 ### Установка докера
 Установить докер из офф репозитория согласно выбранной OC: `https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1 `
  
+### Установка **docker-compose** [click](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04)
+
 ### Использование `docker-compose`
 
 #### Краткий обзор
