@@ -37,6 +37,7 @@ BTCD_CERT=./rpc.cert
 BTCD=./../../../../root/.btcd
 BTCCTL=./../../../../root/.btcctl
 BTCD_KEY=./../../../../root/go/bin/rpc.key
+BTCD_CONF=./../../../../root/go/bin/conf
 
 ```
 
