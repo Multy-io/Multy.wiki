@@ -176,8 +176,14 @@ docker.json
 Подробнее про настройку gateway в докере здесь: https://docs.docker.com/engine/userguide/networking/default_network/custom-docker0/
 ```
 
-`docker-compose-prod.yml `
-Запускается только бекенд.
+**`docker-compose-prod.yml `**
+Запускается только бекенд. То есть запустить отдельно:
+
+```
+docker run --name my_mongo -d -p 27017:27017 mongo:3.6.2
+docker-compose up -f docker-compose-nsq.yml
+docker-compose up -f docker-compose-prod.yml
+```
 
 #### Другие файлы и директории для запуска сервиса
 
