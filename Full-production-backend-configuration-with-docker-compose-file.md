@@ -1,7 +1,6 @@
-### Установка докера
-Установить докер из офф репозитория согласно выбранной OC: `https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1 `
- 
-### Установка [docker-compose](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04)
+* Установка [docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
+
+* Установка [docker-compose](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04)
 
 1. Создать на сервере директорию `prod` и скопировать `docker-compose-full.yml` из [Drone-CI](https://github.com/Appscrunch/Multy-CI/tree/master/backend/prod), добавить `nsqd`, `mongo`, `backend` директории. Зайти в `prod`.
 
