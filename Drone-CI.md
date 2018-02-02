@@ -1,5 +1,7 @@
 ## Установка 
 
+Используемая версия: 0.8
+
 ```
 http://readme.drone.io/admin/installation-guide/
 ```
