@@ -49,7 +49,7 @@ http://docs.drone.io/cli-installation/
 
 ```
 drone secret add   --image=plugins/docker    --name docker_username  --value rrrr  Appscrunch/Multy-back
-drone secret add   --image=plugins/docker    --name ocker_password  --value rrrr  Appscrunch/Multy-back
+drone secret add   --image=plugins/docker    --name docker_password  --value rrrr  Appscrunch/Multy-back
 
 drone secret add appleboy/drone-ssh  --name sshpassword --value PSWD Appscrunch/Multy-back
 
