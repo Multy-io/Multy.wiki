@@ -48,9 +48,8 @@ http://docs.drone.io/cli-installation/
 После этого можно настраивать пароли:
 
 ```
-
-drone secret add   --image=plugins/docker   multyio/back  docker_username multyio
-drone secret add   --image=plugins/docker   multyio/back  docker_password PSWD
+drone secret add   --image=plugins/docker    --name docker_username  --value rrrr  Appscrunch/Multy-back
+drone secret add   --image=plugins/docker    --name ocker_password  --value rrrr  Appscrunch/Multy-back
 
 drone secret add appleboy/drone-ssh  --name sshpassword --value PSWD Appscrunch/Multy-back
 
