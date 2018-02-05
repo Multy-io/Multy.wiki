@@ -37,10 +37,8 @@ BACKEND_LOGS=./backend/logs
 BACKEND_CONF=./multy.config
 BTCD_CERT=./rpc.cert
 
-BTCD=./../../../../root/.btcd
-BTCCTL=./../../../../root/.btcctl
-BTCD_KEY=./../../../../root/go/bin/rpc.key
-BTCD_CONF=./../../../../root/go/bin/conf
+BTCD=./../../../../mnt/hdd/btcd
+BTCD_CONFIGS=./../../../../mnt/ssd/prod/btcd_configs
 
 ```
 
