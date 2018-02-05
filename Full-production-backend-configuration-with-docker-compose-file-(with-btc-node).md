@@ -17,9 +17,12 @@ docker login
 ---mongo
 ---backend
 ---.env
----rpc.key
----rpc.cert
 ---multy.config
+---btcd_configs
+------btcd.conf
+------rpc.key
+------rpc.cert
+
 ```
 
 2. Добавить файл переменных окружения `.env`:
