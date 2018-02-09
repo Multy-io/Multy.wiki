@@ -2,7 +2,7 @@
 For early versions, we use regular simplified github-flow, that is: each developer has to fork the main repository (we'll call that upstream), then clone that fork (called origin) to his local machine, feature branch are created from the master (upstream/master).
 
 # Flow
-0. [[set up|set up]]
+0. [[set up|initial-set-up]]
 1. create a feature-branch from upstream/master:
  *   branch name should start with Jira issue key and short description: `MUL-643_BTC_explicit_change_address`
 2. implement a feature or fix a bug
@@ -24,7 +24,10 @@ For example:
 ```
 git clone git@github.com:Appscrunch/Multy-Core.git
 ```
-Then add a `upstream` remote as described in [[Adding a remote|Adding a remote]]. 
+Then add a `upstream` remote:
+```
+git remote add upstream git@github.com:Appscrunch/Multy-Core.git
+```
 
 # Remotes
 We are using following remotes:
@@ -47,7 +50,7 @@ upstream	git@github.com:Appscrunch/Multy-Core.git (fetch)
 upstream	git@github.com:Appscrunch/Multy-Core.git (push)
 ```
 
-### [[Adding a remote|Adding a remote]]
+### Adding a remote
 ```
 git remote add <name> <URL>
 ```
@@ -59,7 +62,7 @@ git remote add upstream git@github.com:Appscrunch/Multy-Core.git
 
 # Branches
 ### New Feature
-To develop a new feature on top of the master, developer has to update his local copy with changes from upstream (in case if feature branches are started from master):
+To develop a new feature create a new branch from most recent upstream/master:
 ```
 git fetch upstream/master
 git checkout -b MUL-643_BTC_explicit_change_addres FETCH_HEAD
@@ -68,6 +71,7 @@ git checkout -b MUL-643_BTC_explicit_change_addres FETCH_HEAD
 ### Switch to another task
 First, save current progress by committing and pushing into github.
 ```
+git add files-that-are-not-managed-by-git-yet
 git commit -a
 git push origin HEAD
 ```
@@ -79,7 +83,7 @@ git checkout branch-name
 ```
 
 ### Update current branch to be up to date with master
-If there is a fix\feature you want to use in your branch, update it with the most recent version from upstream:
+If there is a new fix\feature in upstream/master you want to use in your branch, rebase it:
 ```
 # Don't forget to add new files.
 git commit -a
