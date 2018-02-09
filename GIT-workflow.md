@@ -88,7 +88,7 @@ If there is a new fix\feature in upstream/master you want to use in your branch,
 # Don't forget to add new files.
 git commit -a
 git fetch upstream\master
-git rebase -I FETCH_HEAD
+git rebase -i FETCH_HEAD
 ```
 
 ### Submitting your work for a review
