@@ -2,23 +2,37 @@
 For early versions, we use regular simplified github-flow, that is: each developer has to fork the main repository (we'll call that upstream), then clone that fork (called origin) to his local machine, feature branch are created from the master (upstream/master).
 
 # Flow
-Locally, developer should do following:
+To work on a bug/feature:
 1. create a feature-branch from upstream/master:
  *   branch name should start with Jira issue key and short description: `MUL-643_BTC_explicit_change_address`
 2. implement a feature or fix a bug
 3. commit
- * Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for the commit message reference.
+ * Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for commit message reference.
 4. squash all commits of feature-branch into one (this can be done later in GitHub UI when merging a PR into master)
 5. push feature branch to the origin.
 
 Then, create a pull request to an appropriate branch (master) of the upstream using github UI.
 When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button or "Squash and merge" if there are multiple commits in PR.
 
+# Starting
+To start working on a project, fork corresponding Appscrunch project using GitHub UI.
+Then, clone forked project into your machine with:
+```
+git clone <url>
+```
+For example:
+```
+git clone git@github.com:Appscrunch/Multy-Core.git
+```
+Then add a `upstream` remote as described in [[Adding a remote|Adding a remote]]. 
+
 # Remotes
 We are using following remotes:
+```
 origin # your personal fork of the corresponding Appscrunch project, like
 upstream # Appscrunch project
 <other> # you might add a remote to share your pull work from others.
+```
 To list all remotes, do:
 ```
 git remote -v
@@ -33,7 +47,7 @@ upstream	git@github.com:Appscrunch/Multy-Core.git (fetch)
 upstream	git@github.com:Appscrunch/Multy-Core.git (push)
 ```
 
-### Adding a remote
+### [[Adding a remote|Adding a remote]]
 ```
 git remote add <name> <URL>
 ```
