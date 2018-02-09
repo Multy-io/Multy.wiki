@@ -1,18 +1,56 @@
-We use regular github workflow, that is: each developer has to fork the main repository (we'll call that upstream), then clone that fork (called origin) to his local machine.
+For early versions, we use regular simplified github-flow, that is: each developer has to fork the main repository (we'll call that upstream), then clone that fork (called origin) to his local machine, feature branch are created from the master (upstream/master).
 
 Locally, developer should do following:
-1. create a feature-branch
-1. implement a feature or fix a bug
-1. commit fixes
-1. squash all commits of feature-branch into one
-1. push feature branch to the origin.
+1. create a feature-branch:
+   branch name should start with Jira issue key and short description: `MUL-643_BTC_explicit_change_address`
+2. implement a feature or fix a bug
+3. commit fixes. 
+   Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for the commit message reference.
+4. squash all commits of feature-branch into one (this can be done later in GitHub UI when merging a PR into master)
+5. push feature branch to the origin.
 
-Then, create a pull request to an appropriate branch of the upstream using github UI.
-When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button.
+Then, create a pull request to an appropriate branch (master) of the upstream using github UI.
+When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button or "Squash and merge" if there are multiple commits in PR.
 
-To develop a new feature on top of the merged one, developer has to update his local copy with changes from upstream (in case if feature branches are started from master):
+### New Feature
+To develop a new feature on top of the master, developer has to update his local copy with changes from upstream (in case if feature branches are started from master):
 ```
-git checkout master
-git pull upstream/master
+git fetch upstream/master
+git checkout -b MUL-643_BTC_explicit_change_addres FETCH_HEAD
 ```
-Then create a feature-branch from local master and repeat the cycle.
+
+### Switch to another task
+First, save current progress by committing and pushing into github.
+```
+git commit -a
+git push origin HEAD
+```
+Now switch to another task:
+If there is a new task, please follow instructions in 'New feature'.
+To switch to existing branch:
+```
+git checkout branch-name
+```
+
+### Update current branch to be up to date with master
+```
+# Don't forget to add new files.
+git commit -a
+git fetch upstream\master
+git rebase -I FETCH_HEAD
+```
+
+### Submitting your work for a review
+First, make sure that all the files you want in a review are added and committed. Then, submit your work to a GitHub, with:
+```
+git push origin HAED
+```
+Go to GitHub UI and create a pull request.
+
+
+#### Modifying PR
+```
+# Edit files according to a review
+git commit -a
+git push origin HEAD -f # updates a PR automagically.
+```
