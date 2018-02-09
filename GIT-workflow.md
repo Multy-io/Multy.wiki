@@ -2,7 +2,7 @@
 For early versions, we use regular simplified github-flow, that is: each developer has to fork the main repository (we'll call that upstream), then clone that fork (called origin) to his local machine, feature branch are created from the master (upstream/master).
 
 # Flow
-0. [[set up|initial-set-up]]
+0. [[set up|Initial set up]]
 1. create a feature-branch from upstream/master:
  *   branch name should start with Jira issue key and short description: `MUL-643_BTC_explicit_change_address`
 2. implement a feature or fix a bug
