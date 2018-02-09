@@ -2,7 +2,7 @@
 For early versions, we use regular simplified github-flow, that is: each developer has to fork the main repository (we'll call that upstream), then clone that fork (called origin) to his local machine, feature branch are created from the master (upstream/master).
 
 # Flow
-To work on a bug/feature:
+0. [[set up|set up]]
 1. create a feature-branch from upstream/master:
  *   branch name should start with Jira issue key and short description: `MUL-643_BTC_explicit_change_address`
 2. implement a feature or fix a bug
@@ -14,7 +14,7 @@ To work on a bug/feature:
 Then, create a pull request to an appropriate branch (master) of the upstream using github UI.
 When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button or "Squash and merge" if there are multiple commits in PR.
 
-# Starting
+# [[Initial set up|Initial set up]]
 To start working on a project, fork corresponding Appscrunch project using GitHub UI.
 Then, clone forked project into your machine with:
 ```
