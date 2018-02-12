@@ -78,9 +78,13 @@
 |  | Button Send $CHAIN_ID - Wallet SC | Tapped on the 'Send' button |
 |  | Button Receive $CHAIN_ID - Wallet SC | Tapped on the 'Receive' button |
 |  | Button Exchange $CHAIN_ID - Wallet SC | Tapped on the 'Exchange' button |
-
-
-
+|  | Pull Wallet $CHAIN_ID - Wallet SC | User pull to refresh transactions history list |
+|  | Button Transaction $CHAIN_ID - Wallet SC | Tapped on some transaction from transactions list |
+| | | |
+| Transaction Screen  | 
+|  | Screen Transaction $CHAIN_ID State $STATE | Screen launched, where $CHAIN_ID = id of the current blockchain, $STATE=0-pending, $STATE=-1 -outgoing, $STATE=1 incoming |
+|  | Button Close $CHAIN_ID - Transaction SC | Button 'Close' or back tapped |
+|  | Button View $CHAIN_ID State $STATE - Transaction SC | Button 'View in Blockchain' tapped |
 | | | |
 | No Internet Screen |
 |  | Screen No Internet | Screen launched |
