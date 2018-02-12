@@ -128,3 +128,19 @@
 |  | Button Custom Fee Setuped - Transaction Fee $CHAIN_ID SC | User changed custom fee amount |
 |  | Button Custom Fee Canceled - Transaction Fee $CHAIN_ID SC | User canceled custom fee amount alert |
 |  | Button Donation Changed - Transaction Fee $CHAIN_ID SC | User changed donation amount |
+| | | |
+| Send Amount Screen |
+|  | Screen Send Amount $CHAIN_ID | Screen launched |
+|  | Button Close - Send Amount $CHAIN_ID SC | Button back or 'Close' tapped |
+|  | Button Fiat - Send Amount $CHAIN_ID SC | Button fiat tapped |
+|  | Button Crypto - Send Amount $CHAIN_ID SC | Button crypto tapped |
+|  | Button Switch - Send Amount $CHAIN_ID SC | Button switch between fiat crypto tapped |
+|  | Button Pay for Commission Enabled - Send Amount $CHAIN_ID SC | Pay for commission was not touched or enabled by user |
+|  | Button Pay for Commission Disabled - Send Amount $CHAIN_ID SC | Pay for commission was disabled by user |
+|  | Button Pay Max - Send Amount $CHAIN_ID SC | Button 'Max' tapped |
+| | | |
+| Send Summary Screen |
+|  | Screen Send Summary $CHAIN_ID | Screen launched |
+|  | Button Close - Send Summary $CHAIN_ID SC | Button back or 'Close' tapped |
+|  | Button Add Note - Send Summary $CHAIN_ID SC | Button back or 'Add Note' tapped |
+|  | Button Pay - Send Summary $CHAIN_ID SC | Button 'Slide to Send' tapped |
