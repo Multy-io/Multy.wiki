@@ -17,3 +17,13 @@
 | Restore Seed Screen |
 |  | Screen Restore Seed | Screen launched |
 |  | Button Cancel - Restore Seed SC | Button 'Cancel' or back tapped |
+| | | |
+| Success Restore Seed Screen |
+|  | Screen Success Restore Seed | Screen launched |
+|  | Button Cancel - Success Restore Seed SC | Button 'Cancel' or back tapped |
+|  | Button Great - Success Restore Seed SC | Button 'Great' tapped |
+| | | |
+| Fail Restore Seed Screen |
+|  | Screen Fail Restore Seed | Screen launched |
+|  | Button Cancel - Fail Restore Seed SC | Button 'Cancel' or back tapped |
+|  | Button Try again - Fail Restore Seed SC | Button 'Try again' tapped |
