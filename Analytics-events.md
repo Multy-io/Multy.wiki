@@ -1,7 +1,7 @@
 ### This is the table of app's analytic events
 
 | Screen | Event name | Fire when |
-| -----------|----------------|-----------|
+|--|---|----|
 | First Launch Screen |
 |  | Screen First Launch | New user launch the app (no seed phrase generated) |
 |  | Button Create First Wallet - First Launch SC | Button 'Create First Wallet' tapped |
