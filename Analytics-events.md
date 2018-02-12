@@ -143,4 +143,24 @@
 |  | Screen Send Summary $CHAIN_ID | Screen launched |
 |  | Button Close - Send Summary $CHAIN_ID SC | Button back or 'Close' tapped |
 |  | Button Add Note - Send Summary $CHAIN_ID SC | Button back or 'Add Note' tapped |
-|  | Button Pay - Send Summary $CHAIN_ID SC | Button 'Slide to Send' tapped |
+| | | |
+| Send Success Screen |
+|  | Screen Send Success $CHAIN_ID | Screen launched |
+|  | Button Close - Send Success $CHAIN_ID SC | Button back or 'Close' tapped |
+| | | |
+| Receive Screen |
+|  | Screen Receive | Screen launched |
+|  | Button Close - Receive SC | Button back or 'Close' tapped |
+|  | Button Wallet - Receive $CHAIN_ID SC | Selected any wallet to receive |
+| Receive Summary Screen |
+|  | Screen Receive Summary $CHAIN_ID | Screen launched |
+|  | Button Close - Receive Summary $CHAIN_ID SC | Button back or 'Close' tapped |
+|  | Button QR - Receive Summary $CHAIN_ID SC | QR tapped |
+|  | Button Address - Receive Summary $CHAIN_ID SC | Address tapped |
+|  | Button Request Sum - Receive Summary $CHAIN_ID SC | Request Sum tapped |
+|  | Button Change Wallet - Receive Summary $CHAIN_ID SC | Change Wallet tapped |
+|  | Button Address Book - Receive Summary $CHAIN_ID SC | Address Book tapped |
+|  | Button Wireless Scan - Receive Summary $CHAIN_ID SC | Wireless Scan tapped |
+|  | Button More Options - Receive Summary $CHAIN_ID SC | More Options tapped |
+|  | Shared with $APP_NAME - Receive Summary $CHAIN_ID SC| User choose some app to share address, where $APP_NAME selected 
+|  | Money Received - Receive Summary $CHAIN_ID SC | User received incoming transaction |
