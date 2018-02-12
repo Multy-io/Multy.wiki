@@ -169,3 +169,10 @@
 |  | Button More Options - Receive Summary $CHAIN_ID SC | More Options tapped |
 |  | Shared with $APP_NAME - Receive Summary $CHAIN_ID SC| User choose some app to share address, where $APP_NAME selected 
 |  | Money Received - Receive Summary $CHAIN_ID SC | User received incoming transaction |
+| | | |
+| Settings Screen |
+|  | Screen Settings | Screen launched |
+|  | Button Close - Settings SC | Button back or 'Close' tapped |
+|  | Button Pushes Enabled - Settings SC | User enabled pushes |
+|  | Button Pushes Disabled - Settings SC | User disabled pushes |
+|  | Button Security Settings - Settings SC | Button 'Security Settings' tapped |
