@@ -4,10 +4,11 @@
 | -----------|----------------|-----------|
 | First Launch Screen |
 |  | Screen First Launch | New user launch the app (no seed phrase generated) |
-|  | Button Create First Wallet | Button 'Create First Wallet' tapped |
-|  | Button Restore Wallet | Button 'Restore Multy'tapped |
+|  | Button Create First Wallet - First Launch SC | Button 'Create First Wallet' tapped |
+|  | Button Restore Wallet - First Launch SC | Button 'Restore Multy'tapped |
 | | | |
 | Create Wallet Screen  | 
-|  | Button Create Wallet | Button 'Create' tapped |
-|  | Select Chain Id Create Wallet | Button 'Chain' tapped |
-|  | Select Fiat Id Create Wallet | Button 'USD' tapped |
+|  | Screen Create Wallet | Screen launched |
+|  | Button Create Wallet - Create Wallet SC | Button 'Create' tapped |
+|  | Button Chain Id - Create Wallet SC  | Button 'Chain' tapped |
+|  | Button Fiat Id - Create Wallet SC | Button 'USD' tapped |
