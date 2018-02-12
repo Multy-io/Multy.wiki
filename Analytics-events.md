@@ -64,3 +64,25 @@
 | QR Screen |
 |  | Screen QR | Screen launched |
 |  | Button Close - QR SC | Button back or 'Close' tapped |
+| | | |
+| Wallet Screen  | 
+|  | Screen Wallet $CHAIN_ID | Screen launched, where $CHAIN_ID = id of the current blockchain |
+|  | Button Close $CHAIN_ID - Wallet SC | Button 'Close' or back tapped |
+|  | Button Settings $CHAIN_ID - Wallet SC | Button 'Settings' tapped |
+|  | Button Crypto $CHAIN_ID - Wallet SC | Tapped on the crypto currency amount (12.2 BTC) |
+|  | Button Fiat $CHAIN_ID - Wallet SC | Tapped on the fiat currency amount (10 232 $) |
+|  | Button Address $CHAIN_ID - Wallet SC | Tapped on the address |
+|  | Button Share $CHAIN_ID - Wallet SC | Tapped on the Share button |
+|  | Shared with $CHAIN_ID $APP_NAME - Wallet SC | User choose some app to share address, where $APP_NAME selected app |
+|  | Button All Addresses $CHAIN_ID - Wallet SC | Tapped on the 'All addresses' button |
+|  | Button Send $CHAIN_ID - Wallet SC | Tapped on the 'Send' button |
+|  | Button Receive $CHAIN_ID - Wallet SC | Tapped on the 'Receive' button |
+|  | Button Exchange $CHAIN_ID - Wallet SC | Tapped on the 'Exchange' button |
+
+
+
+| | | |
+| No Internet Screen |
+|  | Screen No Internet | Screen launched |
+|  | Button Close - No Internet SC | Button back or 'Close' tapped |
+|  | Button Check - No Internet SC | Button 'Check connection' tapped |
