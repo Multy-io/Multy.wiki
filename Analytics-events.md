@@ -42,3 +42,25 @@
 |  | Pull Wallets - Main SC | User pull to refresh wallets list |
 |  | Button Wallet Open - $CHAIN_ID - Main SC | Tap on any wallets, where $CHAIN_ID = id of the blockchain of the current wallet|
 |  | Pull Wallets - Main SC | User pull to refresh wallets list |
+| | | |
+| Activity Screen |
+|  | Screen Activity | Screen launched |
+|  | Button Close - Activity SC | Button back tapped |
+| | | |
+| Contacts Screen |
+|  | Screen Contacts | Screen launched |
+|  | Button Close - Contacts SC | Button back tapped |
+| | | |
+| Fast Operation Screen |
+|  | Screen Fast Operation | Screen launched |
+|  | Button Close - Fast Operation SC | Button back or 'x' tapped |
+|  | Button Send - Fast Operation SC | Button 'Send' tapped |
+|  | Button Receive - Fast Operation SC | Button 'Receive' tapped |
+|  | Button NFC - Fast Operation SC | Button 'NFC' tapped |
+|  | Button Scan - Fast Operation SC | Button 'Scan' tapped |
+|  | Button Scan Got Permission - Fast Operation SC | Photo permission granted |
+|  | Button Scan Denied Permission - Fast Operation SC | Photo permission granted denied |
+| | | |
+| QR Screen |
+|  | Screen QR | Screen launched |
+|  | Button Close - QR SC | Button back or 'Close' tapped |
