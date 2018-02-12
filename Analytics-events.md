@@ -81,6 +81,11 @@
 |  | Pull Wallet $CHAIN_ID - Wallet SC | User pull to refresh transactions history list |
 |  | Button Transaction $CHAIN_ID - Wallet SC | Tapped on some transaction from transactions list |
 | | | |
+| Wallet Addresses Screen  | 
+|  | Screen Wallet Addresses $CHAIN_ID | Screen launched, where $CHAIN_ID = id of the current blockchain |
+|  | Button Close $CHAIN_ID - Wallet Addresses SC | Button 'Close' or back tapped |
+|  | Button Address $CHAIN_ID - Wallet Addresses SC | Address tapped |
+| | | |
 | Transaction Screen  | 
 |  | Screen Transaction $CHAIN_ID State $STATE | Screen launched, where $CHAIN_ID = id of the current blockchain, $STATE=0-pending, $STATE=-1 -outgoing, $STATE=1 incoming |
 |  | Button Close $CHAIN_ID - Transaction SC | Button 'Close' or back tapped |
