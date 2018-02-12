@@ -86,6 +86,17 @@
 |  | Button Close $CHAIN_ID - Transaction SC | Button 'Close' or back tapped |
 |  | Button View $CHAIN_ID State $STATE - Transaction SC | Button 'View in Blockchain' tapped |
 | | | |
+| Wallet Settings Screen  | 
+|  | Screen Wallet Settings $CHAIN_ID | Screen launched, where $CHAIN_ID = id of the current blockchain |
+|  | Button Close $CHAIN_ID - Wallet Settings SC | Button 'Close' or back tapped |
+|  | Button Rename $CHAIN_ID - Wallet Settings SC | Rename wallet tapped |
+|  | Button Save $CHAIN_ID - Wallet Settings SC | Button 'save' tapped |
+|  | Button Fiat $CHAIN_ID - Wallet Settings SC | Chose currency tapped |
+|  | Button Show Key $CHAIN_ID - Wallet Settings SC | 'My Private Key' tapped |
+|  | Button Delete $CHAIN_ID - Wallet Settings SC | 'Delete wallet' tapped |
+|  | Button Delete Confirmed $CHAIN_ID - Wallet Settings SC | 'Yes' on delete confirm wallet tapped |
+|  | Button Delete Canceled $CHAIN_ID - Wallet Settings SC | 'No' on delete confirm wallet tapped |
+| | | |
 | No Internet Screen |
 |  | Screen No Internet | Screen launched |
 |  | Button Close - No Internet SC | Button back or 'Close' tapped |
