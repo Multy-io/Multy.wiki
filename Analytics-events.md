@@ -101,3 +101,30 @@
 |  | Screen No Internet | Screen launched |
 |  | Button Close - No Internet SC | Button back or 'Close' tapped |
 |  | Button Check - No Internet SC | Button 'Check connection' tapped |
+| | | |
+| Send To Screen |
+|  | Screen Send To | Screen launched |
+|  | Button Close - Send To SC | Button back or 'Close' tapped |
+|  | Button Address Book - Send To SC | Button 'Address Book' tapped |
+|  | Button Wireless Scan - Send To SC | Button 'Wireless Scan' tapped |
+|  | Button Scan QR - Send To SC | Button 'Scan QR' tapped |
+| | | |
+| Send From Screen |
+|  | Screen Send From | Screen launched |
+|  | Button Close - Send From SC | Button back or 'Close' tapped |
+|  | Button Wallet $CHAIN_ID - Send From SC | Any wallet to send tapped |
+| | | |
+| Transaction Fee Screen |
+|  | Screen Transaction Fee $CHAIN_ID | Screen launched |
+|  | Button Close - Transaction Fee $CHAIN_ID SC | Button back or 'Close' tapped |
+|  | Button Very Fast - Transaction Fee $CHAIN_ID SC | Button 'Very fast' tapped |
+|  | Button Fast - Transaction Fee $CHAIN_ID SC | Button 'Fast' tapped |
+|  | Button Medium - Transaction Fee $CHAIN_ID SC | Button 'Medium' tapped |
+|  | Button Slow - Transaction Fee $CHAIN_ID SC | Button 'Slow' tapped |
+|  | Button Very Slow - Transaction Fee $CHAIN_ID SC | Button 'Very Slow' tapped |
+|  | Button Custom - Transaction Fee $CHAIN_ID SC | Button 'Custom' tapped |
+|  | Button Donation Enabled - Transaction Fee $CHAIN_ID SC | Donation was enabled or was no touched |
+|  | Button Donation Disabled - Transaction Fee $CHAIN_ID SC | Donation was disabled |
+|  | Button Custom Fee Setuped - Transaction Fee $CHAIN_ID SC | User changed custom fee amount |
+|  | Button Custom Fee Canceled - Transaction Fee $CHAIN_ID SC | User canceled custom fee amount alert |
+|  | Button Donation Changed - Transaction Fee $CHAIN_ID SC | User changed donation amount |
