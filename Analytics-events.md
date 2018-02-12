@@ -40,5 +40,5 @@
 |  | Button Create Wallet - Main SC | Button '+' tapped |
 |  | Button Logo - Main SC | Logo of Multy tapped from the screen header |
 |  | Pull Wallets - Main SC | User pull to refresh wallets list |
-|  | Button Wallet Open - ($CHAIN_ID) - Main SC | Tap on any wallets, where $CHAIN_ID = id of the blockchain of the current wallet|
+|  | Button Wallet Open - $CHAIN_ID - Main SC | Tap on any wallets, where $CHAIN_ID = id of the blockchain of the current wallet|
 |  | Pull Wallets - Main SC | User pull to refresh wallets list |
