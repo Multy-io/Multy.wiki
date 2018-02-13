@@ -176,3 +176,18 @@
 |  | Button Pushes Enabled - Settings SC | User enabled pushes |
 |  | Button Pushes Disabled - Settings SC | User disabled pushes |
 |  | Button Security Settings - Settings SC | Button 'Security Settings' tapped |
+| | | |
+| Security Settings Screen |
+|  | Screen Security Settings | Screen launched |
+|  | Button Close - Security Settings SC | Button back or 'Close' tapped |
+|  | Button View Seed - Security Settings SC | Button 'View seed' tapped |
+|  | Button Reset - Security Settings SC | Button 'Reset' tapped |
+|  | Event Reset Complete - Security Settings SC | Button 'Yes' tapped in the reset alert |
+|  | Event Reset Declined - Security Settings SC | Button 'No' tapped in the reset alert |
+|  | Button Block Settings - Security Settings SC | Button 'Entrance Settings' tapped |
+| | | |
+| Block Settings Screen |
+|  | Screen Block Settings | Screen launched |
+|  | Button PIN Enabled - Block Settings SC | Switcher 'Pin' enabled |
+|  | Button PIN Disabled - Block Settings SC | Switcher 'Pin' disabled |
+|  | Event PIN Setuped - Block Settings SC | User setuped pin |
