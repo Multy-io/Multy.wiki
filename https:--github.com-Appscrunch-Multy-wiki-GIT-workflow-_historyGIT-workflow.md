@@ -4,7 +4,8 @@ For early versions, we use regular simplified github-flow, that is: each develop
 # Flow
 0. [[set up|Initial set up]]
 1. create a feature-branch from upstream/master:
- *   branch name should start with Jira issue key and short description: `MUL-643_BTC_explicit_change_address`
+ *   branch name should start with Jira issue key and short description:  
+`MUL-643_BTC_explicit_change_address`
 2. implement a feature or fix a bug
 3. commit
  * Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for commit message reference.
