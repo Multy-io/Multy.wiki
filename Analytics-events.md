@@ -12,6 +12,7 @@
 |  | Button Create Wallet - Create Wallet SC | Button 'Create' tapped |
 |  | Button Chain Id - Create Wallet SC  | Button 'Chain' tapped |
 |  | Button Fiat Id - Create Wallet SC | Button 'USD' tapped |
+|  | Event Fiat Id $FIAT_IT Selected | User selected some fiat id |
 |  | Button Cancel - Create Wallet SC | Button 'Cancel' or back tapped |
 | | | |
 | Restore Seed Screen |
@@ -22,11 +23,13 @@
 |  | Screen Success Restore Seed | Screen launched |
 |  | Button Cancel - Success Restore Seed SC | Button 'Cancel' or back tapped |
 |  | Button Great - Success Restore Seed SC | Button 'Great' tapped |
+|  | Event Seed Backuped | When user successfully backuped seed |
 | | | |
 | Fail Restore Seed Screen |
 |  | Screen Fail Restore Seed | Screen launched |
 |  | Button Cancel - Fail Restore Seed SC | Button 'Cancel' or back tapped |
 |  | Button Try again - Fail Restore Seed SC | Button 'Try again' tapped |
+|  | Event Seed Backup Failed | When user faild to backuped seed |
 | | | |
 | Main Screen |
 |  | Screen Main | Screen launched |
@@ -42,6 +45,7 @@
 |  | Pull Wallets - Main SC | User pull to refresh wallets list |
 |  | Button Wallet Open - $CHAIN_ID - Main SC | Tap on any wallets, where $CHAIN_ID = id of the blockchain of the current wallet|
 |  | Pull Wallets - Main SC | User pull to refresh wallets list |
+|  | Button Backup Seed - Main SC | Tapped on 'backup seed' |
 | | | |
 | Activity Screen |
 |  | Screen Activity | Screen launched |
@@ -80,6 +84,7 @@
 |  | Button Exchange $CHAIN_ID - Wallet SC | Tapped on the 'Exchange' button |
 |  | Pull Wallet $CHAIN_ID - Wallet SC | User pull to refresh transactions history list |
 |  | Button Transaction $CHAIN_ID - Wallet SC | Tapped on some transaction from transactions list |
+|  | Button Backup Seed - Wallet SC | Button 'Backup seed' tapped |
 | | | |
 | Wallet Addresses Screen  | 
 |  | Screen Wallet Addresses $CHAIN_ID | Screen launched, where $CHAIN_ID = id of the current blockchain |
@@ -99,8 +104,8 @@
 |  | Button Fiat $CHAIN_ID - Wallet Settings SC | Chose currency tapped |
 |  | Button Show Key $CHAIN_ID - Wallet Settings SC | 'My Private Key' tapped |
 |  | Button Delete $CHAIN_ID - Wallet Settings SC | 'Delete wallet' tapped |
-|  | Button Delete Confirmed $CHAIN_ID - Wallet Settings SC | 'Yes' on delete confirm wallet tapped |
-|  | Button Delete Canceled $CHAIN_ID - Wallet Settings SC | 'No' on delete confirm wallet tapped |
+|  | Event Wallet Deleted $CHAIN_ID - Wallet Settings SC | 'Yes' on delete confirm wallet tapped |
+|  | Event Wallet Delete Canceled $CHAIN_ID - Wallet Settings SC | 'No' on delete confirm wallet tapped |
 | | | |
 | No Internet Screen |
 |  | Screen No Internet | Screen launched |
@@ -132,6 +137,7 @@
 |  | Button Donation Disabled - Transaction Fee $CHAIN_ID SC | Donation was disabled |
 |  | Button Custom Fee Setuped - Transaction Fee $CHAIN_ID SC | User changed custom fee amount |
 |  | Button Custom Fee Canceled - Transaction Fee $CHAIN_ID SC | User canceled custom fee amount alert |
+|  | Event Donation - Transaction Fee $CHAIN_ID SC | Donation was enabled or was no touched |
 |  | Button Donation Changed - Transaction Fee $CHAIN_ID SC | User changed donation amount |
 | | | |
 | Send Amount Screen |
@@ -168,7 +174,7 @@
 |  | Button Wireless Scan - Receive Summary $CHAIN_ID SC | Wireless Scan tapped |
 |  | Button More Options - Receive Summary $CHAIN_ID SC | More Options tapped |
 |  | Shared with $APP_NAME - Receive Summary $CHAIN_ID SC| User choose some app to share address, where $APP_NAME selected 
-|  | Money Received - Receive Summary $CHAIN_ID SC | User received incoming transaction |
+|  | Event Money Received - Receive Summary $CHAIN_ID SC | User received incoming transaction |
 | | | |
 | Settings Screen |
 |  | Screen Settings | Screen launched |
@@ -188,6 +194,12 @@
 | | | |
 | Block Settings Screen |
 |  | Screen Block Settings | Screen launched |
+|  | Button Close - Block Settings SC | Button back or 'Close' tapped |
 |  | Button PIN Enabled - Block Settings SC | Switcher 'Pin' enabled |
 |  | Button PIN Disabled - Block Settings SC | Switcher 'Pin' disabled |
 |  | Event PIN Setuped - Block Settings SC | User setuped pin |
+| | | |
+| Control Phrase Screen |
+|  | Screen Control Phrase | Screen launched |
+|  | Button Close - Control Phrase SC | Button back or 'Close' tapped |
+|  | Button Repeat Seed - Control Phrase SC | Button 'Repeat' tapped |
