@@ -203,4 +203,6 @@
 |  | Button PIN Enabled - Block Settings SC | Switcher 'Pin' enabled |
 |  | Button PIN Disabled - Block Settings SC | Switcher 'Pin' disabled |
 |  | Event PIN Setuped - Block Settings SC | User setuped pin |
-
+| | | |
+| | Event Push Received $PUSH_ID | Fire when user receive push |
+| | Event Open App By Push $PUSH_ID | Fire when user open the app from the push |
