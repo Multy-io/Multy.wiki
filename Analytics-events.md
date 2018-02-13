@@ -15,6 +15,11 @@
 |  | Event Fiat Id $FIAT_IT Selected | User selected some fiat id |
 |  | Button Cancel - Create Wallet SC | Button 'Cancel' or back tapped |
 | | | |
+| View Phrase Screen |
+|  | Screen View Phrase | Screen launched |
+|  | Button Close - View Phrase SC | Button back or 'Close' tapped |
+|  | Button Repeat Seed - View Phrase SC | Button 'Repeat' tapped |
+| | | |
 | Restore Seed Screen |
 |  | Screen Restore Seed | Screen launched |
 |  | Button Cancel - Restore Seed SC | Button 'Cancel' or back tapped |
@@ -198,8 +203,4 @@
 |  | Button PIN Enabled - Block Settings SC | Switcher 'Pin' enabled |
 |  | Button PIN Disabled - Block Settings SC | Switcher 'Pin' disabled |
 |  | Event PIN Setuped - Block Settings SC | User setuped pin |
-| | | |
-| Control Phrase Screen |
-|  | Screen Control Phrase | Screen launched |
-|  | Button Close - Control Phrase SC | Button back or 'Close' tapped |
-|  | Button Repeat Seed - Control Phrase SC | Button 'Repeat' tapped |
+
