@@ -115,6 +115,6 @@ git push upstream <tag_name>
 ```
 
 Where:
-* `<tag_name>` should be something like: `release-version-note`, for example: `release-0.1.0_pre-alpha`
+* `<tag_name>` should be something like: `release-version-note`, for example: `release-0.1.0-pre-alpha`
 * `<commit>` is a commit id,
 * `<Tag message>` is an arbitrary human-readable release description.
