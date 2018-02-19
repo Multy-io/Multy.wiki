@@ -106,3 +106,15 @@ Go to GitHub UI and create a pull request.
 git commit -a
 git push origin HEAD -f # updates a PR automagically.
 ```
+
+# Releases
+All releases published to stores, should be tagged:
+```
+git tag <tag_name> <commit> -m "<Tag message>"
+git push upstream <tag_name>
+```
+
+Where:
+* `<tag_name>` should be something like: `release-version-note`, for example: `release-0.1.0_pre-alpha`
+* `<commit>` is a commit id,
+* `<Tag message>` is an arbitrary human-readable release description.
