@@ -2,20 +2,9 @@
 In order to ensure best quality and compatibility, we need to build CoreLib for target platform, and unit test on target hardware (or emulate that as close as possible).
 In order to do that in automated fashion, we need some kind of service that integrates with GitHub and does that without human interaction. 
 
-# Current load #
-as of today, for 4 months of active development, stats are
-
-| Project | Commits | PRs |
-|---------|---------|-----|
-| Multy-Core | 98   | 50  |
-| Multy-iOS  | 363  | 24  |
-| Multy-Android | 138 | 142 |
-
-That is on average 150 commits and 54 PRs per month, assuming that there are 3 iterations of PRs on average and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR. That gives: `(54 * 3 * 2) + 54 = 378` builds monthly, with 2x confidence that is about **750 CI/CD** runs per month for all projects or `((50/4 * 3 * 2) + 50/4) * 2 = 230` CI/CD runs for Multy-Core alone.
-
 # Requirements # 
 Overview and find proper solution to meet criterion:
-* CI is free or cheap (less than 20$/month), we are going to have around 5-10 runs a week.
+* CI is free or cheap (less than 50$/month), we are going to have around 5-10 PRs a week.
 * Integrates well with github (https://github.com/AppsCrunch/Multy-Core):
   * build-test errors can be seen in PR or added as an issue in github (if build is run on master)
   * build should be triggered for
@@ -28,6 +17,23 @@ Overview and find proper solution to meet criterion:
   * native binary + native test app (and run tests)
   * Android + test app (we need a wrapper app for that)
   * iOS binary + test app (we need a wrapper app for that)
+
+# Current load #
+as of today, for 4 months of active development, stats are
+
+| Project | Commits | PRs |
+|---------|---------|-----|
+| Multy-Core | 98   | 50  |
+| Multy-iOS  | 363  | 24  |
+| Multy-Android | 138 | 142 |
+
+That is on average 150 commits and 54 PRs per month, assuming that there are 3 iterations of PRs on average and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR. That gives:
+
+`(54 * 3 * 2) + 54 = 378` builds monthly, with 2x confidence that is about **750 CI/CD** runs per month for all projects.
+
+Or:
+
+`((50/4 * 3 * 2) + 50/4) * 2 = 233` CI/CD runs per month (58 per week) for Multy-Core alone.
 
 
 ## Candidates shortlist ##
@@ -50,6 +56,9 @@ Overview and find proper solution to meet criterion:
 | Semaphore | Android and iOS are not supported |
 
 
-Sources:
+### Sources ###
+* https://github.com/Appscrunch/Multy-android
+* https://github.com/Appscrunch/Multy-iOS
+* https://github.com/Appscrunch/Multy-Core
 * https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software
 * https://medium.com/xcblog/olympics-of-top-5-cloud-ios-continuous-integration-servers-fcaa6c79468d
