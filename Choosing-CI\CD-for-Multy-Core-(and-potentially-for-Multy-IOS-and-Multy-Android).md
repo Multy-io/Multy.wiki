@@ -40,6 +40,7 @@ For the initial list of CI/CD solutions, we'd refer [wiki](https://en.wikipedia.
 
 ## Additions to wiki list ##
 In the list below, we'll mention only those candidates that are not listed on wiki.
+
 | Name     | URL | Type |
 |----------|-----|------|
 | Bitrize  | https://www.bitrise.io | Hosted |
