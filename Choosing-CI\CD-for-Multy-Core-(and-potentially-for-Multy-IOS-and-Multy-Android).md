@@ -1,0 +1,54 @@
+# Preamble #
+In order to ensure best quality and compatibility, we need to build CoreLib for target platform, and unit test on target hardware (or emulate that as close as possible).
+In order to do that in automated fashion, we need some kind of service that integrates with GitHub and does that without human interaction. 
+
+# Current load #
+as of today, for 4 months of active development, stats are
+| Project | Commits | PRs |
+|---------|---------|-----|
+| Multy-Core | 98   | 50  |
+| Multy-iOS  | 363  | 24  |
+| Multy-Android | 138 | 142 |
+
+That is on average 150 commits and 54 PRs per month, assuming that there are 3 iterations of PRs on average and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR. That gives: `(54 * 3 * 2) + 54 = 378` builds monthly, with 2x confidence that is about 750 CI/CD runs per month.
+
+# Requirements # 
+Overview and find proper solution to meet criterion:
+* CI is free or cheap (less than 20$/month), we are going to have around 5-10 runs a week.
+* Integrates well with github (https://github.com/AppsCrunch/Multy-Core):
+  * build-test errors can be seen in PR or added as an issue in github (if build is run on master)
+  * build should be triggered for
+    * new PR (run on PR's branch)
+    * PR update
+    * PR submit: run on merged target+PR *BEFORE* actually merging (ideally, won't allow to merge if there is an issue)
+    * PR merge (post-merge on target branch)
+    * manually for specified repo/branch/revision (LOW priority)
+* CI can build and test core lib as:
+  * native binary + native test app (and run tests)
+  * Android + test app (we need a wrapper app for that)
+  * iOS binary + test app (we need a wrapper app for that)
+
+
+## Candidates shortlist ##
+
+|Name|Supported OSes|Pricing|Pros|Cons|Docs|
+|----|--------------|-------|----|----|----|
+| Jenkins | Any, but you have to run a Jenkins slave by yourself | 0$ (but no free support <br/>and you have to rent or buy slaves) | Flexible | - Maintaining Jenkins slaves,<br/> - no docs for iOS builds <br/> - hard to config | https://wiki.jenkins.io/display/JENKINS/Use+Jenkins |
+|[Circle CI](http://circleci.com)| Mac, Linux, [iOS, Android](https://circleci.com/blog/announcing-ios-and-android-support) (Building on Mac) | [40$/mo](http://circleci.com/pricing/#build-os-x)| yml config, CI/CD as Service | ? | https://circleci.com/docs/1.0/android/ https://circleci.com/docs/1.0/ios-builds-on-os-x | 
+| Nevercode | iOS \\ Android | [124$/mo + VAT](https://nevercode.io/pricing/) | ?? | ?? | [iOS](https://developer.nevercode.io/docs/building-ios-apps)<br/> [Android](https://developer.nevercode.io/docs/building-android-apps)|
+|Gitlab| [iOS](https://about.gitlab.com/2016/03/10/setting-up-gitlab-ci-for-ios-projects/)<br/> [Android](https://about.gitlab.com/2016/11/30/setting-up-gitlab-ci-for-android-projects/)| $0/m | | Have to switch GitHub for GitLab to host the code| |
+| BuddyBuild | | | | | |
+| Travis CI |
+
+## Rejects ##
+|Competitor|Reason to reject|
+|----------|----------------|
+| Any non-hosted CI/CD | Configuration complexity \\ Need to maintain nodes |
+| AppVeyor | Windows-only builds, no support for Android nor iOS |
+| Vexor | Android and iOS are not supported |
+| Semaphore | Android and iOS are not supported |
+
+
+Sources:
+* https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software
+* https://medium.com/xcblog/olympics-of-top-5-cloud-ios-continuous-integration-servers-fcaa6c79468d
