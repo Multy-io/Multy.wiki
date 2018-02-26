@@ -16,6 +16,7 @@ In order to do that in automated fashion, we need some kind of service that inte
   * Android
   * iOS
   * Desktop (LOW PRIORITY)
+* IMPORTANT: Android and iOS builds has to be run from same repo, preferably simultaneously.
 
 # Current load #
 as of today, for 4 months of active development, stats are
@@ -41,13 +42,13 @@ And in the list below, we'll mention only those candidates that are not listed o
 ## Additions to wiki list ##
 | Name     | URL | Type |
 |----------|-----|------|
-| Bitrize  | https://www.bitrise.io | ?? |
-| Codeship | https://codeship.com | ?? |
+| Bitrize  | https://www.bitrise.io | Hosted |
+| Codeship | https://codeship.com | Hosted |
 | Nevercode | https://nevercode.io/ | ?? |
 
 
 ## Rejects ##
-Before we even begin selecting candidates, let's widen the scope by rejecting groups of CI\CD that definitely do not fulfill our needs. As we strive to reduce complexity of maintaining CI\CD, it is worth to utilize the hosted solution, since that has the lowest time to set up and maintenance burden. Also that reduces the cost of ownership significantly. Hence we ditch all non-hosted solutions, from the remaining list of CI\CD, let's also exclude solutions that do not support Android and iOS builds\runs out of the box, since those are our target platforms.
+Before we even begin selecting candidates, let's narrow down the scope by rejecting groups of CI\CD that definitely do not fulfill our needs. As we strive to reduce complexity of maintaining CI\CD, it is worth to utilize the hosted solution, since that has the lowest time to set up and maintenance burden. Also that reduces the cost of ownership significantly. Hence we ditch all non-hosted solutions, from the remaining list of CI\CD, let's also exclude solutions that do not support Android and iOS builds\runs out of the box, since those are our target platforms.
  
 |Competitor|Reason to reject|
 |----------|----------------|
@@ -68,12 +69,17 @@ Even since we have rejected all non-hosted solutions, Jenkins is still in this l
 |Gitlab| [iOS](https://about.gitlab.com/2016/03/10/setting-up-gitlab-ci-for-ios-projects/)<br/> [Android](https://about.gitlab.com/2016/11/30/setting-up-gitlab-ci-for-android-projects/)| $0/m | | Have to switch GitHub for GitLab to host the code| |
 | BuddyBuild | iOS <br/> [Android](https://docs.buddybuild.com/quickstart/android/) | [$79/mo](https://www.buddybuild.com/pricing#starter) | | | https://docs.buddybuild.com |
 | Travis CI | [iOS](https://docs.travis-ci.com/user/languages/swift/) <br/> [Android](https://docs.travis-ci.com/user/languages/android/) | Free | yaml config |  - 30min limit per build <br/> - 1 concurrent job </br> | https://docs.travis-ci.com |
+| Bitrize  | iOS, Android | [50$/mo](https://www.bitrise.io/pricing) | | | http://devcenter.bitrise.io |
+| Codeship | Back-end only | [$49/mo](https://codeship.com/pricing/basic?hsCtaTracking=35b2d6a6-6c9c-49c0-b222-671b3a4e32d5%7Ce359ef0b-8218-48af-8100-dea7a6269a96) |  | No support for iOS and Android | |
 
 ### Docs ### 
 | Name | Doc quality | Stackoverflow Q&A | + Android | + iOS |
 |------|-------------|-------------------|-----------|-------|
 | TravisCI | good |  2815 | 154 | 64 |
-
+| BuddyBuild | good | 11 | 3 | 6 |
+| Bitrize | Ok | 35 | 12 | 12 |
+| Circle CI | ? | 610 | 67 | 16 |
+| Nevercode | ? | 0 | 0 | 0 |
 
 ### Sources ###
 * https://github.com/Appscrunch/Multy-android
