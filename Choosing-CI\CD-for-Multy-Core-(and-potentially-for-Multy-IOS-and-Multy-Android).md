@@ -67,7 +67,13 @@ Even since we have rejected all non-hosted solutions, Jenkins is still in this l
 | Nevercode | iOS \\ Android | [124$/mo + VAT](https://nevercode.io/pricing/) | ?? | ?? | [iOS](https://developer.nevercode.io/docs/building-ios-apps)<br/> [Android](https://developer.nevercode.io/docs/building-android-apps)|
 |Gitlab| [iOS](https://about.gitlab.com/2016/03/10/setting-up-gitlab-ci-for-ios-projects/)<br/> [Android](https://about.gitlab.com/2016/11/30/setting-up-gitlab-ci-for-android-projects/)| $0/m | | Have to switch GitHub for GitLab to host the code| |
 | BuddyBuild | iOS <br/> [Android](https://docs.buddybuild.com/quickstart/android/) | [$79/mo](https://www.buddybuild.com/pricing#starter) | | | https://docs.buddybuild.com |
-| Travis CI |
+| Travis CI | [iOS](https://docs.travis-ci.com/user/languages/swift/) <br/> [Android](https://docs.travis-ci.com/user/languages/android/) | Free | yaml config |  - 30min limit per build <br/> - 1 concurrent job </br> | https://docs.travis-ci.com |
+
+### Docs ### 
+| Name | Doc quality | Stackoverflow Q&A | + Android | + iOS |
+|------|-------------|-------------------|-----------|-------|
+| TravisCI | good |  2815 | 154 | 64 |
+
 
 ### Sources ###
 * https://github.com/Appscrunch/Multy-android
