@@ -9,7 +9,7 @@ In order to do that in automated fashion, we need some kind of service that inte
   * build should be triggered for
     * new PR (run on PR's branch)
     * PR update
-    * PR submit: run on merged target+PR *BEFORE* actually merging (ideally, won't allow to merge if there is an issue)
+    * PR submit: run on merged target+PR **BEFORE** actually merging (ideally, won't allow to merge if there is an issue)
     * PR merge (post-merge on target branch)
     * manually for specified repo/branch/revision (LOW priority)
 * CI can build and test core lib (native library + test app + runs test, both for Debug and Release versions) against :
