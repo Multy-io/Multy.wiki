@@ -1,4 +1,4 @@
-#Api calls from Multy to Golos node#
+ # RPC Multy to Golos node #
 
 * register // register new user
 ```
@@ -22,3 +22,14 @@ responce:
 -success (true/false)
 -error (code,value/nil)
 ```
+
+* newBlock // ws event when new block attached to Golos block chain
+```
+responce:
+-blockHeight //new block number
+-blockHash
+-blockTime //timestamp unix time 123351211
+-transactions //array of verbose transactions included in the new block
+```
+
+* new
