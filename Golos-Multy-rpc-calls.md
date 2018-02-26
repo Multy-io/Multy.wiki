@@ -37,7 +37,7 @@ responce:
 
 
 * newTransaction // ws event when new transaction appeared in some kind of MemPool (if such case exist)
-````
+```
 -transaction // verbose transaction
 ```
 
