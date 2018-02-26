@@ -4,13 +4,14 @@ In order to do that in automated fashion, we need some kind of service that inte
 
 # Current load #
 as of today, for 4 months of active development, stats are
+
 | Project | Commits | PRs |
 |---------|---------|-----|
 | Multy-Core | 98   | 50  |
 | Multy-iOS  | 363  | 24  |
 | Multy-Android | 138 | 142 |
 
-That is on average 150 commits and 54 PRs per month, assuming that there are 3 iterations of PRs on average and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR. That gives: `(54 * 3 * 2) + 54 = 378` builds monthly, with 2x confidence that is about 750 CI/CD runs per month.
+That is on average 150 commits and 54 PRs per month, assuming that there are 3 iterations of PRs on average and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR. That gives: `(54 * 3 * 2) + 54 = 378` builds monthly, with 2x confidence that is about **750 CI/CD** runs per month for all projects or `((50/4 * 3 * 2) + 50/4) * 2 = 230` CI/CD runs for Multy-Core alone.
 
 # Requirements # 
 Overview and find proper solution to meet criterion:
