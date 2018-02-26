@@ -16,7 +16,7 @@ In order to do that in automated fashion, we need some kind of service that inte
   * Android
   * iOS
   * Desktop (LOW PRIORITY)
-* IMPORTANT: Android and iOS builds has to be run from same repo, preferably simultaneously.
+* **IMPORTANT**: Android and iOS builds has to be run from same repo, preferably simultaneously.
 
 # Current load #
 as of today, for 4 months of active development, stats are
@@ -35,16 +35,16 @@ Or:
 
 `((50/4 * 3 * 2) + 50/4) * 2 = 233` CI/CD runs per month (58 per week) for Multy-Core alone.
 
-# CI/CD lists #
+# Selecting CI/CD #
 For the initial list of CI/CD solutions, we'd refer [wiki](https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software) and [google](https://www.google.by/search?rls=en&q=android+ios+continuous+integration). 
-And in the list below, we'll mention only those candidates that are not listed on wiki.
 
 ## Additions to wiki list ##
+In the list below, we'll mention only those candidates that are not listed on wiki.
 | Name     | URL | Type |
 |----------|-----|------|
 | Bitrize  | https://www.bitrise.io | Hosted |
 | Codeship | https://codeship.com | Hosted |
-| Nevercode | https://nevercode.io/ | ?? |
+| Nevercode | https://nevercode.io/ | Hosted |
 
 
 ## Rejects ##
