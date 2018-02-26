@@ -1,9 +1,8 @@
 # Preamble #
-In order to ensure best quality and compatibility, we need to build CoreLib for target platform, and unit test on target hardware (or emulate that as close as possible).
-In order to do that in automated fashion, we need some kind of service that integrates with GitHub and does that without human interaction. 
+In order to ensure best quality and compatibility, we need to build CoreLib for target platforms, and unit test on target hardware (or emulate that as close as possible).
+In order to do that in automated fashion, we need some kind of service that integrates with GitHub and does that without human interaction.
 
 # Requirements # 
-Overview and find proper solution to meet criterion:
 * CI is free or cheap (less than 50$/month), we are going to have around 5-10 PRs a week.
 * Integrates well with github (https://github.com/AppsCrunch/Multy-Core):
   * build-test errors can be seen in PR or added as an issue in github (if build is run on master)
@@ -13,10 +12,10 @@ Overview and find proper solution to meet criterion:
     * PR submit: run on merged target+PR *BEFORE* actually merging (ideally, won't allow to merge if there is an issue)
     * PR merge (post-merge on target branch)
     * manually for specified repo/branch/revision (LOW priority)
-* CI can build and test core lib as:
-  * native binary + native test app (and run tests)
-  * Android + test app (we need a wrapper app for that)
-  * iOS binary + test app (we need a wrapper app for that)
+* CI can build and test core lib (native library + test app + runs test, both for Debug and Release versions) against :
+  * Android
+  * iOS
+  * Desktop (LOW PRIORITY)
 
 # Current load #
 as of today, for 4 months of active development, stats are
@@ -54,7 +53,7 @@ Before we even begin selecting candidates, let's widen the scope by rejecting gr
 |[Circle CI](http://circleci.com)| Mac, Linux, [iOS, Android](https://circleci.com/blog/announcing-ios-and-android-support) (Building on Mac) | [40$/mo](http://circleci.com/pricing/#build-os-x)| yml config, CI/CD as Service | ? | https://circleci.com/docs/1.0/android/ https://circleci.com/docs/1.0/ios-builds-on-os-x | 
 | Nevercode | iOS \\ Android | [124$/mo + VAT](https://nevercode.io/pricing/) | ?? | ?? | [iOS](https://developer.nevercode.io/docs/building-ios-apps)<br/> [Android](https://developer.nevercode.io/docs/building-android-apps)|
 |Gitlab| [iOS](https://about.gitlab.com/2016/03/10/setting-up-gitlab-ci-for-ios-projects/)<br/> [Android](https://about.gitlab.com/2016/11/30/setting-up-gitlab-ci-for-android-projects/)| $0/m | | Have to switch GitHub for GitLab to host the code| |
-| BuddyBuild | | | | | |
+| BuddyBuild | iOS <br/> [Android](https://docs.buddybuild.com/quickstart/android/) | [$79/mo](https://www.buddybuild.com/pricing#starter) | | | https://docs.buddybuild.com |
 | Travis CI |
 
 ### Sources ###
