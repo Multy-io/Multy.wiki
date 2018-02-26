@@ -34,6 +34,18 @@ Or:
 
 `((50/4 * 3 * 2) + 50/4) * 2 = 233` CI/CD runs per month (58 per week) for Multy-Core alone.
 
+# CI/CD lists #
+For the initial list of CI/CD solutions, we'd refer [wiki](https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software) and [google](https://www.google.by/search?rls=en&q=android+ios+continuous+integration). 
+And in the list below, we'll mention only those candidates that are not listed on wiki.
+
+## Additions to wiki list ##
+| Name     | URL | Type |
+|----------|-----|------|
+| Bitrize  | https://www.bitrise.io | ?? |
+| Codeship | https://codeship.com | ?? |
+| Nevercode | https://nevercode.io/ | ?? |
+
+
 ## Rejects ##
 Before we even begin selecting candidates, let's widen the scope by rejecting groups of CI\CD that definitely do not fulfill our needs. As we strive to reduce complexity of maintaining CI\CD, it is worth to utilize the hosted solution, since that has the lowest time to set up and maintenance burden. Also that reduces the cost of ownership significantly. Hence we ditch all non-hosted solutions, from the remaining list of CI\CD, let's also exclude solutions that do not support Android and iOS builds\runs out of the box, since those are our target platforms.
  
@@ -46,6 +58,7 @@ Before we even begin selecting candidates, let's widen the scope by rejecting gr
 
 
 ## Candidates shortlist ##
+Even since we have rejected all non-hosted solutions, Jenkins is still in this list due to it's enormous popularity, also it provides a point of reference for other solutions.
 
 |Name|Supported OSes|Pricing|Pros|Cons|Docs|
 |----|--------------|-------|----|----|----|
@@ -61,4 +74,6 @@ Before we even begin selecting candidates, let's widen the scope by rejecting gr
 * https://github.com/Appscrunch/Multy-iOS
 * https://github.com/Appscrunch/Multy-Core
 * https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software
+* https://gist.github.com/rmoriz/5296881
+* https://fastlane.tools
 * https://medium.com/xcblog/olympics-of-top-5-cloud-ios-continuous-integration-servers-fcaa6c79468d
