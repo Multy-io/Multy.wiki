@@ -35,6 +35,16 @@ Or:
 
 `((50/4 * 3 * 2) + 50/4) * 2 = 233` CI/CD runs per month (58 per week) for Multy-Core alone.
 
+## Rejects ##
+Before we even begin selecting candidates, let's widen the scope by rejecting groups of CI\CD that definitely do not fulfill our needs. As we strive to reduce complexity of maintaining CI\CD, it is worth to utilize the hosted solution, since that has the lowest time to set up and maintenance burden. Also that reduces the cost of ownership significantly. Hence we ditch all non-hosted solutions, from the remaining list of CI\CD, let's also exclude solutions that do not support Android and iOS builds\runs out of the box, since those are our target platforms.
+ 
+|Competitor|Reason to reject|
+|----------|----------------|
+| Any non-hosted CI/CD | Configuration complexity \\ Need to maintain nodes |
+| AppVeyor | Windows-only builds, no support for Android nor iOS |
+| Vexor | Android and iOS are not supported (or no support declared in docs) |
+| Semaphore | Android and iOS are not supported (or no support declared in docs) |
+
 
 ## Candidates shortlist ##
 
@@ -46,15 +56,6 @@ Or:
 |Gitlab| [iOS](https://about.gitlab.com/2016/03/10/setting-up-gitlab-ci-for-ios-projects/)<br/> [Android](https://about.gitlab.com/2016/11/30/setting-up-gitlab-ci-for-android-projects/)| $0/m | | Have to switch GitHub for GitLab to host the code| |
 | BuddyBuild | | | | | |
 | Travis CI |
-
-## Rejects ##
-|Competitor|Reason to reject|
-|----------|----------------|
-| Any non-hosted CI/CD | Configuration complexity \\ Need to maintain nodes |
-| AppVeyor | Windows-only builds, no support for Android nor iOS |
-| Vexor | Android and iOS are not supported |
-| Semaphore | Android and iOS are not supported |
-
 
 ### Sources ###
 * https://github.com/Appscrunch/Multy-android
