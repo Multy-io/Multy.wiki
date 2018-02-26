@@ -57,6 +57,7 @@ Before we even begin selecting candidates, let's narrow down the scope by reject
 | AppVeyor | Windows-only builds, no support for Android nor iOS |
 | Vexor | Android and iOS are not supported (or no support declared in docs) |
 | Semaphore | Android and iOS are not supported (or no support declared in docs) |
+| Codeship | No support for iOS and Android |
 
 
 ## Candidates shortlist ##
@@ -71,7 +72,6 @@ Even since we have rejected all non-hosted solutions, Jenkins is still in this l
 | BuddyBuild | iOS <br/> [Android](https://docs.buddybuild.com/quickstart/android/) | [$79/mo](https://www.buddybuild.com/pricing#starter) | | | https://docs.buddybuild.com |
 | Travis CI | [iOS](https://docs.travis-ci.com/user/languages/swift/) <br/> [Android](https://docs.travis-ci.com/user/languages/android/) | Free | yaml config |  - 30min limit per build <br/> - 1 concurrent job </br> | https://docs.travis-ci.com |
 | Bitrize  | iOS, Android | [50$/mo](https://www.bitrise.io/pricing) | | | http://devcenter.bitrise.io |
-| Codeship | Back-end only | [$49/mo](https://codeship.com/pricing/basic?hsCtaTracking=35b2d6a6-6c9c-49c0-b222-671b3a4e32d5%7Ce359ef0b-8218-48af-8100-dea7a6269a96) |  | No support for iOS and Android | |
 
 ### Docs ### 
 | Name | Doc quality | Stackoverflow Q&A | + Android | + iOS |
