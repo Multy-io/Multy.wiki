@@ -60,3 +60,14 @@ in params:
 - receiver // object that contain all information about receiver
 - rawTransaction //signed and serialized transaction to send
 ```
+
+* trackAddresses // call from Multy to notify service to track addresses 
+```
+in params:
+- addresses // array(slice) of addresses that service should track
+out params:
+- ok/error 
+```
+
+* balanceChanged // call from service to Multy to notify our user's balance was changed
+
