@@ -28,7 +28,7 @@ as of today, for 4 months of active development, stats are
 | Multy-Android | 138 | 142 | 34.5 | 8.625 |
 | Total | 599 | 314 | 78.5 | 19.625 |
 
-Assuming that PRs on average takes 3 iterations and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR, we estimate 7 builds per PR. That gives:
+Assuming that PR on average takes 3 iterations and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR, we estimate 7 builds per PR. That gives:
 
 | Project | CI/CD builds per week | CI/CD builds per month |
 |---------|---------------------|----------------------|
