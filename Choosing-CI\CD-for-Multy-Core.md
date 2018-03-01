@@ -21,19 +21,21 @@ In order to do that in automated fashion, we need some kind of service that inte
 # Current load #
 as of today, for 4 months of active development, stats are
 
-| Project | Commits | PRs |
-|---------|---------|-----|
-| Multy-Core | 98   | 50  |
-| Multy-iOS  | 363  | 24  |
-| Multy-Android | 138 | 142 |
+| Project | Commits | PRs | avg. PRs per month | avg. PRs per week |
+|---------|---------|-----|--------------------|-------------------|
+| Multy-Core | 98   | 50  | 12.5 | 3.125 | 
+| Multy-iOS  | 363  | 24  | 6 | 1.5 |
+| Multy-Android | 138 | 142 | 34.5 | 8.625 |
+| Total | 599 | 314 | 78.5 | 19.625 |
 
-That is on average 150 commits and 54 PRs per month, assuming that there are 3 iterations of PRs on average and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR. That gives:
+Assuming that PRs on average takes 3 iterations and 2 builds per PR (feature branch + merged to master) + 1 build of merged PR, we estimate 7 builds per PR. That gives:
 
-`(54 * 3 * 2) + 54 = 378` builds monthly, with 2x confidence that is about **750 CI/CD** runs per month for all projects.
-
-Or:
-
-`((50/4 * 3 * 2) + 50/4) * 2 = 233` CI/CD runs per month (58 per week) for Multy-Core alone.
+| Project | CI/CD builds per week | CI/CD builds per month |
+|---------|---------------------|----------------------|
+| Multy-Core | 21.875 | 87.5 |
+| Multy-iOS | 10.5 | 42 |
+| Multy-Android | 60.375 | 242.2 |
+| Total | 92.75 | 371.2 |
 
 # Selecting CI/CD #
 For the initial list of CI/CD solutions, we'd refer [wiki](https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software) and [google](https://www.google.by/search?rls=en&q=android+ios+continuous+integration). 
