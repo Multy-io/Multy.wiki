@@ -8,10 +8,10 @@ Welcome to the Multy wiki!
 * How we protect user secrets on mobile devices [RU](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage)/[EN](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage-(ENG))
 
 ## Android ##
+
 * [Code style](https://github.com/Appscrunch/Multy/wiki/Android-Technical-Descriptions-(Android-code-style-and-naming) )
 * [How we generate master key](https://github.com/Appscrunch/Multy/wiki/Android-Master-Key-Generation)
-* [Selecting a database we store mastery in](https://github.com/Appscrunch/Multy/wiki/Database-Research-(Android) )
-
+* [Selecting a database we store mastery in](https://github.com/Appscrunch/Multy/wiki/Database-Research-(Android)
 * [Collection of other stuff and links](https://github.com/Appscrunch/Multy/wiki/Android-useful-links-and-info)
 
 ## iOS ##
