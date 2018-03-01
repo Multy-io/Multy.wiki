@@ -82,6 +82,9 @@ Even since we have rejected all non-hosted solutions, Jenkins is still in this l
 | Circle CI | ? | 610 | 67 | 16 |
 | Nevercode | ? | 0 | 0 | 0 |
 
+# Conclusion #
+We've chosen TravisCI due to its price (essentially it is free), ability to run builds on several OSes and simultaneously (see matrix and [multi-os](https://docs.travis-ci.com/user/multi-os/)) and great support from community. 
+
 ### Sources ###
 * https://github.com/Appscrunch/Multy-android
 * https://github.com/Appscrunch/Multy-iOS
