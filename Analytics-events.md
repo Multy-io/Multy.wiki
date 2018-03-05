@@ -206,3 +206,7 @@
 | | | |
 | | Event Push Received $PUSH_ID | Fire when user receive push |
 | | Event Open App By Push $PUSH_ID | Fire when user open the app from the push |
+| | | |
+| | | |
+| Donations Events |
+| Main Screen |
