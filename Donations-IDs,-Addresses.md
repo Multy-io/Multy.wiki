@@ -38,4 +38,14 @@ XXXX - number
 |Donation for adding Import wallet function|0300||
 |Donation for adding Exchange function|0301||
 |Donation for adding Wireless Scan function|0302||
+|Donation for adding Exchange Binance|0400||
+|Donation for adding Exchange OKEx|0401||
+|Donation for adding Exchange Huobi|0402||
+|Donation for adding Exchange Upbit |0403||
+|Donation for adding Exchange Bitfinex |0404||
+|Donation for adding Exchange Bittrex |0405||
+|Donation for adding Exchange Bithumb |0406||
+|Donation for adding Exchange GDAX|0407||
+|Donation for adding Exchange Kraken|0408||
+|Donation for adding Exchange HitBTC|0409||
 
