@@ -53,34 +53,34 @@ XXXX - number
 | |
 | |
 |IOS|
-|Donation with transaction |20000||
-|Donation for adding bitcoin lighting|20100||
-|Donation for adding ethereum|20101||
-|Donation for adding golos |20102||
-|Donation for adding steemit|20103||
-|Donation for adding bitshares |20104||
-|Donation for adding bitcoin cash|20105||
-|Donation for adding litecoin|20106||
-|Donation for adding dash|20107||
-|Donation for adding ethereum classic|20108||
-|Donation for adding erc20 tokens |20109||
-|Donation for adding EUR |20110||
-|Donation for adding ETH as estimation currency |20111||
-|Donation for adding Activity screen|20200||
-|Donation for adding Contacts screen |20201||
-|Donation for adding Portfolio|20202||
-|Donation for adding Charts |20203||
-|Donation for adding Import wallet function|20300||
-|Donation for adding Exchange function|20301||
-|Donation for adding Wireless Scan function|20302||
-|Donation for adding Exchange Binance|20400||
-|Donation for adding Exchange OKEx|20401||
-|Donation for adding Exchange Huobi|20402||
-|Donation for adding Exchange Upbit |20403||
-|Donation for adding Exchange Bitfinex |20404||
-|Donation for adding Exchange Bittrex |20405||
-|Donation for adding Exchange Bithumb |20406||
-|Donation for adding Exchange GDAX|20407||
-|Donation for adding Exchange Kraken|20408||
-|Donation for adding Exchange HitBTC|20409||
+|Donation with transaction |20000|1GQsE1gBf3bjVACVve5R3aFgxiTAVgZReU|
+|Donation for adding bitcoin lighting|20100|1PwXHW2tKKBu6VfdmTmaFVbfpkHphVHVNu|
+|Donation for adding ethereum|20101|12iWkYPbwVXovtMUxhbXU6NBm4FcLV2Pbc|
+|Donation for adding golos |20102|1A5USPtadqSzZ7gydT8MzP6SxvdjBkRPzk|
+|Donation for adding steemit|20103|125RMxikYSVZLM9b3fjN1PYQtav62yFd4H|
+|Donation for adding bitshares |20104|1PYCkHG3f5s8iMuHVDerRZZhuZUPuYf1jC|
+|Donation for adding bitcoin cash|20105|1MwoexrY3TBej3JsGhudCEQ97mn8WKen7o|
+|Donation for adding litecoin|20106|1B2jT1bwzUP7pHfXNVFVGGZxsTidbo6kdT|
+|Donation for adding dash|20107|15PEDxaAUzoMKpbSeHHF5HWHcyN4wsptKs|
+|Donation for adding ethereum classic|20108|1BgRcp6tb6YUCsSNVDFvzZNU7pZmiuiqL9|
+|Donation for adding erc20 tokens |20109|1FZ9eeWwcHcioJnixdr6Q7SroUcaCQVAN8|
+|Donation for adding EUR |20110|1RSrQTwobtrYweK5r6Pkvy4BFgL1Mz7c8|
+|Donation for adding ETH as estimation currency |20111|1FnYG1V8Nh2E3vjdSnXgbadzMDa1JKLHx5|
+|Donation for adding Activity screen|20200|1AuZJdi1BU5BUFzEAd5SLbEYCaRvrsUZc6|
+|Donation for adding Contacts screen |20201|13ixZSo48m3vvGvw594ePRpRsBetDuWvAi|
+|Donation for adding Portfolio|20202|13pBbAVozYJmdzTbKx66YMyx9Q8pLaxDFS|
+|Donation for adding Charts |20203|1EmG7HV1d9fqnXC9d2omN1zXrcSnNDjS4z|
+|Donation for adding Import wallet function|20300|18n2RGk6JMH4hrGBaJmwoVVKqr2ZfdMJcK|
+|Donation for adding Exchange function|20301|19i9o6HJkr7bRepnJc7eNPEPAv7KR9xaSb|
+|Donation for adding Wireless Scan function|20302|15t1LfPrZnv6cVtgPEJS8vr1sG1Sum5UQt|
+|Donation for adding Exchange Binance|20400|1FjtcprdPSo2BVyUtPKqYmVKFH7aPNmMEE|
+|Donation for adding Exchange OKEx|20401|17Xkm8wxGoz8pWqWHC88qLXdFfB2qBuYJR|
+|Donation for adding Exchange Huobi|20402|1338kXwBoUMEQk6PZa9ThCbxjDE3DFKr5V|
+|Donation for adding Exchange Upbit |20403|12Nz3sAUzX6RUddcCujyoY9HtNz7GijMR9|
+|Donation for adding Exchange Bitfinex |20404|14WP9s82WBRZSf9bXy9Q9wenhcfFfPDjWr|
+|Donation for adding Exchange Bittrex |20405|1BqmhJacEYvtpWBpq5HYeDTTETbKDL9ocx|
+|Donation for adding Exchange Bithumb |20406|1B5FFAqtKPy9TyyFZwGQWAt6wmvGQ3qMNA|
+|Donation for adding Exchange GDAX|20407|1wxFYCSsxWHt82hByKfDsu7QH3KHwxqJX|
+|Donation for adding Exchange Kraken|20408|1KL6BneRs16Rt2V3iYwip2MgvS8UfCV8z5|
+|Donation for adding Exchange HitBTC|20409|1KbRaapwNnTJMZcpbTQfb7xJnymKFJDyC1|
 
