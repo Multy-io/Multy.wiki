@@ -49,6 +49,9 @@ XXXX - number
 |Donation for adding Exchange GDAX|10407|15oBGfmAUeUAhYrKpZuax5wXaFM5f5ziET|
 |Donation for adding Exchange Kraken|10408|1AqYfNpPP3QysShKkYWEFMJQ8oMhi5p7J2|
 |Donation for adding Exchange HitBTC|10409|1Eqse35Q9E3a8e8meibBFUTp426ymTuusR|
+| | 
+| |
+| |
 |IOS|
 |Donation with transaction |20000||
 |Donation for adding bitcoin lighting|20100||
