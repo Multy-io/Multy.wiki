@@ -209,4 +209,12 @@
 | | | |
 | | | |
 | Donations Events |
-| Main Screen |
+| Donation Alert |
+|  | Screen_Donation_Alert_$FEATURE_ID | Screen launched, where feature id - id from feature list |
+|  | Button_Close_$FEATURE_ID-Donation_Alert_SC | Alert closed or canceled |
+|  | Button_Donate_$FEATURE_ID-Donation_Alert_SC | Button 'Donate' tapped |
+| Send Donation Screen |
+|  | Screen_Send_Donation_$FEATURE_ID | Screen launched, where feature id - id from feature list |
+|  | Button_Send_Donate_$FEATURE_ID-Send_Donation_SC | Button 'Send' tapped |
+| Donation Success Screen |
+|  | Screen_Donation_Success_$FEATURE_ID | Screen launched, where feature id - id from feature list |
