@@ -1,1 +1,3 @@
-# Delegate Post #
+# Пост Делегата #
+
+Привет, друзья! Я - Вадим Маковский, CEO [Multy|http://multy.io]
