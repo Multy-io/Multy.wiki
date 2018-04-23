@@ -38,8 +38,8 @@ XXXX - number
 |Donation for adding Charts |10203|1Gjk2tkBi42o9TAen9VEWWNoDkYf5L9qgC|[0](https://bitaps.com/1Gjk2tkBi42o9TAen9VEWWNoDkYf5L9qgC)|
 |Donation for adding Import wallet function|10300|1PXWUeabhszE71ND4fTFA6s4CqihKf4QVd|[0.0000422](https://bitaps.com/1PXWUeabhszE71ND4fTFA6s4CqihKf4QVd)|
 |Donation for adding Exchange function|10301|17Tnp8H6m3mqWExQD3gAX9HSYwvuMSLoWG|[0.0005202](https://bitaps.com/17Tnp8H6m3mqWExQD3gAX9HSYwvuMSLoWG)
-|Donation for adding Wireless Scan function|10302|1PzdBkuL9RjnLhSgAh4So5ZkpSjti6jjs9|
-|Donation for adding Exchange Binance|10400|16Ys7ARTJNaw1DqikX5ufjJbo7kdG3jUXj|[0](https://bitaps.com/1PzdBkuL9RjnLhSgAh4So5ZkpSjti6jjs9)|
+|Donation for adding Wireless Scan function|10302|1PzdBkuL9RjnLhSgAh4So5ZkpSjti6jjs9|[0](https://bitaps.com/1PzdBkuL9RjnLhSgAh4So5ZkpSjti6jjs9)|
+|Donation for adding Exchange Binance|10400|16Ys7ARTJNaw1DqikX5ufjJbo7kdG3jUXj|[0](https://bitaps.com/16Ys7ARTJNaw1DqikX5ufjJbo7kdG3jUXj)|
 |Donation for adding Exchange OKEx|10401|16qEnyvofjqnRupPd8kARzsNbavauVHoSj|[0](https://bitaps.com/16qEnyvofjqnRupPd8kARzsNbavauVHoSj)|
 |Donation for adding Exchange Huobi|10402|198RLNrbvomzEe54T5zvfqibpM8BWMJqvh|[0](https://bitaps.com/198RLNrbvomzEe54T5zvfqibpM8BWMJqvh)|
 |Donation for adding Exchange Upbit |10403|1D3nrQ1PoBjpCAvGqzBEQguYDTeuYi53yu|[0](https://bitaps.com/1D3nrQ1PoBjpCAvGqzBEQguYDTeuYi53yu)|
