@@ -16,39 +16,39 @@ OS Codes:
 Features Codes:
 XXXX - number
 
-| Feature name | Feature Code | Donation Address |
-|----|--|----|
+| Feature name | Feature Code | Donation Address | Balance Link |
+|----|--|----|--|
 |Android|
-|Donation with transaction |10000|1FPv9f8EGRDNod7mSvJnUFonUioA3Pw5ng|
-|Donation for adding bitcoin lighting|10100|1EyoGcD8sWzHikPPiJmzGiHyUyTHZzHtGU|
-|Donation for adding ethereum|10101|1Eo3U9PVSr3XyFhaH5sm1hWNpMmk1bCKQR|
-|Donation for adding golos |10102|1LtLD3W2uqABssS1SZxeYi75xvpZpYFZ1B|
-|Donation for adding steemit|10103|14REwuBJQTTEF8PNCF2vmKtanoK7u1NbHr|
-|Donation for adding bitshares |10104|1DVmNPZgSUmdsBd5cmYUMgvmFH7rmDzyRY|
-|Donation for adding bitcoin cash|10105|17wvEWAqnY5qmitVzTR9DiV8jPz3GK8GD1|
-|Donation for adding litecoin|10106|12bfndjvvj6FeXPN29Q16zvFxYZRR9zxQ4|
-|Donation for adding dash|10107|1Fp9JeCdcrz9ankvbktXiiQNtb55ZcBN3t|
-|Donation for adding ethereum classic|10108|1MtBFKke5JUJHYhxEt1NLzNtyiJTPvM5oX|
-|Donation for adding erc20 tokens |10109|18LUgSbx5ugbAUCJoHwoymtMgvwjh6qr9Y|
-|Donation for adding EUR |10110|1Ctw3VrQUvSiSRQrrRMpaAEuoBiwZP6HnU|
-|Donation for adding ETH as estimation currency |10111|14BaepJbbLb6Dwe2Xk8A2QTmon3txgcbZf|
-|Donation for adding Activity screen|10200|1NsjWawSRS7vgTjkYgRDMfsmSkjbmbDsrg|
-|Donation for adding Contacts screen |10201|1ChaYAgqzBMiwFKHk52CJf7TKxHGKcScDy|
-|Donation for adding Portfolio|10202|1KqPGUb8eT2uP1UAwRvNuk2b4UgxXa3Sc9|
-|Donation for adding Charts |10203|1Gjk2tkBi42o9TAen9VEWWNoDkYf5L9qgC|
-|Donation for adding Import wallet function|10300|1PXWUeabhszE71ND4fTFA6s4CqihKf4QVd|
-|Donation for adding Exchange function|10301|17Tnp8H6m3mqWExQD3gAX9HSYwvuMSLoWG|
+|Donation with transaction |10000|1FPv9f8EGRDNod7mSvJnUFonUioA3Pw5ng|[0](https://bitaps.com/1FPv9f8EGRDNod7mSvJnUFonUioA3Pw5ng)|
+|Donation for adding bitcoin lighting|10100|1EyoGcD8sWzHikPPiJmzGiHyUyTHZzHtGU|[0](https://bitaps.com/1EyoGcD8sWzHikPPiJmzGiHyUyTHZzHtGU)|
+|Donation for adding ethereum|10101|1Eo3U9PVSr3XyFhaH5sm1hWNpMmk1bCKQR|[0](https://bitaps.com/1Eo3U9PVSr3XyFhaH5sm1hWNpMmk1bCKQR)|
+|Donation for adding golos |10102|1LtLD3W2uqABssS1SZxeYi75xvpZpYFZ1B|[0](https://bitaps.com/1LtLD3W2uqABssS1SZxeYi75xvpZpYFZ1B)|
+|Donation for adding steemit|10103|14REwuBJQTTEF8PNCF2vmKtanoK7u1NbHr|[0](https://bitaps.com/14REwuBJQTTEF8PNCF2vmKtanoK7u1NbHr)|
+|Donation for adding bitshares |10104|1DVmNPZgSUmdsBd5cmYUMgvmFH7rmDzyRY|[0](https://bitaps.com/1DVmNPZgSUmdsBd5cmYUMgvmFH7rmDzyRY)|
+|Donation for adding bitcoin cash|10105|17wvEWAqnY5qmitVzTR9DiV8jPz3GK8GD1|[0](https://bitaps.com/17wvEWAqnY5qmitVzTR9DiV8jPz3GK8GD1)|
+|Donation for adding litecoin|10106|12bfndjvvj6FeXPN29Q16zvFxYZRR9zxQ4|[0](https://bitaps.com/12bfndjvvj6FeXPN29Q16zvFxYZRR9zxQ4)|
+|Donation for adding dash|10107|1Fp9JeCdcrz9ankvbktXiiQNtb55ZcBN3t|[0](https://bitaps.com/1Fp9JeCdcrz9ankvbktXiiQNtb55ZcBN3t)|
+|Donation for adding ethereum classic|10108|1MtBFKke5JUJHYhxEt1NLzNtyiJTPvM5oX|[0](https://bitaps.com/1MtBFKke5JUJHYhxEt1NLzNtyiJTPvM5oX)|
+|Donation for adding erc20 tokens |10109|18LUgSbx5ugbAUCJoHwoymtMgvwjh6qr9Y|[0](https://bitaps.com/18LUgSbx5ugbAUCJoHwoymtMgvwjh6qr9Y)|
+|Donation for adding EUR |10110|1Ctw3VrQUvSiSRQrrRMpaAEuoBiwZP6HnU|[0](https://bitaps.com/1Ctw3VrQUvSiSRQrrRMpaAEuoBiwZP6HnU)|
+|Donation for adding ETH as estimation currency |10111|14BaepJbbLb6Dwe2Xk8A2QTmon3txgcbZf|[0](https://bitaps.com/14BaepJbbLb6Dwe2Xk8A2QTmon3txgcbZf)|
+|Donation for adding Activity screen|10200|1NsjWawSRS7vgTjkYgRDMfsmSkjbmbDsrg|[0](https://bitaps.com/1NsjWawSRS7vgTjkYgRDMfsmSkjbmbDsrg)
+|Donation for adding Contacts screen |10201|1ChaYAgqzBMiwFKHk52CJf7TKxHGKcScDy|[0](https://bitaps.com/1ChaYAgqzBMiwFKHk52CJf7TKxHGKcScDy)|
+|Donation for adding Portfolio|10202|1KqPGUb8eT2uP1UAwRvNuk2b4UgxXa3Sc9|[0](https://bitaps.com/1KqPGUb8eT2uP1UAwRvNuk2b4UgxXa3Sc9)|
+|Donation for adding Charts |10203|1Gjk2tkBi42o9TAen9VEWWNoDkYf5L9qgC|[0](https://bitaps.com/1Gjk2tkBi42o9TAen9VEWWNoDkYf5L9qgC)|
+|Donation for adding Import wallet function|10300|1PXWUeabhszE71ND4fTFA6s4CqihKf4QVd|[0.0000422](https://bitaps.com/1PXWUeabhszE71ND4fTFA6s4CqihKf4QVd)|
+|Donation for adding Exchange function|10301|17Tnp8H6m3mqWExQD3gAX9HSYwvuMSLoWG|[0.0005202](https://bitaps.com/17Tnp8H6m3mqWExQD3gAX9HSYwvuMSLoWG)
 |Donation for adding Wireless Scan function|10302|1PzdBkuL9RjnLhSgAh4So5ZkpSjti6jjs9|
-|Donation for adding Exchange Binance|10400|16Ys7ARTJNaw1DqikX5ufjJbo7kdG3jUXj|
-|Donation for adding Exchange OKEx|10401|16qEnyvofjqnRupPd8kARzsNbavauVHoSj|
-|Donation for adding Exchange Huobi|10402|198RLNrbvomzEe54T5zvfqibpM8BWMJqvh|
-|Donation for adding Exchange Upbit |10403|1D3nrQ1PoBjpCAvGqzBEQguYDTeuYi53yu|
-|Donation for adding Exchange Bitfinex |10404|19ui7qnsfk8x64b6sArBUs7Zag4fwdBZjR|
-|Donation for adding Exchange Bittrex |10405|1MgNGDvasvnoyHLMLE5fivNKEzkNB7mxBp|
-|Donation for adding Exchange Bithumb |10406|15oBGfmAUeUAhYrKpZuax5wXaFM5f5ziET|
-|Donation for adding Exchange GDAX|10407|1AqYfNpPP3QysShKkYWEFMJQ8oMhi5p7J2|
-|Donation for adding Exchange Kraken|10408|1Eqse35Q9E3a8e8meibBFUTp426ymTuusR|
-|Donation for adding Exchange HitBTC|10409|164DrBqBmw4Xsj2Cbs2AQWiGGBoKDCvQF4|
+|Donation for adding Exchange Binance|10400|16Ys7ARTJNaw1DqikX5ufjJbo7kdG3jUXj|[0](https://bitaps.com/1PzdBkuL9RjnLhSgAh4So5ZkpSjti6jjs9)|
+|Donation for adding Exchange OKEx|10401|16qEnyvofjqnRupPd8kARzsNbavauVHoSj|[0](https://bitaps.com/16qEnyvofjqnRupPd8kARzsNbavauVHoSj)|
+|Donation for adding Exchange Huobi|10402|198RLNrbvomzEe54T5zvfqibpM8BWMJqvh|[0](https://bitaps.com/198RLNrbvomzEe54T5zvfqibpM8BWMJqvh)|
+|Donation for adding Exchange Upbit |10403|1D3nrQ1PoBjpCAvGqzBEQguYDTeuYi53yu|[0](https://bitaps.com/1D3nrQ1PoBjpCAvGqzBEQguYDTeuYi53yu)|
+|Donation for adding Exchange Bitfinex |10404|19ui7qnsfk8x64b6sArBUs7Zag4fwdBZjR|[0](https://bitaps.com/19ui7qnsfk8x64b6sArBUs7Zag4fwdBZjR)|
+|Donation for adding Exchange Bittrex |10405|1MgNGDvasvnoyHLMLE5fivNKEzkNB7mxBp|[0](https://bitaps.com/1MgNGDvasvnoyHLMLE5fivNKEzkNB7mxBp)|
+|Donation for adding Exchange Bithumb |10406|15oBGfmAUeUAhYrKpZuax5wXaFM5f5ziET|[0](https://bitaps.com/15oBGfmAUeUAhYrKpZuax5wXaFM5f5ziET)|
+|Donation for adding Exchange GDAX|10407|1AqYfNpPP3QysShKkYWEFMJQ8oMhi5p7J2|[0](https://bitaps.com/1AqYfNpPP3QysShKkYWEFMJQ8oMhi5p7J2)|
+|Donation for adding Exchange Kraken|10408|1Eqse35Q9E3a8e8meibBFUTp426ymTuusR|[0](https://bitaps.com/1Eqse35Q9E3a8e8meibBFUTp426ymTuusR)|
+|Donation for adding Exchange HitBTC|10409|164DrBqBmw4Xsj2Cbs2AQWiGGBoKDCvQF4|[0](https://bitaps.com/164DrBqBmw4Xsj2Cbs2AQWiGGBoKDCvQF4)|
 | | 
 | |
 | |
