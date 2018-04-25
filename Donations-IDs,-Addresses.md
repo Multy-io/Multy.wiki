@@ -53,7 +53,7 @@ XXXX - number
 | |
 | |
 |IOS|
-|Donation with transaction |20000|1GQsE1gBf3bjVACVve5R3aFgxiTAVgZReU|[0](https://bitaps.com/1GQsE1gBf3bjVACVve5R3aFgxiTAVgZReU)|
+|Donation with transaction |20000|1GQsE1gBf3bjVACVve5R3aFgxiTAVgZReU|[0.0003](https://bitaps.com/1GQsE1gBf3bjVACVve5R3aFgxiTAVgZReU)|
 |Donation for adding bitcoin lighting|20100|1PwXHW2tKKBu6VfdmTmaFVbfpkHphVHVNu|[0](https://bitaps.com/1PwXHW2tKKBu6VfdmTmaFVbfpkHphVHVNu)|
 |Donation for adding ethereum|20101|12iWkYPbwVXovtMUxhbXU6NBm4FcLV2Pbc|[0](https://bitaps.com/12iWkYPbwVXovtMUxhbXU6NBm4FcLV2Pbc)|
 |Donation for adding golos |20102|1A5USPtadqSzZ7gydT8MzP6SxvdjBkRPzk|[0](https://bitaps.com/1A5USPtadqSzZ7gydT8MzP6SxvdjBkRPzk)|
@@ -67,8 +67,8 @@ XXXX - number
 |Donation for adding EUR |20110|1RSrQTwobtrYweK5r6Pkvy4BFgL1Mz7c8|[0](https://bitaps.com/1RSrQTwobtrYweK5r6Pkvy4BFgL1Mz7c8)|
 |Donation for adding ETH as estimation currency |20111|1FnYG1V8Nh2E3vjdSnXgbadzMDa1JKLHx5|[0](https://bitaps.com/1FnYG1V8Nh2E3vjdSnXgbadzMDa1JKLHx5)|
 |Donation for adding Activity screen|20200|1AuZJdi1BU5BUFzEAd5SLbEYCaRvrsUZc6|[0](https://bitaps.com/1AuZJdi1BU5BUFzEAd5SLbEYCaRvrsUZc6)|
-|Donation for adding Contacts screen |20201|13ixZSo48m3vvGvw594ePRpRsBetDuWvAi|[0.00002702](https://bitaps.com/13ixZSo48m3vvGvw594ePRpRsBetDuWvAi)|
-|Donation for adding Portfolio|20202|13pBbAVozYJmdzTbKx66YMyx9Q8pLaxDFS|[0.00007](https://bitaps.com/13pBbAVozYJmdzTbKx66YMyx9Q8pLaxDFS)|
+|Donation for adding Contacts screen |20201|13ixZSo48m3vvGvw594ePRpRsBetDuWvAi|[0.00009093](https://bitaps.com/13ixZSo48m3vvGvw594ePRpRsBetDuWvAi)|
+|Donation for adding Portfolio|20202|13pBbAVozYJmdzTbKx66YMyx9Q8pLaxDFS|[0.00014123](https://bitaps.com/13pBbAVozYJmdzTbKx66YMyx9Q8pLaxDFS)|
 |Donation for adding Charts |20203|1EmG7HV1d9fqnXC9d2omN1zXrcSnNDjS4z|[0](https://bitaps.com/1EmG7HV1d9fqnXC9d2omN1zXrcSnNDjS4z)|
 |Donation for adding Import wallet function|20300|18n2RGk6JMH4hrGBaJmwoVVKqr2ZfdMJcK|[0.0006533](https://bitaps.com/18n2RGk6JMH4hrGBaJmwoVVKqr2ZfdMJcK)|
 |Donation for adding Exchange function|20301|19i9o6HJkr7bRepnJc7eNPEPAv7KR9xaSb|[0.0005548](https://bitaps.com/19i9o6HJkr7bRepnJc7eNPEPAv7KR9xaSb)|
@@ -80,7 +80,7 @@ XXXX - number
 |Donation for adding Exchange Bitfinex |20404|14WP9s82WBRZSf9bXy9Q9wenhcfFfPDjWr|[0](https://bitaps.com/14WP9s82WBRZSf9bXy9Q9wenhcfFfPDjWr)|
 |Donation for adding Exchange Bittrex |20405|1BqmhJacEYvtpWBpq5HYeDTTETbKDL9ocx|[0](https://bitaps.com/1BqmhJacEYvtpWBpq5HYeDTTETbKDL9ocx)|
 |Donation for adding Exchange Bithumb |20406|1B5FFAqtKPy9TyyFZwGQWAt6wmvGQ3qMNA|[0](https://bitaps.com/1B5FFAqtKPy9TyyFZwGQWAt6wmvGQ3qMNA)|
-|Donation for adding Exchange GDAX|20407|1wxFYCSsxWHt82hByKfDsu7QH3KHwxqJX|[0](https://bitaps.com/1wxFYCSsxWHt82hByKfDsu7QH3KHwxqJX)|
+|Donation for adding Exchange GDAX|20407|1wxFYCSsxWHt82hByKfDsu7QH3KHwxqJX|[0.00003418](https://bitaps.com/1wxFYCSsxWHt82hByKfDsu7QH3KHwxqJX)|
 |Donation for adding Exchange Kraken|20408|1KL6BneRs16Rt2V3iYwip2MgvS8UfCV8z5|[0](https://bitaps.com/1KL6BneRs16Rt2V3iYwip2MgvS8UfCV8z5)|
 |Donation for adding Exchange HitBTC|20409|1KbRaapwNnTJMZcpbTQfb7xJnymKFJDyC1|[0](https://bitaps.com/1KbRaapwNnTJMZcpbTQfb7xJnymKFJDyC1)|
 
