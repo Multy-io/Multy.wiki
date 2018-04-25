@@ -1,8 +1,8 @@
 Woot! Woot!
 
-This is your captain speaking, Multy Beta is out! I repeat, MULTY BETA is out!
+This is your captain speaking, Multy 1.0 is out! I repeat, MULTY 1.0 is out!
 
-Today is a big day for all of us (we hope that for you too), since we’ve finally released Multy Beta for both Android and iOS. All that hard work, caffeine, sleepless nights and busy days are finally paying off.
+Today is a big day for all of us (we hope that for you too), since we’ve finally released Multy for both Android and iOS. All that hard work, caffeine, sleepless nights and busy days are finally paying off.
 
 This is the very first step, but Multy is already packed with features, some of which are:
 #### Full BTC support.
