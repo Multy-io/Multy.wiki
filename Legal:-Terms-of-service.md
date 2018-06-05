@@ -1,5 +1,5 @@
 TERMS OF SERVICE
-Version 20180413
+Version 20180517EN
 
 Terms of Service is a binding Agreement between Idealnaya rabota LLC (“Multy”, “We”) and the person, persons, or entity (“You” or “Your”) using the service, Software, or application (“Software”).
 
