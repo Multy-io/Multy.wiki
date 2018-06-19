@@ -16,3 +16,8 @@
 ### Запрос на оплату
 
 Сформировать транзакцию на адрес получателя (того адреса, куда надо перевести деньги), установить свойство `multisig` => `0xADDRESS:new_request`, где 0xADDRESS - это адрес multisig wallet contract.
+
+# Смартконтракт
+
+[Контракт-фабрика](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWalletFactory.sol)
+[контракт multisig](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWallet.sol)
