@@ -1,5 +1,6 @@
 ![workflow по отправки с мультисиг кошелька ](Multy/eth_multisig workflow_send.png)
-![workflow по созданию мультисиг кошелька ](Multy/make_multisig_SC.png)
+![workflow по созданию мультисиг кошелька ](https://raw.githubusercontent.com/Appscrunch/Multy/master/make_multisig_SC.png)
+
 
 ##  Multy Core API для взаимодействия с ETH Multisig contract(s)
 
