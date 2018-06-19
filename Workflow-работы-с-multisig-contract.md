@@ -8,7 +8,7 @@
 
 ### Создание multisig кошелька
 
-Сформировать транзакцию на адрес multisig factory contract, установить свойство `multisig` => `new_wallet`
+Сформировать транзакцию на адрес multisig factory contract, установить свойство `multisig` => `new_wallet`.
 
 ### Запрос на оплату
 
