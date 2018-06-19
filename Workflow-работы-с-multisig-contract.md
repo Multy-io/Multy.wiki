@@ -1,4 +1,4 @@
-![workflow по отправки с мультисиг кошелька ](Multy/eth_multisig workflow_send.png)
+![workflow по отправки с мультисиг кошелька ](https://raw.githubusercontent.com/Appscrunch/Multy/master/eth_multisig%20workflow_send.png)
 ![workflow по созданию мультисиг кошелька ](https://raw.githubusercontent.com/Appscrunch/Multy/master/make_multisig_SC.png)
 
 
