@@ -34,6 +34,7 @@ SubmitTransaction передаваемые значения: адрес полу
 (Должен отправлять owner контракта иначе будет отклонена транзакция)
 логи:
 `event Submission(uint indexed transactionId(индекс новой транзакции) );`
+
 `event Confirmation(address indexed sender(адрес сздавшего транзакцию и подтвердившего ее), uint indexed transactionId (Номер подтверджаемой транзакции ));`
 
 confirmTransaction передаваемые значения номер транзакции необходимой подтверждение
