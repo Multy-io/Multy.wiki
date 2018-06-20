@@ -17,8 +17,24 @@
 
 Сформировать транзакцию на адрес получателя (того адреса, куда надо перевести деньги), установить свойство `multisig` => `0xADDRESS:new_request`, где 0xADDRESS - это адрес multisig wallet contract.
 
-# Смартконтракт
+# Смартконтракты
 
 [Контракт-фабрика](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWalletFactory.sol)
 
+При создании контракта фабрикой в логах контракта фабрики появятся лог Event:ContractInstantiation( где на первом месте будет адрес создателя нового смартконтракта(может не являться участником кошелька), на втором адрес созданного контракта multisig кошелька)
+
 [контракт multisig](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWallet.sol)
+
+Перевод денег на SC 
+логи:
+`event Deposit(address indexed sender(адрес отправитель), uint value(Количество переведенных ETH));`
+
+
+SubmitTransaction передаваемые значения: адрес получателя, количество ETH, поле data
+(Должен отправлять owner контракта иначе будет отклонена транзакция)
+логи:
+`event Submission(uint indexed transactionId(индекс новой транзакции) );`
+`event Confirmation(address indexed sender(адрес сздавшего транзакцию и подтвердившего ее), uint indexed transactionId (Номер подтверджаемой транзакции ));`
+
+confirmTransaction передаваемые значения номер транзакции необходимой подтверждение
+
