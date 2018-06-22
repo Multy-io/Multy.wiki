@@ -28,7 +28,8 @@
 
 [Контракт-фабрика](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWalletFactory.sol)
 
-При создании контракта фабрикой в логах контракта фабрики появятся лог Event:ContractInstantiation( где на первом месте будет адрес создателя нового смартконтракта(может не являться участником кошелька), на втором адрес созданного контракта multisig кошелька)
+При создании контракта фабрикой в логах контракта фабрики появятся лог 
+`Event:ContractInstantiation( где на первом месте будет адрес создателя нового смартконтракта(может не являться участником кошелька), на втором адрес созданного контракта multisig кошелька)`
 
 [контракт multisig](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWallet.sol)
 
@@ -41,6 +42,7 @@ SubmitTransaction передаваемые значения: адрес полу
 (Должен отправлять owner контракта иначе будет отклонена транзакция)
 логи:
 `event Submission(uint indexed transactionId(индекс новой транзакции) );`
+
 
 `event Confirmation(address indexed sender(адрес сздавшего транзакцию и подтвердившего ее), uint indexed transactionId (Номер подтверджаемой транзакции ));`
 
