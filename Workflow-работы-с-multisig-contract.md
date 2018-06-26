@@ -26,12 +26,15 @@
 
 # Смартконтракты
 
-[Контракт-фабрика](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWalletFactory.sol)
+[исходный код Контракта-фабрики](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWalletFactory.sol)
 
 При создании контракта фабрикой в логах контракта фабрики появятся лог 
 `Event:ContractInstantiation( где на первом месте будет адрес создателя нового смартконтракта(может не являться участником кошелька), на втором адрес созданного контракта multisig кошелька)`
+Мы должны распарсить входную транзакцию на контракт. В поле Data первые 4 байта `f8f73808`- id функции(`create(address[],uint256)`) после этого идет массив адресов которые будут являться owner-ам контракта( владельцами кошелька) и количество подтверждений необходимых для отправки транзакции в этом кошельке.
+Пример [транзакции создания multisig кошелька](https://rinkeby.etherscan.io/tx/0x68c735994b9736b9c5b13a91277bfb82551c7f5796097079b8b6bb35606cc0cf) там указанны два адреса владельцев кошелька `[0xfad9edb6094fc4909c6f1b236ca4dd77c1165f53, 0x4168432255d9991791dea5c24379e70261632c7c]` и одно подтверждение необходимое для отправки с этого кошелька. 
+[контракт залитый в тестовую сеть](https://rinkeby.etherscan.io/address/0x116ffa11dd8829524767f561da5d33d3d170e17d)
 
-[контракт multisig](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWallet.sol)
+[исходный код контракта multisig](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWallet.sol)
 
 Перевод денег на SC 
 логи:
