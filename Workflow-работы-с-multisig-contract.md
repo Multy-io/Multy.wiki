@@ -65,6 +65,7 @@
 `event Submission(uint indexed transactionId(индекс новой транзакции, он используется в последствии для подтверждения транзакции другими владельцами кошелька) );`
 
 появляется когда пользователь владелец кошелька(они только и могут дергать метод submitTransaction)
+
  `event Confirmation(address indexed sender(адрес владельца подтвердившего транзакцию ), uint indexed transactionId (Номер подтверджаемой транзакции ));` 
 
 ### Подтверждения транзакции  
@@ -78,6 +79,7 @@ confirmTransaction(uint256 transactionId)(0xc01a8c84) передаваемые �
 
 
 логи:
+
 `event Confirmation(address indexed sender(адрес владельца подтвердившего транзакцию ), uint indexed transactionId (Номер подтверджаемой транзакции ));` 
 
 ### Откат подтверждения.
