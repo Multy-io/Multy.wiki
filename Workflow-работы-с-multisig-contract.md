@@ -18,11 +18,10 @@
 Сформировать транзакцию на адрес получателя (того адреса, куда надо перевести деньги), установить свойство `multisig` => `0xADDRESS:new_request`, где 0xADDRESS - это адрес multisig wallet contract. Сумма запроса берется из суммы перевода транзакции.
 
 ### Подтверждение
-Сформировать транзакцию на адрес получателя (того адреса, куда надо перевести деньги), установить свойство `multisig` => `0xADDRESS:REQ_ID:approve`, где 0xADDRESS - это адрес multisig wallet contract, REQ_ID -  ID запроса.
+Сформировать транзакцию на адрес 0xADDRESS, установить свойство `multisig` => `confirm:REQ_ID`, где 0xADDRESS - это адрес multisig wallet contract, REQ_ID -  ID запроса на перевод денег.
 
 ### Отмена подтверждения
-Сформировать транзакцию на адрес получателя (того адреса, куда надо перевести деньги), установить свойство `multisig` => `0xADDRESS:REQ_ID:reject`, где 0xADDRESS - это адрес multisig wallet contract, REQ_ID -  ID запроса.
-
+Сформировать транзакцию на адрес 0xADDRESS, установить свойство `multisig` => `revoke:REQ_ID`, где 0xADDRESS - это адрес multisig wallet contract, REQ_ID -  ID запроса на перевод денег.
 
 # Смартконтракты
 
