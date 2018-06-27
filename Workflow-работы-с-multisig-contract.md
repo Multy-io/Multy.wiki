@@ -51,6 +51,7 @@
 
 
 ### Отправка денег со смарт-контракта
+[пример транзакции](https://rinkeby.etherscan.io/tx/0x8390a6247664592bc09408696693a8064e81499374f5cefea515a6e1482166f2)
 
 функция submitTransaction(address destination, uint256 value, bytes data)(c6427474) передаваемые значения:
 *  `адрес получателя`,
@@ -66,12 +67,17 @@
 появляется когда пользователь владелец кошелька(они только и могут дергать метод submitTransaction) `event Confirmation(address indexed sender(адрес владельца подтвердившего транзакцию ), uint indexed transactionId (Номер подтверджаемой транзакции ));` 
 
 ### Подтверждения транзакции  
-confirmTransaction(uint256 transactionId)(c01a8c84) передаваемые значения:
+
+[пример транзакции](https://rinkeby.etherscan.io/tx/0xccd3afc51c8f75236365b40608e1af1ea628bdd79614a8b0eb6833ad65610abf) 
+
+confirmTransaction(uint256 transactionId)(0xc01a8c84) передаваемые значения:
 *  `номер подтверждаемой транзакции`
 
 ### Откат подтверждения.
 
+[пример транзакции](https://rinkeby.etherscan.io/tx/0x9ece37cff1c628a23978238779657e2c60b20014c0765105773a9c991f358a1f) 
 
-
+revokeConfirmation(uint256)(0x20ea8d86) передаваемое значение 
+* `Номер транзакции в которой хотят убратьсвое подтверждение`
 
 
