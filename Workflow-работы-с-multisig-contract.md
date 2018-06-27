@@ -38,18 +38,23 @@
 
 [исходный код контракта multisig](https://github.com/PashaKlybik/MultiSigWallet/blob/master/contracts/MultiSigWallet.sol)
 
-Перевод денег на SC 
+### Перевод денег на SC 
 логи:
 `event Deposit(address indexed sender(адрес отправитель), uint value(Количество переведенных ETH));`
+Такая транзакция выглядит как обычный перевод между аккаунтами. она оставляет логи описанные выше/\
 
 
-
-SubmitTransaction передаваемые значения: адрес получателя, количество ETH, поле data
+### Отправка денег со смарт-контракта
+функция SubmitTransaction(c6427474) передаваемые значения:
+*  `адрес получателя`,
+*  `количество ETH`, 
+*  `поле data`
 (Должен отправлять owner контракта иначе будет отклонена транзакция)
 логи:
 `event Submission(uint indexed transactionId(индекс новой транзакции) );`
 
-
 `event Confirmation(address indexed sender(адрес сздавшего транзакцию и подтвердившего ее), uint indexed transactionId (Номер подтверджаемой транзакции ));`
 
-confirmTransaction передаваемые значения номер транзакции необходимой подтверждение
+
+confirmTransaction(c01a8c84) передаваемые значения:
+*  `номер транзакции желающую  подтвердить`
