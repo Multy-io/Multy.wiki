@@ -75,6 +75,8 @@ confirmTransaction(uint256 transactionId)(0xc01a8c84) передаваемые �
 *  `номер подтверждаемой транзакции`
 
 владелец кошелька может отправить подтверждение транзакции присланной от бэкенда
+
+
 логи:
 `event Confirmation(address indexed sender(адрес владельца подтвердившего транзакцию ), uint indexed transactionId (Номер подтверджаемой транзакции ));` 
 
@@ -86,6 +88,8 @@ confirmTransaction(uint256 transactionId)(0xc01a8c84) передаваемые �
 
 revokeConfirmation(uint256)(0x20ea8d86) передаваемое значение 
 * `Номер транзакции в которой хотят убрать свое подтверждение`
+
+
 Логи: 
 
 ` event Revocation(address indexed sender(адрес того кто отвернул свое подтверждение), uint indexed transactionId(Индекс транзакции в которой убрано подтверждение));`
