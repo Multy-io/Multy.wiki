@@ -225,4 +225,5 @@
 |  | Contact_Deleted | Fired when user deleted contact |
 |  | Address_Added | Fired when user added new address to contact |
 |  | Address_Deleted | Fired when user deleted address from contact |
+|  | Address_Selected | Fired when user select address to send transaction |
 |  | Phone_Contacts_Opened | Fired when user opened iphone contacts via add new user in Contacts' screen |
