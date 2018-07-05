@@ -218,3 +218,10 @@
 |  | Button_Send_Donate_$FEATURE_ID-Send_Donation_SC | Button 'Send' tapped |
 | Donation Success Screen |
 |  | Screen_Donation_Success_$FEATURE_ID | Screen launched, where feature id - id from feature list |
+| | | |
+| | | |
+| Contact Events |
+|  | Contact_Added | Fired when user added new contact |
+|  | Contact_Deleted | Fired when user deleted contact |
+|  | Address_Added | Fired when user added new address to contact |
+|  | Address_Deleted | Fired when user deleted address from contact |
