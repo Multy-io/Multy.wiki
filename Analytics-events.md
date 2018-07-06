@@ -227,3 +227,10 @@
 |  | Address_Deleted | Fired when user deleted address from contact |
 |  | Address_Selected | Fired when user select address to send transaction |
 |  | Phone_Contacts_Opened | Fired when user opened iphone contacts via add new user in Contacts' screen |
+| | | |
+| | | |
+| ForceTouch Events |
+|  | Force_Scan_QR | Fired when user force touch to Scan QR |
+|  | Force_Send_Transaction | Fired when user force touch to Send Transaction |
+|  | Force_Magic_Send | Fired when user force touch to Magic Send |
+|  | Force_Receive | Fired when user force touch to receive |
