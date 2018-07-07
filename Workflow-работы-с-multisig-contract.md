@@ -1,4 +1,4 @@
-``## workflow по работе backend со мультисиг смартконтрактом.
+## workflow по работе backend со мультисиг смартконтрактом.
 ![workflow по отправки с мультисиг кошелька ](https://raw.githubusercontent.com/Appscrunch/Multy/master/eth_multisig%20workflow_send.png)
 ## Создание мультисиг смартконтракта 
 ![workflow по созданию мультисиг кошелька ](https://raw.githubusercontent.com/Appscrunch/Multy/master/make_multisig_SC.png)
@@ -15,13 +15,16 @@
 
 ### Запрос на оплату
 
-Сформировать транзакцию на адрес получателя (того адреса, куда надо перевести деньги), установить свойство `multisig` => `0xADDRESS:new_request`, где 0xADDRESS - это адрес multisig wallet contract. Сумма запроса берется из суммы перевода транзакции.
+Сформировать транзакцию на адрес multisig wallet contract, установить свойство `multisig` => `new_request:0xADDRESS`, где 0xADDRESS - это адрес получателя денег. Сумма запроса берется из суммы перевода транзакции.
 
 ### Подтверждение
 Сформировать транзакцию на адрес 0xADDRESS, установить свойство `multisig` => `confirm:REQ_ID`, где 0xADDRESS - это адрес multisig wallet contract, REQ_ID -  ID запроса на перевод денег.
 
 ### Отмена подтверждения
 Сформировать транзакцию на адрес 0xADDRESS, установить свойство `multisig` => `revoke:REQ_ID`, где 0xADDRESS - это адрес multisig wallet contract, REQ_ID -  ID запроса на перевод денег.
+
+### Явная отправка транзакции
+
 
 # Смартконтракты
 
