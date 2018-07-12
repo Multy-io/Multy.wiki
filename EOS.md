@@ -48,6 +48,18 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 ### RAM price.
 Не понятно как вычисляется цена за которую покупают/продают RAM в основных токенах.
 Задал вопрос в чатике - скинули [whitepaper Bancor Protocol](https://storage.googleapis.com/website-bancor/2018/04/01ba8253-bancor_protocol_whitepaper_en.pdf)
+Также [вот что нашёл](https://github.com/EOSIO/eos/blob/d7a6fd10ac0ab34595068f339f8b3d24a06f1db3/contracts/eosio.system/delegate_bandwidth.cpp#L97-L104):
+```C++
+   /**
+    *  When buying ram the payer irreversiblly transfers quant to system contract and only
+    *  the receiver may reclaim the tokens via the sellram action. The receiver pays for the
+    *  storage of all database records associated with this action.
+    *
+    *  RAM is a scarce resource whose supply is defined by global properties max_ram_size. RAM is
+    *  priced using the bancor algorithm such that price-per-byte with a constant reserve ratio of 100:1.
+    */
+```
+То есть цена за байт всегда 100:1. Но цена _в чём_?
 
 ## Concerns
 
