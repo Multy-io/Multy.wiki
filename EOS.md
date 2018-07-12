@@ -60,6 +60,7 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
     */
 ```
 То есть цена за байт всегда 100:1. Но цена _в чём_?
+Было бы круто иметь данные о текущей цене. Написал [issue](https://github.com/EOSIO/eos/issues/4614) по этому поводу
 
 ## Concerns
 
