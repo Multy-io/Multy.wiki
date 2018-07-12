@@ -25,6 +25,7 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 То есть если у нас будет куплено имя `.multy`, то можно будет делать `vadimicus.multy`
 Обычные имена состоят из 12 символов из словаря `12345abcdefghijklmnopqrstuvwxyz` (ещё точка но вроде только для премиум)
 Имена получают на аукционе. [Актуальные ставки](https://eospark.com/MainNet/bidaccount)
+
 [Статья на тему имён](https://steemit.com/eos/@genereos/name-bidding-and-premium-names-on-eos)
 
 ### NewAccount
@@ -61,6 +62,7 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 ```
 То есть цена за байт всегда 100:1. Но цена _в чём_?
 Было бы круто иметь данные о текущей цене. Написал [issue](https://github.com/EOSIO/eos/issues/4614) по этому поводу
+[Кусок кода с вычислением цен](https://github.com/EOSIO/eos/blob/369c7e31e17630e1327a48869b832635352a27f4/contracts/eosio.system/exchange_state.cpp)
 
 ## Concerns
 
