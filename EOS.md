@@ -62,7 +62,10 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 ```
 То есть цена за байт всегда 100:1. Но цена _в чём_?
 Было бы круто иметь данные о текущей цене. Написал [issue](https://github.com/EOSIO/eos/issues/4614) по этому поводу
+
 [Кусок кода с вычислением цен](https://github.com/EOSIO/eos/blob/369c7e31e17630e1327a48869b832635352a27f4/contracts/eosio.system/exchange_state.cpp)
+В коде оперируют странными данными из connecor'а, доступа к которым нет. Пытался покрутить, повертеть - цены не те выходят.
+Данные о текущем supply можно получить с эндпоинта `/v1/chain/get_table_rows` при этом в issue [отвечают](https://github.com/EOSIO/eos/issues/4614#issuecomment-404748129), что можно просто поделить quote / supply и получить цену за байт. Получается цена чуть ниже (вычисленная 888 RAM за 0.1 EOS, реальная 883 за 0.1 EOS). Добавил расчёт fee - всё сошлось
 
 ## Concerns
 
