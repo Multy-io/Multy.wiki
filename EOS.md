@@ -49,6 +49,9 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 ### RAM price.
 Не понятно как вычисляется цена за которую покупают/продают RAM в основных токенах.
 Задал вопрос в чатике - скинули [whitepaper Bancor Protocol](https://storage.googleapis.com/website-bancor/2018/04/01ba8253-bancor_protocol_whitepaper_en.pdf)
+
+[Статья Ларимера про RAM](https://medium.com/@bytemaster/eosio-ram-market-bancor-algorithm-b8e8d4e20c73)
+
 Также [вот что нашёл](https://github.com/EOSIO/eos/blob/d7a6fd10ac0ab34595068f339f8b3d24a06f1db3/contracts/eosio.system/delegate_bandwidth.cpp#L97-L104):
 ```C++
    /**
@@ -65,12 +68,11 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 
 [Кусок кода с вычислением цен](https://github.com/EOSIO/eos/blob/369c7e31e17630e1327a48869b832635352a27f4/contracts/eosio.system/exchange_state.cpp)
 В коде оперируют странными данными из connecor'а, доступа к которым нет. Пытался покрутить, повертеть - цены не те выходят.
-Данные о текущем supply можно получить с эндпоинта `/v1/chain/get_table_rows` при этом в issue [отвечают](https://github.com/EOSIO/eos/issues/4614#issuecomment-404748129), что можно просто поделить quote / supply и получить цену за байт. Получается цена чуть ниже (вычисленная 888 RAM за 0.1 EOS, реальная 883 за 0.1 EOS). Добавил расчёт fee - всё сошлось
+Данные о текущем supply можно получить с эндпоинта `/v1/chain/get_table_rows`. При этом в issue [отвечают](https://github.com/EOSIO/eos/issues/4614#issuecomment-404748129), что можно просто поделить quote / supply и получить цену за байт. Получается цена чуть ниже (вычисленная 888 RAM за 0.1 EOS, реальная 883 за 0.1 EOS). Добавил расчёт fee - всё сошлось.
 
 ## Concerns
 
-- Не понятно как считается количество RAM которое нужно для операции/транзакции проверка осуществляется [где-то здесь](https://github.com/EOSIO/eos/blob/4d90af7fce073d5024f2648631088824379c700b/libraries/chain/resource_limits.cpp#L182), но затем ускользает в веренице спагетти-кода.
-- Не ясно как вычисляется стоимость RAM в основных токенах. RAM покупается на бирже. По какой цене - не ясно. Добывается ли он (она, оно?) как-либо ещё - также секрет.
+- Не понятно как считается количество RAM которое нужно для операции/транзакции. Проверка осуществляется [где-то здесь](https://github.com/EOSIO/eos/blob/4d90af7fce073d5024f2648631088824379c700b/libraries/chain/resource_limits.cpp#L182), но затем ускользает в веренице спагетти-кода.
 - Цена за создание аккаунта будет крайне плавающей. При этом надо умудриться не продешевить в любой данный момент времени.
 - CPU и NET - также участвуют в создании аккаунта, их тоже надо учитываь в ценах.
 - Купить крутое премиум имя типа `.multy`
