@@ -1,5 +1,8 @@
 # EOS
 
+## EOS Create Wallet Flow
+![](https://github.com/Appscrunch/Multy/blob/master/EOS-create-wallet-Flow.png)
+
 ## Проблемы с которыми столкнулись
 
 ### Testnet & Mainnet
