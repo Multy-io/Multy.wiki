@@ -39,6 +39,8 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 - покупка для акка `aaaabbbbcccc` 1337 RAM.
 - (cleos ещё добавляет delegatebw в акк `aaaabbbbcccc` 228 CPU и 228 NET, пока не понятно обязательно ли это)
 
+[stackoverflow вопрос про создание акков](https://eosio.stackexchange.com/questions/1179/how-will-someone-new-to-eos-create-an-eos-account-today) там в ответе есть несколько сервисов которые предоставляют такую услугу, но цены конские
+
 ### Pub/Sub
 Не нашёл никаких упоминаний того что подпись на разные штуки существует.
 Пытался сделать через p2p протокол, там можно получить информацию о propagated blocks. Оказалось не стабильно и не информативно. Можно получить только блок. Написал [мейнтейнеру eos-go](https://github.com/abourget), говорит только через p2p.
