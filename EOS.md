@@ -84,3 +84,4 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 - CPU и NET - также участвуют в создании аккаунта, их тоже надо учитываь в ценах.
 - Купить крутое премиум имя типа `.multy`
 - Есть history_plugin, который умеет хранить историю транзакций в mongo. Возможно нам стоит это использовать
+- block.one планирует выпускать iOS кошелёк и бесплатно создавать аккаунты. [proof](https://medium.com/@bytemaster/a-three-step-plan-for-lowering-eos-account-creation-costs-c3bf1ec736b7) (Step 3)
