@@ -11,6 +11,8 @@
 Нигде не найдёшь инфы по мейннету! Ни адресов нод, ни конфигов ничего!
 Cryptolions в этом смысле сильно помогли и сделали нормальный [конфиг и инструкцию](https://github.com/CryptoLions/EOS-MainNet)
 
+[Mainnet Explorer](http://eosnetworkmonitor.io/)
+
 ### Block producer node
 Пытался поднять block producer ноду для тестнета [Jungle](http://jungle.cryptolions.io/), но она постоянно ловила херню и падала. При этом приходится делать hard resync. Выключение block producer фич спасает.
 
