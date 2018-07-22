@@ -93,7 +93,8 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 
 ## Serialize to packed transaction
 Для отправки транзакции в сеть клиентам необходимо отправить на сервер транзакцию в hex формате и подпись в формате BASE-58.
-В таком формате тервер отправляет в ноду 
+
+Вот пример отправки транзакции: 
 ```
 {
   "compression" : "none",
