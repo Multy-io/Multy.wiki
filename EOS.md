@@ -85,3 +85,27 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 - Купить крутое премиум имя типа `.multy`
 - Есть history_plugin, который умеет хранить историю транзакций в mongo. Возможно нам стоит это использовать
 - block.one планирует выпускать iOS кошелёк и бесплатно создавать аккаунты. [proof](https://medium.com/@bytemaster/a-three-step-plan-for-lowering-eos-account-creation-costs-c3bf1ec736b7) (Step 3)
+
+
+
+## Multisig 
+Мультисиг на EOS-е есть, [вот статья на тему использования мультисига](https://steemit.com/eos/@genereos/eos-multisig-tutorial)
+
+## Serialize to packed transaction
+Для отправки транзакции в сеть клиентам необходимо отправить на сервер транзакцию в hex формате и подпись в формате BASE-58.
+В таком формате тервер отправляет в ноду 
+```
+{
+  "compression" : "none",
+  "packed_context_free_data" : "",
+  "packed_trx" : "4dde3b5b0719f4f71c61000000000100a6823403ea3055000000572d3ccdcd01000050d2ccabb00600000000a8ed32322f10b0db269d43917990d45dd351042fe5640000000000000004454f53000000000e746573742066726f6d206c796e78",
+  "signatures" : [
+    "SIG_K1_Kc9HXdE49MxBHWqQYopbUJzRN74uZjyBX1fLyvSAEwdQbgoFscEUFA2sxgmaeFt8kmi5N5mVv29CEXsKYX3bp7uGiKjmN9"
+  ]
+}
+```
+[вот gist](https://gist.github.com/ismyhc/8825bb4b560b061d91289967ddff45b7) в котором парень на swift пытается реализовать сериализацию, но у его при отправке пишет ошибка сериализации.
+
+Тут еще есть [вариант](https://github.com/OracleChain/chainkit/tree/aee9a63685e04320cf30869683a348637ddd88c2/chain) работы с транзакциями на С++.
+
+Для подписи используется предыдущий вариант сериализации, но в начале добавляется id сети и в конце добавляется массив из 32 нулевых байт.
