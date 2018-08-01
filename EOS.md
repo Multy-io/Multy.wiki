@@ -86,7 +86,11 @@ docker-compose logs -f --tail 0 nodeos | grep -v "Received block" | grep -v "net
 - Есть history_plugin, который умеет хранить историю транзакций в mongo. Возможно нам стоит это использовать
 - block.one планирует выпускать iOS кошелёк и бесплатно создавать аккаунты. [proof](https://medium.com/@bytemaster/a-three-step-plan-for-lowering-eos-account-creation-costs-c3bf1ec736b7) (Step 3)
 
-
+## Additional links (from previous page revision)
+* [EOS Docs and WP](https://github.com/EOSIO/Documentation)
+* [EOS Wiki](https://github.com/EOSIO/eos/wiki)
+* [Build and launch node](https://github.com/EOSIO/eos#autoubuntupublic)
+* [Testnet](https://github.com/EOSIO/eos/wiki/Testnet%3A%20Public#overview)
 
 ## Multisig 
 Мультисиг на EOS-е есть, [вот статья на тему использования мультисига](https://steemit.com/eos/@genereos/eos-multisig-tutorial)
