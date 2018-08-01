@@ -20,7 +20,12 @@ Welcome to the Multy wiki!
 * [Database research](https://github.com/Appscrunch/Multy/wiki/Data-Base-Research(iOS))
 
 ## Back-end ##
-* TODO: add some stuff.
+* [Backend development and operation configuration](https://github.com/Appscrunch/Multy/wiki/Backend-development-and-operation-configuration)
+* [Backend dockers](https://github.com/Appscrunch/Multy/wiki/Backend-dockers)
+* [EOS research & development](https://github.com/Appscrunch/Multy/wiki/EOS)
+* [Exchange work flow](https://github.com/Appscrunch/Multy/wiki/Exchange-work-flow)
+* [Full production backend configuration with docker compose file (without btc node)](https://github.com/Appscrunch/Multy/wiki/Full-production-backend-configuration-with-docker-compose-file-(without-btc-node))
+* TODO: add more stuff.
 
 ## CoreLib ##
 * TODO: add some stuff.
