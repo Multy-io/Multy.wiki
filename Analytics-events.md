@@ -244,6 +244,7 @@
 |  | Another_Blockchain_Tap | Fired when user tap blockchain |
 |  | Linked_Wallet_Tap | Fired when user tap on linked wallet(the same with receive start screen) |
 |  | Create_With_$SIGNSofOWNRES_Tap | Fired when user tap on create |
+|  | Creating_Canceling | Fired when user cancel creating |
 | | | |
 | | | |
 | Waiting Members Screen |
@@ -254,7 +255,7 @@
 | | | |
 | Waiting Members Settings Screen |
 |  | Screen_Waiting_Members_Settings | Screen Launched |
-|  | Button_Delete | Fired when user tap on delete |
+|  | Creating_Canceling_By_Delete | Fired when user tap on delete |
 |  | Button_Leave | Fired when user tap on leave |
 | | | |
 | | | |
