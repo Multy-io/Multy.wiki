@@ -234,3 +234,41 @@
 |  | Force_Send_Transaction | Fired when user force touch to Send Transaction |
 |  | Force_Magic_Send | Fired when user force touch to Magic Send |
 |  | Force_Receive | Fired when user force touch to receive |
+| | | |
+| | | |
+| MULTISIG ALL EVENTS |
+| | | |
+| Creation multiSig Screen |
+|  | Screen_Create_Ms | Screen Launched |
+|  | Number_Of_Tap | Fired when user tap to select owners/signatures count |
+|  | Another_Blockchain_Tap | Fired when user tap blockchain |
+|  | Linked_Wallet_Tap | Fired when user tap on linked wallet(the same with receive start screen) |
+|  | Create_With_$SIGNSofOWNRES_Tap | Fired when user tap on create |
+| | | |
+| | | |
+| Waiting Members Screen |
+|  | Screen_Waiting_Members | Screen Launched |
+|  | Button_Invite_Code | Fired when user tap on Invite code |
+|  | Button_Pay_To_Start | Fired when user tap start |
+| | | |
+| | | |
+| Waiting Members Settings Screen |
+|  | Screen_Waiting_Members_Settings | Screen Launched |
+|  | Button_Delete | Fired when user tap on delete |
+|  | Button_Leave | Fired when user tap on leave |
+| | | |
+| | | |
+| Join to MS Screen |
+|  | Screen_Join_To_MS | Screen Launched |
+|  | Qr_Code_Detected | Fired when user detect qr |
+|  | Qr_Code_Validation_$Status | Fired after validation. Status success/fail |
+|  | Paste_Qr_Code | Code pasted in text field and send on validation |
+| | | |
+| | | |
+| Transaction Info Screen(update for ms) |
+|  | Confirm_Action | Fired when user confirm transaction |
+|  | Decline_Action | Fired when user decline transaction |
+|  | Button_Copy | Fired when user tap on copy address |
+|  | Button_Receive | Fired when user tap on receive |
+|  | Button_Exchange | Fired when user tap on exchange |
+
