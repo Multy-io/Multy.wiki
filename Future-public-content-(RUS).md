@@ -85,7 +85,7 @@ Multy. Billion tokens - the wallet is one.
 
 У вас есть шанс получить 1 BTC за взлом нашего [метода генерации Master Key на Android платформе](https://github.com/Appscrunch/MultyAndroidSecureMasterKeyGenerator)!  
 
-Каждый Master Key уникален и [генерируется](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage) непосредственно под конкретное устройство.
+Каждый Master Key уникален и [генерируется](https://github.com/Multy-io/Multy/wiki/Mobile-secure-data-storage) непосредственно под конкретное устройство.
 
 Ваша задача: Сгенерировать (!) идентичный Master Key для 2 устройств/платформ одновременно, при этом не изменяя наш исходный код
 

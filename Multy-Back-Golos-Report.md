@@ -4,12 +4,12 @@ by [@vovapi](github.com/vovapi)
 Передо мной была поставлена задача, описаная в [MUL-966](https://appscrunch.atlassian.net/browse/MUL-966) и [MUL-967](https://appscrunch.atlassian.net/browse/MUL-967)
 Заключается в следующем:
 * Исследовать ноду Голоса, подобрать необходимую конфигурацию, собрать докер-контейнер
-* Написать микросервис, который будет посредником между основным бекэндом и нодой Голоса rpc-вызовы можно найти [здесь](https://github.com/Appscrunch/Multy/wiki/Golos-Multy-rpc-calls)
+* Написать микросервис, который будет посредником между основным бекэндом и нодой Голоса rpc-вызовы можно найти [здесь](https://github.com/Multy-io/Multy/wiki/Golos-Multy-rpc-calls)
 
 Изначально общение между микросервисом и основным бекэндом планировалась через NSQ, но потом [@vadimicus](github.com/vadimicus) предложил общение через socket.io.
 
 ## Golos Node
-Некоторые исследования ноды голоса были уже проведены и описаны [тут](https://github.com/Appscrunch/Multy/wiki/Golos-run-cli_wallet).
+Некоторые исследования ноды голоса были уже проведены и описаны [тут](https://github.com/Multy-io/Multy/wiki/Golos-run-cli_wallet).
 Из-за нестабильности [docker-репозитория golos](https://hub.docker.com/r/goloschain/golos/) (образы оттуда периодически пропадали), пара образов была перенесена в [наш docker-репозиторий](https://hub.docker.com/r/multyio/golos/)
 Оттуда я взял `docker-compose.yml` файл для тестнета, и далее с ним работал.
 Исследуя конфигурацию ноды, выяснилось:

@@ -1,4 +1,4 @@
-[Link to the task](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage)
+[Link to the task](https://github.com/Multy-io/Multy/wiki/Mobile-secure-data-storage)
 
 ### f1() ###
 

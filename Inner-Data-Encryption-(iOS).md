@@ -1,4 +1,4 @@
-[Link to the task](https://github.com/Appscrunch/Multy/wiki/Mobile-secure-data-storage)
+[Link to the task](https://github.com/Multy-io/Multy/wiki/Mobile-secure-data-storage)
 
 [Here](https://support.urbanairship.com/hc/en-us/articles/213492363-UDID-and-other-device-identifiers-for-iOS) we can read general info about iOS identifiers
 
