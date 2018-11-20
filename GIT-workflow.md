@@ -7,13 +7,19 @@ For early versions, we use regular simplified github-flow, that is: each develop
  *   branch name should start with Jira issue key and short description:  
 `MUL-643_BTC_explicit_change_address`
 2. implement a feature or fix a bug
-3. commit
- * Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for commit message reference.
-4. squash all commits of feature-branch into one (this can be done later in GitHub UI when merging a PR into master)
+3. commit, with following message format:
+  * If commit is a hotfix, please use title: `FIX MUL_XXX: description` 
+  * If commit introduces a new feature, `MUL_XXX: description` is enough.
+  * blank line
+  * List of things implemented or fixed with detailed description of what was done and why.
+  * Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for commit message reference.
+4. squash all commits of feature-branch into one 
 5. push feature branch to the origin.
 
 Then, create a pull request to an appropriate branch (master) of the upstream using github UI.
-When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button or "Squash and merge" if there are multiple commits in PR.
+When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button.
+
+Please note that PR must contain information on what was done and why, basically, if you have a solid commit messages, you can use squashed comment description as PR text.
 
 # [[Initial set up|Initial set up]]
 To start working on a project, fork corresponding Appscrunch project using GitHub UI.
