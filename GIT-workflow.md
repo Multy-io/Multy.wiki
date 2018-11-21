@@ -5,25 +5,6 @@ For early versions, we use regular simplified github-flow, that is each develope
 * make and merge a PR to the `Multy-io` repo
 * Once have enough features, [release](#Release)
 
-
-# Add a feature or a fix
-1. create a feature-branch from `upstream/master` (or other branch), see more in [branches](#Branches):
-    *   branch name should start with Jira issue key and short description:  
-`MUL-643_BTC_explicit_change_address`
-2. implement a feature or fix a bug
-3. commit, with following message format:
-    * If commit is a hotfix, please use title: `FIX MUL_XXX: description` 
-    * If commit introduces a new feature, `MUL_XXX: description` is enough.
-    * blank line
-    * List of things implemented or fixed with detailed description of what was done and why.
-    * Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for commit message reference.
-4. `squash` all commits of feature-branch into one 
-5. `push` feature branch to the origin.
-6. Create a pull request to an appropriate branch of the upstream using github UI.
-7. When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button. Please do not use "Squash merge" as it breaks history on GitHub.
-
-Please note that PR must contain information on what was done and why, basically, if you have solid commit messages, you can use squashed comment description as PR text.
-
 # Initial set up
 To start working on a project, fork corresponding `Multy-io` project using GitHub UI.
 Then, clone forked project into your machine with:
@@ -69,8 +50,25 @@ For example, to add upstream:
 git remote add upstream git@github.com:Appscrunch/Multy-Core.git
 ```
 
+# Add a feature or a fix
+1. create a feature-branch from `upstream/master` (or other branch), see more in [branches](#Branches):
+    *   branch name should start with Jira issue key and short description:  
+`MUL-643_BTC_explicit_change_address`
+2. implement a feature or fix a bug
+3. commit, with following message format:
+    * If commit is a hotfix, please use title: `FIX MUL_XXX: description` 
+    * If commit introduces a new feature, `MUL_XXX: description` is enough.
+    * blank line
+    * List of things implemented or fixed with detailed description of what was done and why.
+    * Please see https://github.com/Appscrunch/Multy-Core/commit/f6045ce3d83568c2967ede3e83d283f2e440a3f7 for commit message reference.
+4. `squash` all commits of feature-branch into one 
+5. `push` feature branch to the origin.
+6. Create a pull request to an appropriate branch of the upstream using github UI.
+7. When a feature or fix is ready to commit (all modifications were reviewed and accepted by reviewers), it should be merged into upstream with big green "Merge pull request" button. Please do not use "Squash merge" as it breaks history on GitHub.
 
-# Branches
+Please note that PR must contain information on what was done and why, basically, if you have solid commit messages, you can use squashed comment description as PR text.
+
+## Branches
 ### New Feature
 To develop a new feature create a new branch from most recent upstream/master:
 ```
