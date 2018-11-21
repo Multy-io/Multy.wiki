@@ -133,6 +133,26 @@ git push upstream release_1.5
 ```
 * make a tag with the exact version
 ```
+git fetch upstream
+git checkout upstream/release_1.5 
 git tag release_1.5.0 release_1.5 -m "<Tag message>"
 git push upstream release_1.5.0
 ```
+* Build and ship the release from exactly `release_1.5.0`
+
+## Release hotfixes
+Once the version is released, only hotfixes can be pushed to the corresponding branch. When you need to release a hotfix:
+* create a fix branch from release branch
+```
+git branch -b fix_MUL_1337_corrupting_blockchain_state_on_all_nodes_around_globe release_1.5
+```
+* Fix an issue in that branch, commit fixes
+* make a PR and merge it into `upstream/release_1.5` (with proper review)
+* tag new release
+```
+git fetch upstream
+git checkout upstream/release_1.5 
+git tag release_1.5.1 release_1.5 -m "Fixed corrupting blockchain state on all nodes around the globe"
+git push upstream release_1.5.1
+```
+* Build and ship the release from exactly `release_1.5.1`
