@@ -1,18 +1,13 @@
 # Overview
 For early versions, we use regular simplified github-flow, that is each developer has to:
-* fork the main repository
-* clone that fork to his local machine
-* For every new feature or a fix:
-    * make a new branch
-    * commit all work to the feature branch as one or several commits
-    * (optionally) squash all commits together
-    * make a PR to the main repo master
-    * merge a PR
+* [set up](#initial-set-up)
+* [make new feature or a fix](#Add-a-feature-or-a-fix)
+* make and merge a PR to the `Multy-io` repo
+* Once have enough features, [release](#Release)
 
 
-# How to add a feature or a fix
-0. [[set up|Initial set up]]
-1. create a feature-branch from `upstream/master` (or other branch):
+# Add a feature or a fix
+1. create a feature-branch from `upstream/master` (or other branch), see more in [branches](#Branches):
     *   branch name should start with Jira issue key and short description:  
 `MUL-643_BTC_explicit_change_address`
 2. implement a feature or fix a bug
@@ -29,7 +24,7 @@ For early versions, we use regular simplified github-flow, that is each develope
 
 Please note that PR must contain information on what was done and why, basically, if you have solid commit messages, you can use squashed comment description as PR text.
 
-# [[Initial set up|Initial set up]]
+# Initial set up
 To start working on a project, fork corresponding `Multy-io` project using GitHub UI.
 Then, clone forked project into your machine with:
 ```
@@ -44,11 +39,11 @@ Then add a `upstream` remote:
 git remote add upstream git@github.com:Multy-io/Multy-Core.git
 ```
 
-# Remotes
+## Remotes
 We are using following remotes:
 ```
-origin # your personal fork of the corresponding Multy-io project, like
-upstream # Appscrunch project
+origin # your personal fork of the corresponding Multy-io project
+upstream # Multy-io project
 <other> # you might add a remote to share your pull work from others.
 ```
 To list all remotes, do:
