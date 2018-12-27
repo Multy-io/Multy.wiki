@@ -272,4 +272,7 @@
 |  | Button_Copy | Fired when user tap on copy address |
 |  | Button_Receive | Fired when user tap on receive |
 |  | Button_Exchange | Fired when user tap on exchange |
-
+| | | |
+| | | |
+| Exchange Screen|
+|  | Exchange_Success $ASSET_NAME_FROM-$ASSET_NAME_TO-$AMOUNT | Fired in case of correct tx to deposit address (for exchange) |
