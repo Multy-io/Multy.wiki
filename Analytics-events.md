@@ -276,4 +276,4 @@
 | | | |
 | Exchange Screen|
 |  | Exchange_Screen | Screen Launched |
-|  | Exchange_Success_$ASSET_NAME_FROM_$ASSET_NAME_TO | Fired in case of correct tx to deposit address (for exchange) |
+|  | Exchange_Success_$AssetNameFrom_$AssetNameTo | Fired in case of correct tx to deposit address (for exchange)| 
