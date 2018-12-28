@@ -275,4 +275,4 @@
 | | | |
 | | | |
 | Exchange Screen|
-|  | Exchange_Success $ASSET_NAME_FROM-$ASSET_NAME_TO-$AMOUNT | Fired in case of correct tx to deposit address (for exchange) |
+|  | Exchange_Success $ASSET_NAME_FROM-$ASSET_NAME_TO | Fired in case of correct tx to deposit address (for exchange) |
